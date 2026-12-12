@@ -1,0 +1,567 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <link rel="stylesheet" type="text/css" href="css/ksh.css" />
+
+  <!-- javascript functions -->
+  <script type="text/javascript" src="jquery/jquery-assembled_131126.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script type="text/javascript">
+    var contextPath = "/Statinfo";
+    var language = "hu";
+  </script>
+
+    
+  <link rel="stylesheet" href="includes/modalbox.css" type="text/css" media="screen" />
+
+  <title>KSH Statinfo v42</title>
+  <meta http-equiv="cache-control" content="no-cache"/>
+  <meta http-equiv="Expires" content="-1"/>
+  <meta http-equiv="Pragma" content="no-cache"/>
+</head>
+<body onload="jump();" onunload="storeScrollPos(); stopScrollingDetector();" onclick="hideDiv(event);">
+
+  
+  
+
+  <div class="tooltip" id="tooltip"></div>
+  <div id="inProgress" class="inProgressText" style="display:none">
+	<div id="exportInProgress" class="inProgressText" style="display:none" align="center">
+		Az adatkör exportálása folyamatban. Kérem, várjon!
+	</div>
+    <table><tr>
+    <td style="padding-right: 5px">
+    <img src="images/toltes_anim.gif" alt="Loading"/></td>
+    <td>A tábla megjelenítése folyamatban. Kérem, várjon!</td>
+    </tr></table>
+  </div>
+  <div id="copy-not" class="copy-notification">
+      A lekérdezés Urlje a vágólapra került
+  </div>
+  
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+
+      
+
+
+  
+
+  
+  
+  
+  
+  
+
+      
+      
+      
+      
+      
+
+  
+  
+
+
+  
+  <!--<img id="copyurl"  alt="toolb.copy" img="excelExportButton" onclick="copyUrl();"/>-->
+  <!-- define load and save forms -->
+  
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  <!-- define help form -->
+
+  <!-- define custom measure form -->
+  
+  <!-- define custom aggregate form -->
+  
+  <!-- define measure selection form -->
+  
+  
+  <!-- define print form -->
+  
+  <!-- define map form -->
+  
+
+  <!-- HEADER -->
+  <table width="100%" class="headertable">
+  <tr>
+    <td style="text-align: left">
+      <table cellpadding="0" cellspacing="0">
+      <tr>
+        
+        <td>
+          <!-- KSH Logo -->
+          <img src="images/ksh_logo_thin.png" alt="" style="padding-right: 30px;"/>
+        </td>
+
+       
+      </tr>
+      </table>
+    </td>
+	<td style="text-align:center; color:rgb(102, 102, 102);">
+				<div id="crumbs">
+			
+			
+			
+			
+       		
+			</div>
+				</td>
+			<td width="70%"></td>
+	
+    
+    
+    <!-- logout -->
+    <td>
+      <table style="float: right"><tr>
+	  
+	  <!-- help -->
+		<td  class="logout nowrap">
+			<a class="nolink logout" href="haViewer.jsp"
+					onclick="window.open('help/KSH_Statinfo_Felhasznaloi_Kezikonyv.pdf')">
+			     Súgó
+			  </a>
+		</td>			
+		<!-- calendar -->
+		<td  class="logout nowrap">
+			| <a class="nolink logout" target="_blank" href="https://www.ksh.hu/tajekoztatasi-adatbazis-naptar"
+					>
+			     Naptár
+			  </a>
+		</td>
+		<!-- metainformation -->
+		<td  class="logout nowrap">
+			 | <a class="nolink logout" target="_blank" 
+				 href="http://www.ksh.hu/apps/meta.objektum?p_lang=HU&p_menu_id=120&p_ot_id=100&p_obj_id=AAAB">
+					Módszertan</a>
+		</td>
+		<!-- language -->		
+		
+			
+			<td  class="logout nowrap">
+				| <a class="nolink logout" href="haViewer.jsp?lang=en">
+					English
+				</a>
+			</td>
+			
+      <!-- number of users -->
+
+      <!-- user & back button -->
+
+   	  
+      <!-- logout -->
+      <td class="logout nowrap">
+        | <a class="nolink logout" href="LogoutServlet">Kezdőlap</a>
+      </td>
+	  
+	  
+      </tr></table>
+    </td>
+    <td style="width: 9px"></td>
+  </tr>
+
+  <!-- USER NOTIFICATION BAR -->
+	<tr>
+		<td colspan="4">
+		
+		</td>
+	</tr>
+
+  </table>
+
+  <!-- CONTENT -->
+  <table class="maintable" id="maintable" cellpadding="0" cellspacing="0" style="width: 100%;">
+  <tr>
+      <td class="left-panel">
+          <form action="haViewer.jsp" method="post" style="height: 100%" id="navform">
+              <!-- NAVIGATOR PANEL -->
+              
+
+
+
+
+
+
+
+
+
+<table cellpadding="0" cellspacing="0" style="height: 100%" id="navigator_table">
+<tr>
+<td style="vertical-align: top;">
+
+<!-- NAVIGATOR PANEL -->
+	<table class="navigator_panel" id="navigator_panel" cellspacing="0" cellpadding="0" style="height: 100%">
+	<tr style="width: 100%;">
+		<td class="nav_shadow"></td>
+		<td style="vertical-align: top;">
+			<!-- NAVIGATOR -->
+			<table class="navigator" cellpadding="0" cellspacing="0">
+			<!-- header -->
+		  	<tr class="nav_header">
+		  		<td class="nav_header_left"></td>
+		  		<td class="nav_header" style="font-weight:bold;">Mutatók, dimenziók és dimenzió elemek kiválasztása</td>
+				<td class="nav_header">
+<!-- 					onmouseover="this.style.cursor='pointer'; this.src='images/navigator/helpButtonMO.png'" onmouseout="this.style.cursor='default'; this.src='images/navigator/helpButton.png'" -->
+
+					<img style="padding-right: 5px; padding-left: 6px; display:inline-block;" 
+					onmouseover="showATooltip('Mutatók, dimenziók és dimenzióelemek kiválasztása: itt választható ki mely dimenziók kerüljenek a táblázat sorába vagy oszlopába, milyen sorrendben, ill. mely dimenzió elemek és mutatók legyenek láthatóak. ',event)" 
+					onmouseout="hideTooltip()" alt="" src="images/table/definitions.png">
+					
+					
+				</td>
+				<td class="nav_header_right"></td>
+			</tr>
+		    
+			<tr>
+				<td class="nav_left" style="vertical-align: top;"></td>
+				<td colspan="2" style="vertical-align: top;">
+					<!-- navigator -->
+					
+					
+				</td>
+				<td class="nav_right" style="vertical-align: top;"></td>
+			</tr>
+			<tr>
+				<td class="nav_bottomleft"></td>
+				<td colspan="2" class="nav_bottom"></td>
+				<td class="nav_bottomright"></td>
+			</tr>
+			</table>
+		</td>
+	</tr>
+	</table>
+
+</td>
+
+<!-- show / hide -->
+<td style="vertical-align: top; width: 10px;">
+	<table cellpadding="0" cellspacing="0">
+	<tr>
+		<td class="toolbar_shadow"></td>
+	</tr>
+	<tr>
+		<td style="text-align: center;">
+			<div type="image" id="hideNavButton" style="width: 9px; height: 166px; background-image: url('images/navigator/hideNav.png'); cursor: w-resize"
+				title="Szűrő átméretezése" alt="hide" style="margin: 0px 1px 0px 1px;"/>
+		</td>
+	</tr>
+	</table>
+</td>
+</tr></table>
+
+              
+          </form>
+      </td>
+
+      <!-- TABLE PANEL -->
+      <td class="tablepanel">
+          <table class="tablepanel" cellspacing="0" cellpadding="0">
+              <tr>
+                  <!-- TOOLBAR -->
+                  <td class="toolbar_left"><img src="images/toolbar/toolbar_left.png" alt=""/></td>
+                  <td class="toolbar">
+                      <form action="haViewer.jsp" method="post">
+                          <div style="float: left">
+                              
+                              <table cellpadding="0" class="toolbar" id="toolbar01">
+<tr>
+<td class="toolbar_button">
+<a href="./Print?cube=01&amp;type=2" target="_self">
+<img src="images/toolbar/excelExportButton.png" alt="" class="notpressed" title="Exportálás Excelbe" onmouseover="this.src='images/toolbar/excelExportButtonMO.png'" onmouseout="this.src='images/toolbar/excelExportButton.png'" onclick="showExportInProgress();"/>
+</a>
+</td>
+<td class="toolbar_button">
+<a href="./Print?cube=01&amp;type=0" target="_self">
+<img src="images/toolbar/csvExportButton.png" alt="" class="notpressed" title="Exportálás CSV fájlba" onmouseover="this.src='images/toolbar/csvExportButtonMO.png'" onmouseout="this.src='images/toolbar/csvExportButton.png'" onclick="showExportInProgress();"/>
+</a>
+</td>
+<td class="toolbar_button">
+<input type="image" name="printpdf" class="notpressed" src="images/toolbar/pdfExportButton.png" title="Exportálás PDF fájlba" onclick="showModal('printform01','PDF export beállítások','images/modal/pdfExportButtonSmall.png'); return false;" onmouseover="this.src='images/toolbar/pdfExportButtonMO.png'" onmouseout="this.src='images/toolbar/pdfExportButton.png'" id="printpdf"/>
+</td>
+<td class="toolbar_separator">
+</td>
+<td class="toolbar_button">
+<a href="" target="_self">
+<img src="images/toolbar/copy_button.png" alt="" class="notpressed" title="A lekérdezés URL hivatkozásának vágólapra másolása" onmouseover="this.src='images/toolbar/copy_buttonMO.png'" onmouseout="this.src='images/toolbar/copy_button.png'" onclick="copyUrl(); return false;"/>
+</a>
+</td>
+<td class="toolbar_button">
+<a href="./QueryServlet?save=1">
+<img src="images/toolbar/saveButton.png" alt="" class="notpressed" title="Táblázat mentése" onmouseover="this.src='images/toolbar/saveButtonMO.png'" onmouseout="this.src='images/toolbar/saveButton.png'"/>
+</a>
+</td>
+<td class="toolbar_button">
+<input type="image" name="toolbar01.loadButton" id="toolbar01.loadButton" class="notpressed" src="images/toolbar/loadButton.png" title="Elmentett táblázat megnyitása" onmouseover="this.src='images/toolbar/loadButtonMO.png'" onmouseout="this.src='images/toolbar/loadButton.png'"/>
+</td>
+<td class="toolbar_separator">
+</td>
+<td class="toolbar_button">
+<img src="images/toolbar/mapButton.png" alt="" name="mapButton" class="disabledButton" title="Ehhez a homogén adatkörhöz nem áll rendelkezésre térkép."/>
+</td>
+<td class="toolbar_button">
+<input type="image" name="toolbar01.chartButton01" id="toolbar01.chartButton01" class="notpressed" src="images/toolbar/diagramButton.png" title="Grafikon" onmouseover="this.src='images/toolbar/diagramButtonMO.png'" onmouseout="this.src='images/toolbar/diagramButton.png'" onclick="setChart();return false;"/>
+</td>
+</tr>
+</table>
+
+                          </div>
+                      </form>
+                  </td>
+                  <td class="toolbar_right"><img src="images/toolbar/toolbar_right.png" alt=""/></td>
+              </tr>
+              <tr>
+                  <td colspan="3" class="table_border">
+                      <div class="table_top" style="font-size: 1pt">
+                          <span style="font-size: 1pt"></span>
+                          
+                          
+                          
+                      </div>
+                  </td>
+              </tr>
+
+              <tr>
+                  <td colspan="3" class="table_border">
+                      <div class="table_top">
+                          <table style="margin-left: 6px">
+                              
+                              <tr>
+                                  <td class="tabletitle">A továbbszámított népesség száma járások szerint 2015-től
+                                  </td>
+                              </tr>
+                              <tr>
+                                  <td class="vonkortitle">Magyarország lakónépessége
+                                  </td>
+                              </tr>
+                              <tr>
+                                  <td class="filtertitle"><a class='filtertitle nolink' href='?wcff10973f7=x'>Mutatók</a>: Népesség száma január 1-jén (fő), <a class='filtertitle nolink' href='?wcfbc3441f4=x'>Nem</a>: Mindösszesen Nem, <a class='filtertitle nolink' href='?wcf21c08ba9=x'>Korcsoport</a>: Mindösszesen Korcsoport, <a class='filtertitle nolink' href='?wcfe8a7acbd=x'>Terület</a>: Mindösszesen Terület
+                                  </td>
+                              </tr>
+                          </table>
+                      </div>
+                  </td>
+              </tr>
+              
+              <tr>
+                  <td colspan="3" class="table_border">
+                      <form action="haViewer.jsp" method="post">
+                          <div id="chartDiv" class="table_top chart_row" style="font-size: 1pt; padding-left: 30px">
+                              <span style="font-size: 1pt"></span>
+                              
+                              
+                          </div>
+                      </form>
+                  </td>
+              </tr>
+              <!-- TABLE -->
+              <tr>
+                  <td colspan="3" class="table_border" style="vertical-align: top; height: 100%">
+                      <form action="haViewer.jsp" method="post" style="height: 100%" id="tableform">
+                          <div class="table_column" style="position: relative; height: 100%; text-align: center">
+                              <table id="tableFrame" class="table_place" cellpadding="0" cellspacing="0">
+                                  <tr>
+                                      <td class="table_shadow" style="width: 7px; vertical-align: top;">
+                                          <img src="images/table/table_shadow.png" alt=""/>
+                                      </td>
+                                      <td style="vertical-align: top; background-color: rgb(233,238,246);">
+                                          <table style="width: 100%" cellpadding="0" cellspacing="0">
+                                              <tr class="tableframe_top">
+                                                  <td><img src="images/table/table_left.png" alt=""/></td>
+                                              </tr>
+                                              <tr>
+                                                  <td>
+                                                      <div class="tableframe">
+                                                          
+                                                          
+                                                          
+                                                          
+                                                          
+                                                          <table style="width: 100%">
+<tr>
+<td class="infomessage">
+Kérem, helyezzen egy dimenziót az oszlopba:</td>
+</tr>
+<tr>
+<td class="infomessage-red" id="too-many-cells">
+A táblázat mérete meghaladja az engedélyezett értéket! Kérem, csökkentse a kiválasztott dimenziók, dimenzió elemek és/vagy a mutatók számát!</td>
+</tr>
+</table>
+<div class="catChangeList">
+<ul>
+<li>
+<a href="?wcf2fe9c22c=x" class="nolink infosubmessage">
+Időszak</a>
+</li>
+<li>
+<a href="?wcf16db6b85=x" class="nolink infosubmessage">
+Mutatók</a>
+</li>
+<li>
+<a href="?wcfeb96c62=x" class="nolink infosubmessage">
+Nem</a>
+</li>
+<li>
+<a href="?wcf25a4a446=x" class="nolink infosubmessage">
+Korcsoport</a>
+</li>
+<li>
+<a href="?wcfdd103f27=x" class="nolink infosubmessage">
+Terület</a>
+</li>
+</ul>
+</div>
+
+                                                      </div>
+                                                  </td>
+                                              </tr>
+                                          </table>
+                                      </td>
+                                      <td class="table_right"
+                                          style="text-align: right;vertical-align: top;padding-left: 5px">
+                                          <img src="images/table/table_right.png" alt=""/>
+                                      </td>
+                                  </tr>
+                                  
+                                  <tr>
+                                      <td class="table_column_bg"></td>
+                                      <td colspan="2" class="table_column_bg tech_id"
+                                          style="text-align: left; padding-top: 8px">
+                                          <table style="width:100%">
+
+                                              <tr>
+                                                  <td class="tech_id nowrap">Technikai azonosító
+                                                      : NT5C01
+                                                  </td>
+                                                  
+                                                  <td class="tech_id nowrap">
+                                                      | Megjelenített cellák száma:
+                                                  </td>
+                                                  <td class="tech_id nowrap"
+                                                      style="text-align: left; padding-left: 8px">
+                                                  </td>
+                                                  <td></td>
+                                                  <td class="tech_id nowrap" style="text-align: left;">
+                                                      | Online felhasználók száma
+                                                      : 185
+                                                  </td>
+                                                  <td class="tech_id" style="width:100%; text-align: right;">
+                                                      
+                                                      A sárga színnel jelzett cellák adatvédelem miatt nem jeleníthetők meg.
+                                                      
+                                                  </td>
+                                              </tr>
+                                          </table>
+                                      </td>
+                                  </tr>
+                              </table>
+                          </div>
+                      </form>
+                  </td>
+              </tr>
+              <tr>
+                  <td class="table_bottom_left"><img style="margin-left: -1px"
+                                                     src="images/table/table_bottom_left.png" alt=""/></td>
+                  <td class="table_bottom"></td>
+                  <td class="table_bottom_right"></td>
+              </tr>
+          </table>
+      </td>
+  </tr>
+
+  <!-- FOOTER -->
+  <tr>
+      
+      <td colspan="2" style="padding: 8px 0 0 0; text-align: center;" class="logout nowrap">
+          
+          <a class="nolink logout"
+             href="https://www.ksh.hu/copyright"
+             target="_blank">
+              © 2026 KSH
+          </a>
+          
+      </td>
+  </tr>
+  </table>
+
+  <!-- Javascripts at the bottom of the page -->
+  <script type="text/javascript" src="includes/lib/prototype.js"></script>
+  <script type="text/javascript" src="includes/lib/scriptaculous.js?load=effects"></script>
+  <script type="text/javascript" src="includes/modalbox.js"></script>
+  <script type="text/javascript" src="js/kshFunctions.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,1272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta http-equiv="cache-control" content="no-cache"/>
+	<meta http-equiv="Expires" content="-1"/>
+	<meta http-equiv="Pragma" content="no-cache"/>
+	<meta name="description" content="KSH Statinfo" />
+	<meta name="keywords" content="KSH,Statinfo,Analyse,OLAP,Essbase" />
+	<meta name="robots" content="index, follow" />
+
+	<title>KSH Statinfo v42 | Témakör választó</title>
+	<link rel="stylesheet" type="text/css" href="css/ksh.css"/>
+	<link rel="stylesheet" href="includes/modalbox.css" type="text/css" media="screen" />
+
+	<!-- javascript functions -->
+	<script type="text/javascript">
+		var contextPath = "/Statinfo";
+	</script>
+
+</head>
+
+<body onload="checkJs(); setClientProps(); checkResolution('Az ajánlott minimális felbontás 1024x768')">
+
+
+
+<div class="tooltip" id="tooltip"></div>
+
+<div style="height: 100%; margin: 0px 5px 0px 5px;">
+
+<table cellspacing="0" cellpadding="0" style="width: 100%; height: 100%;">
+
+<!-- HEADER -->
+<tr>
+	<td style="width: 12px"></td>
+	<td style="text-align: left">
+		<table>
+		<tr>
+
+
+
+
+
+			<td style="padding-left: 90px;width:100%;">
+			<div id="crumbs" style="color:rgb(102, 102, 102)">
+			
+			
+				
+			</div>
+				</td>
+			<td class="errorMessage nowrap" style="padding-left: 20px">
+				
+				<span id="resolution" class="warning"></span>
+				<span id="jsWarning" class="warning"></span>
+			</td>
+		</tr>
+		</table>
+	</td>
+	<td>
+		<table style="float: right"><tr>
+		<!-- user -->
+		
+		
+		<!-- number of users -->
+
+			
+
+		<!-- help -->
+		<td  class="logout nowrap">
+			<a class="nolink logout" href=""
+					onclick="window.open('help/KSH_Statinfo_Felhasznaloi_Kezikonyv.pdf')">
+			     Súgó
+			  </a>
+		</td>			
+		<!-- calendar -->
+		<td  class="logout nowrap">
+			| <a class="nolink logout" href="https://www.ksh.hu/tajekoztatasi-adatbazis-naptar"
+					onclick="window.open('https://www.ksh.hu/tajekoztatasi-adatbazis-naptar'); return false;">
+			     Naptár
+			  </a>
+		</td>
+		<!-- language -->		
+		
+			
+			<td  class="logout nowrap">
+				| <a class="nolink logout" href="themeSelector.jsp?&amp;lang=en">
+					English
+				</a>
+			</td>
+			
+		
+	<!-- copyright -->
+
+		<!-- logout -->
+		
+		
+		</tr></table>
+	</td>
+	<td style="width: 9px"></td>
+</tr>
+
+<!-- USER NOTIFICATION BAR -->
+<tr>
+	<td colspan="4">
+	
+	</td>
+</tr>
+
+<!-- MAINPANEL -->
+<!-- header -->
+<tr>
+	<td class="mainheader_left"></td>
+	<td class="mainheader">
+			<!-- title -->
+			<table cellpadding="0" cellspacing="0">
+			<tr>
+				<td rowspan="2"><img src="images/statinfo_logo.png" alt="" style="margin-right: 10px;"/></td>
+				<td class="themes_title" style="vertical-align: bottom">Tájékoztatási adatbázis</td>
+			</tr>
+			<tr>
+				
+				
+				<td class="themes_subtitle" style="vertical-align: top">Szakstatisztikák témák szerint</td>
+				
+			</tr>
+			</table>
+	</td>
+	<!-- search / help button -->
+	<td class="mainheader">
+		<form action="HeaderServlet" method="post" style="margin: 0px 0px 0px 0px;">
+		<table cellpadding="0" cellspacing="0" style="width: 100%;">
+		<tr>
+			<td style="vertical-align: middle; text-align: right; width: 100%">
+				
+				<input type="text" style="display: none"/>
+				<input type="text" class="textfield" name="searchfield"/>
+			</td>
+			<td><input type="image" id="searchButton" name="search" src="images/themes/searchButton.png" style="vertical-align: top" value="Search"
+				onmouseover="this.src='images/themes/searchButtonMO.png'" onmouseout="this.src='images/themes/searchButton.png'"/></td>
+			<td><input type="image" name="open" src="images/themes/openButton.png" style="vertical-align: top" value="Open"
+				onmouseover="this.src='images/themes/openButtonMO.png'" onmouseout="this.src='images/themes/openButton.png'"/></td>
+			<td>
+
+
+
+
+			</td>
+			<td>
+
+
+
+
+
+
+			</td>
+		</tr>
+		</table>
+		</form>
+	</td>
+	<td class="mainheader_right"></td>
+</tr>
+
+<!-- content -->
+<tr style="height: 100%">
+	<td>
+		<table cellspacing="0" cellpadding="0" style="width: 100%; height: 100%;">
+			<tr style="height: 240px"><td class="maintable_topleft"></td></tr>
+			<tr style="height: 100%"><td class="maintable_left"></td></tr>
+			<tr style="height: 243px"><td class="maintable_bottomleft"></td></tr>
+		</table>
+	</td>
+	<td colspan="2" align="center">
+
+		<!-- THEMES -->
+		<table class="themes" cellspacing="0" cellpadding="0" style="width: 100%; height: 100%;">
+		<tr>
+			<td colspan="3" style="background-color: white; height: 10px"></td>
+		</tr>
+		<tr style="height: 100%; ">
+			<td class="themes_left"></td>
+			<td style="height: 100%; vertical-align: top;">
+				<div style="text-align: center; height: 100%;">
+					
+
+
+
+
+
+
+
+
+
+
+
+<table class="themes" style="height: 97%; margin: 0px auto; width:100%;">
+
+<tr>
+<td style="height: 30%; width:32%;">
+<div id="html" class="main_container" style="overflow-y: scroll; overflow-x:hidden; height:800px;">
+			<ul>
+						
+						<li id="1A" data-jstree='{ "opened" : true }' class="bg_orange">Népesség- és társadalomstatisztika
+ 							<ul>
+						
+										<li class="bg_dblue">Népesség és népmozgalom
+										<ul>								
+										
+										<li class="bg_dblue" id="AAAA" value="AAAA" onClick="storeSelectedTheme('AAAA');">
+										Népesség száma, összetétele - népszámlálás</li>
+										
+										<li class="bg_dblue" id="AAAB" value="AAAB" onClick="storeSelectedTheme('AAAB');">
+										Továbbvezetett népesség</li>
+										
+										<li class="bg_dblue" id="AAAC" value="AAAC" onClick="storeSelectedTheme('AAAC');">
+										Háztartástípus, családösszetétel, életviszonyok - népszámlálás</li>
+										
+										<li class="bg_dblue" id="AABA" value="AABA" onClick="storeSelectedTheme('AABA');">
+										Élveszületés</li>
+										
+										<li class="bg_dblue" id="AABB" value="AABB" onClick="storeSelectedTheme('AABB');">
+										Halálozás</li>
+										
+										<li class="bg_dblue" id="AABC" value="AABC" onClick="storeSelectedTheme('AABC');">
+										Házasságkötés</li>
+										
+										<li class="bg_dblue" id="AABD" value="AABD" onClick="storeSelectedTheme('AABD');">
+										Válás</li>
+										
+										<li class="bg_dblue" id="AABE" value="AABE" onClick="storeSelectedTheme('AABE');">
+										Magzati veszteség</li>
+										
+										<li class="bg_dblue" id="AACA" value="AACA" onClick="storeSelectedTheme('AACA');">
+										Mobilitás - népszámlálás</li>
+										
+										<li class="bg_dblue" id="AACB" value="AACB" onClick="storeSelectedTheme('AACB');">
+										Belföldi vándorlás</li>
+										
+										<li class="bg_dblue" id="AACC" value="AACC" onClick="storeSelectedTheme('AACC');">
+										Nemzetközi vándorlás</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Munkaerő
+										<ul>								
+										
+										<li class="bg_dblue" id="ABAA" value="ABAA" onClick="storeSelectedTheme('ABAA');">
+										Foglalkoztatás - népszámlálás</li>
+										
+										<li class="bg_dblue" id="ABBA" value="ABBA" onClick="storeSelectedTheme('ABBA');">
+										Munkaerő-piaci részvétel</li>
+										
+										<li class="bg_dblue" id="ABCA" value="ABCA" onClick="storeSelectedTheme('ABCA');">
+										Keresetek</li>
+										
+										<li class="bg_dblue" id="ABCB" value="ABCB" onClick="storeSelectedTheme('ABCB');">
+										Munkaerő költség</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Oktatás
+										<ul>								
+										
+										<li class="bg_dblue" id="ACAA" value="ACAA" onClick="storeSelectedTheme('ACAA');">
+										Iskolázottság - népszámlálás</li>
+										
+										<li class="bg_dblue" id="ACBA" value="ACBA" onClick="storeSelectedTheme('ACBA');">
+										Iskolarendszerű oktatás - köznevelés, szakképzés</li>
+										
+										<li class="bg_dblue" id="ACBB" value="ACBB" onClick="storeSelectedTheme('ACBB');">
+										Iskolarendszerű oktatás - felsőoktatás</li>
+										
+										<li class="bg_dblue" id="ACCA" value="ACCA" onClick="storeSelectedTheme('ACCA');">
+										Egész életen át tartó tanulás (felnőttek képzésben való részvétele)</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Egészségügy
+										<ul>								
+										
+										<li class="bg_dblue" id="ADAC" value="ADAC" onClick="storeSelectedTheme('ADAC');">
+										Megbetegedések, balesetek</li>
+										
+										<li class="bg_dblue" id="ADBA" value="ADBA" onClick="storeSelectedTheme('ADBA');">
+										Egészségügyi alapellátás</li>
+										
+										<li class="bg_dblue" id="ADBB" value="ADBB" onClick="storeSelectedTheme('ADBB');">
+										Megelőzés</li>
+										
+										<li class="bg_dblue" id="ADCA" value="ADCA" onClick="storeSelectedTheme('ADCA');">
+										Járóbeteg-szakellátás</li>
+										
+										<li class="bg_dblue" id="ADCB" value="ADCB" onClick="storeSelectedTheme('ADCB');">
+										Fekvőbeteg-gyógyintézeti ellátás</li>
+										
+										<li class="bg_dblue" id="ADCD" value="ADCD" onClick="storeSelectedTheme('ADCD');">
+										Egyéb egészségügyi ellátások</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Jövedelem és fogyasztás
+										<ul>								
+										
+										<li class="bg_dblue" id="AEAA" value="AEAA" onClick="storeSelectedTheme('AEAA');">
+										Fogyasztás színvonala, szerkezete</li>
+										
+										<li class="bg_dblue" id="AEBA" value="AEBA" onClick="storeSelectedTheme('AEBA');">
+										Jövedelmek, szegénység</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Szociális ellátás
+										<ul>								
+										
+										<li class="bg_dblue" id="AFAA" value="AFAA" onClick="storeSelectedTheme('AFAA');">
+										Nyugdíjak, ellátások, járadékok és egyéb járandóságok</li>
+										
+										<li class="bg_dblue" id="AFAB" value="AFAB" onClick="storeSelectedTheme('AFAB');">
+										Egészségbiztosítási ellátások</li>
+										
+										<li class="bg_dblue" id="AFAC" value="AFAC" onClick="storeSelectedTheme('AFAC');">
+										Családtámogatás</li>
+										
+										<li class="bg_dblue" id="AFAD" value="AFAD" onClick="storeSelectedTheme('AFAD');">
+										Segélyezés</li>
+										
+										<li class="bg_dblue" id="AFBA" value="AFBA" onClick="storeSelectedTheme('AFBA');">
+										Gyermekjóléti ellátások és gyermekvédelem</li>
+										
+										<li class="bg_dblue" id="AFBB" value="AFBB" onClick="storeSelectedTheme('AFBB');">
+										Szociális szolgáltatások</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Lakás, kommunális ellátás
+										<ul>								
+										
+										<li class="bg_dblue" id="AGAA" value="AGAA" onClick="storeSelectedTheme('AGAA');">
+										Épület, lakás - népszámlálás</li>
+										
+										<li class="bg_dblue" id="AGBA" value="AGBA" onClick="storeSelectedTheme('AGBA');">
+										Lakásállomány</li>
+										
+										<li class="bg_dblue" id="AGCA" value="AGCA" onClick="storeSelectedTheme('AGCA');">
+										Önkormányzati ingatlanvagyon</li>
+										
+										<li class="bg_dblue" id="AGEA" value="AGEA" onClick="storeSelectedTheme('AGEA');">
+										Építési engedélyek</li>
+										
+										<li class="bg_dblue" id="AGFA" value="AGFA" onClick="storeSelectedTheme('AGFA');">
+										Lakásépítés, -megszűnés</li>
+										
+										<li class="bg_dblue" id="AGGA" value="AGGA" onClick="storeSelectedTheme('AGGA');">
+										Kommunális ellátás</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Kultúra, sport
+										<ul>								
+										
+										<li class="bg_dblue" id="AIAA" value="AIAA" onClick="storeSelectedTheme('AIAA');">
+										Televízió- és rádióműsor</li>
+										
+										<li class="bg_dblue" id="AIAC" value="AIAC" onClick="storeSelectedTheme('AIAC');">
+										Könyvkiadás</li>
+										
+										<li class="bg_dblue" id="AIAD" value="AIAD" onClick="storeSelectedTheme('AIAD');">
+										Mozi, film</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Időfelhasználás, időmérleg
+										<ul>								
+										
+										<li class="bg_dblue" id="AKAA" value="AKAA" onClick="storeSelectedTheme('AKAA');">
+										Időfelhasználás, időmérleg</li>
+										
+										</ul>
+										</li>
+						
+							</ul>
+						</li>			
+						
+						<li id="1B" data-jstree='{ "opened" : true }' class="bg_orange">Gazdaságstatisztika
+ 							<ul>
+						
+										<li class="bg_dblue">Gazdasági számlák
+										<ul>								
+										
+										<li class="bg_dblue" id="BBAA" value="BBAA" onClick="storeSelectedTheme('BBAA');">
+										GDP termelése, éves</li>
+										
+										<li class="bg_dblue" id="BBAD" value="BBAD" onClick="storeSelectedTheme('BBAD');">
+										GDP felhasználása, éves</li>
+										
+										<li class="bg_dblue" id="BBAF" value="BBAF" onClick="storeSelectedTheme('BBAF');">
+										Jövedelemszámlák, éves</li>
+										
+										<li class="bg_dblue" id="BBAG" value="BBAG" onClick="storeSelectedTheme('BBAG');">
+										Jövedelemszámlák, negyedéves</li>
+										
+										<li class="bg_dblue" id="BBAJ" value="BBAJ" onClick="storeSelectedTheme('BBAJ');">
+										Kormányzati számlák, éves</li>
+										
+										<li class="bg_dblue" id="BBAL" value="BBAL" onClick="storeSelectedTheme('BBAL');">
+										Forrás- és felhasználástáblák, ÁKM</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Gazdasági szervezetek statisztikája
+										<ul>								
+										
+										<li class="bg_dblue" id="BCAA" value="BCAA" onClick="storeSelectedTheme('BCAA');">
+										Gazdasági szervezetek (regisztrált, működő)</li>
+										
+										<li class="bg_dblue" id="BCAB" value="BCAB" onClick="storeSelectedTheme('BCAB');">
+										Nonprofit szervezetek</li>
+										
+										<li class="bg_dblue" id="BCBA" value="BCBA" onClick="storeSelectedTheme('BCBA');">
+										Vállalkozások éves teljesítménymutatói</li>
+										
+										<li class="bg_dblue" id="BCBB" value="BCBB" onClick="storeSelectedTheme('BCBB');">
+										Vállalkozások negyedéves teljesítménymutatói</li>
+										
+										<li class="bg_dblue" id="BCBC" value="BCBC" onClick="storeSelectedTheme('BCBC');">
+										Külföldi leányvállalatok tevékenysége (FATS)</li>
+										
+										<li class="bg_dblue" id="BCCA" value="BCCA" onClick="storeSelectedTheme('BCCA');">
+										Negyedéves beruházásstatisztikai jelentés</li>
+										
+										<li class="bg_dblue" id="BCCB" value="BCCB" onClick="storeSelectedTheme('BCCB');">
+										Éves beruházásstatisztikai jelentések</li>
+										
+										<li class="bg_dblue" id="BCDA" value="BCDA" onClick="storeSelectedTheme('BCDA');">
+										Ipari termelés, értékesítés és rendelésállomány</li>
+										
+										<li class="bg_dblue" id="BCDB" value="BCDB" onClick="storeSelectedTheme('BCDB');">
+										Ipari termékek</li>
+										
+										<li class="bg_dblue" id="BCEA" value="BCEA" onClick="storeSelectedTheme('BCEA');">
+										Belkereskedelmi egységek, üzletek</li>
+										
+										<li class="bg_dblue" id="BCEB" value="BCEB" onClick="storeSelectedTheme('BCEB');">
+										Kiskereskedelmi forgalom üzlettípusonként</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Ágazati gazdaságstatisztika
+										<ul>								
+										
+										<li class="bg_dblue" id="BDAA" value="BDAA" onClick="storeSelectedTheme('BDAA');">
+										Földhasználat</li>
+										
+										<li class="bg_dblue" id="BDAC" value="BDAC" onClick="storeSelectedTheme('BDAC');">
+										Növénytermesztés</li>
+										
+										<li class="bg_dblue" id="BDAE" value="BDAE" onClick="storeSelectedTheme('BDAE');">
+										Állatállomány és állati termékek</li>
+										
+										<li class="bg_dblue" id="BDAJ" value="BDAJ" onClick="storeSelectedTheme('BDAJ');">
+										Gazdaságszerkezet - mezőgazdaság</li>
+										
+										<li class="bg_dblue" id="BDAK" value="BDAK" onClick="storeSelectedTheme('BDAK');">
+										Mezőgazdasági számlarendszer</li>
+										
+										<li class="bg_dblue" id="BDBA" value="BDBA" onClick="storeSelectedTheme('BDBA');">
+										Az erdőgazdálkodási tevékenység tényszámai</li>
+										
+										<li class="bg_dblue" id="BDCC" value="BDCC" onClick="storeSelectedTheme('BDCC');">
+										Energiamérlegek</li>
+										
+										<li class="bg_dblue" id="BDDA" value="BDDA" onClick="storeSelectedTheme('BDDA');">
+										Építőipar</li>
+										
+										<li class="bg_dblue" id="BDEC" value="BDEC" onClick="storeSelectedTheme('BDEC');">
+										Járműállomány</li>
+										
+										<li class="bg_dblue" id="BDED" value="BDED" onClick="storeSelectedTheme('BDED');">
+										Közlekedési balesetek</li>
+										
+										<li class="bg_dblue" id="BDFA" value="BDFA" onClick="storeSelectedTheme('BDFA');">
+										Vasúti szállítás (áru és személy)</li>
+										
+										<li class="bg_dblue" id="BDFB" value="BDFB" onClick="storeSelectedTheme('BDFB');">
+										Közúti teherszállítás</li>
+										
+										<li class="bg_dblue" id="BDFC" value="BDFC" onClick="storeSelectedTheme('BDFC');">
+										Közúti személyszállítás</li>
+										
+										<li class="bg_dblue" id="BDFF" value="BDFF" onClick="storeSelectedTheme('BDFF');">
+										Légi szállítás (áru- és személy)</li>
+										
+										<li class="bg_dblue" id="BDGA" value="BDGA" onClick="storeSelectedTheme('BDGA');">
+										Szálláshely-szolgáltatás</li>
+										
+										<li class="bg_dblue" id="BDGD" value="BDGD" onClick="storeSelectedTheme('BDGD');">
+										Turisztikai kereslet</li>
+										
+										<li class="bg_dblue" id="BDGE" value="BDGE" onClick="storeSelectedTheme('BDGE');">
+										Vendéglátóhelyek (száma, bevétele, forgalma)</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Külkereskedelem és fizetési mérleg
+										<ul>								
+										
+										<li class="bg_dblue" id="BFAA" value="BFAA" onClick="storeSelectedTheme('BFAA');">
+										Külkereskedelmi termékforgalom</li>
+										
+										<li class="bg_dblue" id="BFAB" value="BFAB" onClick="storeSelectedTheme('BFAB');">
+										Szolgáltatás-külkereskedelem</li>
+										
+										<li class="bg_dblue" id="BFBD" value="BFBD" onClick="storeSelectedTheme('BFBD');">
+										Külföldi működőtőke</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Árak
+										<ul>								
+										
+										<li class="bg_dblue" id="BGAA" value="BGAA" onClick="storeSelectedTheme('BGAA');">
+										Fogyasztói árak</li>
+										
+										<li class="bg_dblue" id="BGBA" value="BGBA" onClick="storeSelectedTheme('BGBA');">
+										Lakáspiaci árak</li>
+										
+										<li class="bg_dblue" id="BGCA" value="BGCA" onClick="storeSelectedTheme('BGCA');">
+										Ipari termelői árak</li>
+										
+										<li class="bg_dblue" id="BGDA" value="BGDA" onClick="storeSelectedTheme('BGDA');">
+										Építőipari termelői árak</li>
+										
+										<li class="bg_dblue" id="BGEA" value="BGEA" onClick="storeSelectedTheme('BGEA');">
+										Mezőgazdasági termelői árak</li>
+										
+										<li class="bg_dblue" id="BGEB" value="BGEB" onClick="storeSelectedTheme('BGEB');">
+										Mezőgazdasági ráfordítási árak</li>
+										
+										<li class="bg_dblue" id="BGFA" value="BGFA" onClick="storeSelectedTheme('BGFA');">
+										Külkereskedelmi árak</li>
+										
+										<li class="bg_dblue" id="BGGA" value="BGGA" onClick="storeSelectedTheme('BGGA');">
+										Szolgáltatási kibocsátási árak</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Tudomány és technológia
+										<ul>								
+										
+										<li class="bg_dblue" id="BHAA" value="BHAA" onClick="storeSelectedTheme('BHAA');">
+										Kutatás-fejlesztés</li>
+										
+										<li class="bg_dblue" id="BHBA" value="BHBA" onClick="storeSelectedTheme('BHBA');">
+										Innováció</li>
+										
+										</ul>
+										</li>
+						
+							</ul>
+						</li>			
+						
+						<li id="1C" data-jstree='{ "opened" : true }' class="bg_orange">Környezetstatisztika és több területet átfogó statisztika
+ 							<ul>
+						
+										<li class="bg_dblue">Környezet
+										<ul>								
+										
+										<li class="bg_dblue" id="CABA" value="CABA" onClick="storeSelectedTheme('CABA');">
+										Levegőszennyezés</li>
+										
+										<li class="bg_dblue" id="CABB" value="CABB" onClick="storeSelectedTheme('CABB');">
+										Szennyvíz</li>
+										
+										<li class="bg_dblue" id="CABC" value="CABC" onClick="storeSelectedTheme('CABC');">
+										Hulladék</li>
+										
+										<li class="bg_dblue" id="CAEA" value="CAEA" onClick="storeSelectedTheme('CAEA');">
+										Környezetvédelmi ráfordítások, ipar</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Területi statisztika
+										<ul>								
+										
+										<li class="bg_dblue" id="CBBA" value="CBBA" onClick="storeSelectedTheme('CBBA');">
+										Települési, járási statisztika</li>
+										
+										</ul>
+										</li>
+						
+										<li class="bg_dblue">Több területet átfogó statisztika szegénység és társadalmi témákra
+										<ul>								
+										
+										<li class="bg_dblue" id="CCBA" value="CCBA" onClick="storeSelectedTheme('CCBA');">
+										Távközlés (vezetékes és mobil) és műsorszórás</li>
+										
+										<li class="bg_dblue" id="CCBC" value="CCBC" onClick="storeSelectedTheme('CCBC');">
+										Internetszolgáltatás</li>
+										
+										<li class="bg_dblue" id="CCBD" value="CCBD" onClick="storeSelectedTheme('CCBD');">
+										Információtechnológiai szolgáltatás (IT)</li>
+										
+										<li class="bg_dblue" id="CCBE" value="CCBE" onClick="storeSelectedTheme('CCBE');">
+										Információs és kommunikációs eszközök felhasználása, elektronikus kereskedelem</li>
+										
+										</ul>
+										</li>
+						
+							</ul>
+						</li>			
+						
+<!-- 						<li id="NEWS" data-jstree='{ "opened" : false }' value="NEWS" class="bg_orange" onClick="storeSelectedTheme('NEWS');">NEWS</li>					 -->
+			</ul>
+</div>
+</td>
+<td style="height: 30%; width:68%;">
+<div style="overflow-y: scroll; overflow-x: hidden; height:800px;">
+
+	
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div  id="hom_datas">
+
+
+<div id="inProgress" class="inProgressText" style="display:none; text-align: center">
+	Az adatkör megnyitása folyamatban. Kérem, várjon!
+</div>
+
+<table class="hatable" cellspacing="0" cellpadding="0">
+
+
+
+
+	<td colspan="6" class="ha_closed_title_blue">
+		Továbbvezetett népesség
+	</td>
+<!-- YEAR DATA -->
+
+<tr>
+	<td colspan="6" class="ha_year_title">
+		Éves adatok
+	</td>
+</tr>
+
+<tr title="">
+	<td class="hapanel"></td>
+	<td class="haicon"><a class="szalink" href="QueryServlet?ha=NT6C01" onclick="openHa('NT6C01')"><img src="images/themes/haIcon_web.png" alt="" /></a></td>
+	<td class="hapanel" style="width: 100%;">
+		<div><a class="nolink hacat_title szalink" href="QueryServlet?ha=NT6C01" id="NT6C01" onclick="openHa('NT6C01')">A továbbszámított népesség száma járások szerint</a></div>
+		<div class="dimensions">Magyarország lakónépessége (2017 - 2026)</div>
+		<div class="dimensions">Dimenziók: Időszak; Korcsoport; Terület; Nem</div>
+	</td>
+	<td class="hapanel"></td>
+	<td class="hapanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="6"></td></tr>
+
+<tr title="">
+	<td class="hapanel"></td>
+	<td class="haicon"><a class="szalink" href="QueryServlet?ha=NT6B01" onclick="openHa('NT6B01')"><img src="images/themes/haIcon_web.png" alt="" /></a></td>
+	<td class="hapanel" style="width: 100%;">
+		<div><a class="nolink hacat_title szalink" href="QueryServlet?ha=NT6B01" id="NT6B01" onclick="openHa('NT6B01')">A továbbszámított népesség száma települések szerint</a></div>
+		<div class="dimensions">Magyarország lakónépessége (2017 - 2026)</div>
+		<div class="dimensions">Dimenziók: Terület; Időszak; Nem</div>
+	</td>
+	<td class="hapanel"></td>
+	<td class="hapanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="6"></td></tr>
+
+<tr title="">
+	<td class="hapanel"></td>
+	<td class="haicon"><a class="szalink" href="QueryServlet?ha=NT2C02" onclick="openHa('NT2C02')"><img src="images/themes/haIcon_web.png" alt="" /></a></td>
+	<td class="hapanel" style="width: 100%;">
+		<div><a class="nolink hacat_title szalink" href="QueryServlet?ha=NT2C02" id="NT2C02" onclick="openHa('NT2C02')">A továbbszámított népesség száma vármegyék és a település jogállása szerint</a></div>
+		<div class="dimensions">Magyarország lakónépessége (2017 - 2026)</div>
+		<div class="dimensions">Dimenziók: Terület; Korév; Nem; Időszak</div>
+	</td>
+	<td class="hapanel"></td>
+	<td class="hapanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="6"></td></tr>
+
+<tr title="">
+	<td class="hapanel"></td>
+	<td class="haicon"><a class="szalink" href="QueryServlet?ha=NT1C04" onclick="openHa('NT1C04')"><img src="images/themes/haIcon_web.png" alt="" /></a></td>
+	<td class="hapanel" style="width: 100%;">
+		<div><a class="nolink hacat_title szalink" href="QueryServlet?ha=NT1C04" id="NT1C04" onclick="openHa('NT1C04')">A továbbszámított népesség száma népességnagyság-kategória szerint</a></div>
+		<div class="dimensions">Magyarország lakónépessége (1990 - 2026)</div>
+		<div class="dimensions">Dimenziók: Korév; Időszak; Terület; Nem</div>
+	</td>
+	<td class="hapanel"></td>
+	<td class="hapanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="6"></td></tr>
+
+<tr title="">
+	<td class="hapanel"></td>
+	<td class="haicon"><a class="szalink" href="QueryServlet?ha=NT1A01" onclick="openHa('NT1A01')"><img src="images/themes/haIcon_web.png" alt="" /></a></td>
+	<td class="hapanel" style="width: 100%;">
+		<div><a class="nolink hacat_title szalink" href="QueryServlet?ha=NT1A01" id="NT1A01" onclick="openHa('NT1A01')">A továbbszámított 15 éves és idősebb népesség száma családi állapot szerint</a></div>
+		<div class="dimensions">Magyarország lakónépessége (1990 - 2026)</div>
+		<div class="dimensions">Dimenziók: Családi állapot; Időszak; Korév; Nem</div>
+	</td>
+	<td class="hapanel"></td>
+	<td class="hapanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="6"></td></tr>
+
+
+
+<!-- INYEAR DATA -->
+
+
+<!-- CLOSED DATA SETS -->
+
+<tr>
+	<td colspan="6" class="ha_closed_title">
+		Archív
+	</td>
+</tr>
+
+
+<!-- CLOSED YEAR DATA -->
+
+<tr>
+	<td colspan="6" class="ha_closedyear_title">
+		Éves adatok
+	</td>
+</tr>
+
+<tr>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedIcon"><a class="szalink" href="QueryServlet?ha=NT5C01" onclick="openHa('NT5C01')">
+	
+		<img src="images/themes/haClosedIcon_web.png" alt=""/>
+	
+	</a></td>
+	<td class="haClosedPanel" style="width: 100%;">
+		<div><a class="nolink szalink hacat_title" href="QueryServlet?ha=NT5C01" id="NT5C01" onclick="openHa('NT5C01')">A továbbszámított népesség száma járások szerint 2015-től</a></div>
+		<div class="dimensions">Magyarország lakónépessége (2015 - 2017)</div>
+		<div class="dimensions">Dimenziók: Korcsoport; Időszak; Terület; Nem</div>
+	</td>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedPanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="5"></td></tr>
+
+<tr>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedIcon"><a class="szalink" href="QueryServlet?ha=NT5B01" onclick="openHa('NT5B01')">
+	
+		<img src="images/themes/haClosedIcon_web.png" alt=""/>
+	
+	</a></td>
+	<td class="haClosedPanel" style="width: 100%;">
+		<div><a class="nolink szalink hacat_title" href="QueryServlet?ha=NT5B01" id="NT5B01" onclick="openHa('NT5B01')">A továbbszámított népesség száma települések szerint 2015-től</a></div>
+		<div class="dimensions">Magyarország lakónépessége (2015 - 2017)</div>
+		<div class="dimensions">Dimenziók: Terület; Időszak; Nem</div>
+	</td>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedPanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="5"></td></tr>
+
+<tr>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedIcon"><a class="szalink" href="QueryServlet?ha=NT4C01" onclick="openHa('NT4C01')">
+	
+		<img src="images/themes/haClosedIcon_web.png" alt=""/>
+	
+	</a></td>
+	<td class="haClosedPanel" style="width: 100%;">
+		<div><a class="nolink szalink hacat_title" href="QueryServlet?ha=NT4C01" id="NT4C01" onclick="openHa('NT4C01')">A továbbszámított népesség száma járások szerint 2013-tól</a></div>
+		<div class="dimensions">Magyarország lakónépessége (2013 - 2014)</div>
+		<div class="dimensions">Dimenziók: Időszak; Terület; Korcsoport; Nem</div>
+	</td>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedPanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="5"></td></tr>
+
+<tr>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedIcon"><a class="szalink" href="QueryServlet?ha=NT4B01" onclick="openHa('NT4B01')">
+	
+		<img src="images/themes/haClosedIcon_web.png" alt=""/>
+	
+	</a></td>
+	<td class="haClosedPanel" style="width: 100%;">
+		<div><a class="nolink szalink hacat_title" href="QueryServlet?ha=NT4B01" id="NT4B01" onclick="openHa('NT4B01')">A továbbszámított népesség száma települések szerint 2013-tól</a></div>
+		<div class="dimensions">Magyarország lakónépessége (2013 - 2014)</div>
+		<div class="dimensions">Dimenziók: Terület; Időszak; Nem</div>
+	</td>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedPanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="5"></td></tr>
+
+<tr>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedIcon"><a class="szalink" href="QueryServlet?ha=NT3C01" onclick="openHa('NT3C01')">
+	
+		<img src="images/themes/haClosedIcon_web.png" alt=""/>
+	
+	</a></td>
+	<td class="haClosedPanel" style="width: 100%;">
+		<div><a class="nolink szalink hacat_title" href="QueryServlet?ha=NT3C01" id="NT3C01" onclick="openHa('NT3C01')">A továbbszámított népesség száma kistérségek szerint 2008-tól</a></div>
+		<div class="dimensions">Magyarország lakónépessége (2008 - 2012)</div>
+		<div class="dimensions">Dimenziók: Korcsoport; Terület; Nem; Időszak</div>
+	</td>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedPanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="5"></td></tr>
+
+<tr>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedIcon"><a class="szalink" href="QueryServlet?ha=NT3B01" onclick="openHa('NT3B01')">
+	
+		<img src="images/themes/haClosedIcon_web.png" alt=""/>
+	
+	</a></td>
+	<td class="haClosedPanel" style="width: 100%;">
+		<div><a class="nolink szalink hacat_title" href="QueryServlet?ha=NT3B01" id="NT3B01" onclick="openHa('NT3B01')">A továbbszámított népesség száma települések szerint 2008-tól</a></div>
+		<div class="dimensions">Magyarország lakónépessége (2008 - 2012)</div>
+		<div class="dimensions">Dimenziók: Terület ; Időszak; Nem</div>
+	</td>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedPanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="5"></td></tr>
+
+<tr>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedIcon"><a class="szalink" href="QueryServlet?ha=NT2C01" onclick="openHa('NT2C01')">
+	
+		<img src="images/themes/haClosedIcon_web.png" alt=""/>
+	
+	</a></td>
+	<td class="haClosedPanel" style="width: 100%;">
+		<div><a class="nolink szalink hacat_title" href="QueryServlet?ha=NT2C01" id="NT2C01" onclick="openHa('NT2C01')">A továbbszámított népesség száma kistérségek szerint</a></div>
+		<div class="dimensions">Magyarország lakónépessége (2004 - 2007)</div>
+		<div class="dimensions">Dimenziók: Időszak; Terület; Korcsoport; Nem</div>
+	</td>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedPanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="5"></td></tr>
+
+<tr>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedIcon"><a class="szalink" href="QueryServlet?ha=NT2B01" onclick="openHa('NT2B01')">
+	
+		<img src="images/themes/haClosedIcon_web.png" alt=""/>
+	
+	</a></td>
+	<td class="haClosedPanel" style="width: 100%;">
+		<div><a class="nolink szalink hacat_title" href="QueryServlet?ha=NT2B01" id="NT2B01" onclick="openHa('NT2B01')">A továbbszámított népesség száma települések szerint</a></div>
+		<div class="dimensions">Magyarország lakónépessége (2004 - 2007)</div>
+		<div class="dimensions">Dimenziók: Időszak; Terület; Nem</div>
+	</td>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedPanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="5"></td></tr>
+
+<tr>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedIcon"><a class="szalink" href="QueryServlet?ha=NT1C02" onclick="openHa('NT1C02')">
+	
+		<img src="images/themes/haClosedIcon_web.png" alt=""/>
+	
+	</a></td>
+	<td class="haClosedPanel" style="width: 100%;">
+		<div><a class="nolink szalink hacat_title" href="QueryServlet?ha=NT1C02" id="NT1C02" onclick="openHa('NT1C02')">A továbbszámított népesség száma megyék és a település jogállása szerint</a></div>
+		<div class="dimensions">Magyarország lakónépessége (1990 - 2017)</div>
+		<div class="dimensions">Dimenziók: Korév; Időszak; Terület; Nem</div>
+	</td>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedPanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="5"></td></tr>
+
+<tr>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedIcon"><a class="szalink" href="QueryServlet?ha=NT1C01" onclick="openHa('NT1C01')">
+	
+		<img src="images/themes/haClosedIcon_web.png" alt=""/>
+	
+	</a></td>
+	<td class="haClosedPanel" style="width: 100%;">
+		<div><a class="nolink szalink hacat_title" href="QueryServlet?ha=NT1C01" id="NT1C01" onclick="openHa('NT1C01')">A továbbszámított népesség száma kistérségek szerint</a></div>
+		<div class="dimensions">Magyarország lakónépessége (1990 - 2003)</div>
+		<div class="dimensions">Dimenziók: Terület; Korcsoport; Időszak; Nem</div>
+	</td>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedPanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="5"></td></tr>
+
+<tr>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedIcon"><a class="szalink" href="QueryServlet?ha=NT1B01" onclick="openHa('NT1B01')">
+	
+		<img src="images/themes/haClosedIcon_web.png" alt=""/>
+	
+	</a></td>
+	<td class="haClosedPanel" style="width: 100%;">
+		<div><a class="nolink szalink hacat_title" href="QueryServlet?ha=NT1B01" id="NT1B01" onclick="openHa('NT1B01')">A továbbszámított népesség száma települések szerint</a></div>
+		<div class="dimensions">Magyarország lakónépessége (1990 - 2003)</div>
+		<div class="dimensions">Dimenziók: Időszak; Terület; Nem</div>
+	</td>
+	<td class="haClosedPanel"></td>
+	<td class="haClosedPanel protectionIcon"></td>
+	<td class="table_shadow_right">
+		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/>
+	</td>
+</tr>
+<tr>
+	<td class="table_shadow_bottomleft">
+		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15px" height="5px"/>
+	</td>
+	<td class="table_shadow_bottom" colspan="4"></td>
+	<td class="table_shadow_bottomright">
+		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/>
+	</td>
+</tr>
+<tr style="height: 10px"><td colspan="5"></td></tr>
+
+
+
+<!-- CLOSED INYEAR DATA -->
+
+
+<!-- LINK TO REQUEST FORM -->
+<!-- <tr> -->
+<!-- 	<td colspan="6" class="ha_closed_title"> -->
+
+<!-- 	</td> -->
+<!-- </tr> -->
+
+<!-- 	<td class="haRequestPanel"></td> -->
+
+<!-- 	<td class="haRequestPanel" style="width: 100%;"> -->
+
+<!-- 	</td> -->
+<!-- 	<td class="haRequestPanel"></td> -->
+<!-- 	<td class="haRequestPanel protectionIcon"></td> -->
+<!-- 	<td class="table_shadow_right"> -->
+<!-- 		<img src="images/themes/table_shadow_topright.png" alt="" width="5px" height="8px"/> -->
+<!-- 	</td> -->
+<!-- </tr> -->
+<!-- <tr> -->
+<!-- 	<td class="table_shadow_bottomleft"> -->
+<!-- 		<img src="images/themes/table_shadow_bottomleft.png" alt="" width="15" height="5"/> -->
+<!-- 	</td> -->
+<!-- 	<td class="table_shadow_bottom" colspan="4"></td> -->
+<!-- 	<td class="table_shadow_bottomright"> -->
+<!-- 		<img src="images/themes/table_shadow_bottomright.png" alt="" width="5px" height="5px"/> -->
+<!-- 	</td> -->
+<!-- </tr> -->
+
+<!-- BACK BUTTON -->
+
+
+
+</table>
+</div>
+
+	
+</div>
+</td>
+</tr>
+
+</table>
+
+				</div>
+			</td>
+			<td class="themes_right"></td>
+		</tr>
+		</table>
+	</td>
+	<td>
+		<table cellspacing="0" cellpadding="0" style="height: 100%;">
+			<tr style="height: 240px"><td class="maintable_topright"></td></tr>
+			<tr style="height: 100%"><td class="maintable_right"></td></tr>
+			<tr style="height: 243px"><td class="maintable_bottomright"></td></tr>
+		</table>
+	</td>
+</tr>
+
+<tr style="height: 11px">
+	<td class="maintable_bottom_leftcorner"><img src="images/themes/maintable_bottom_left.png" alt="" /></td>
+	<td class="maintable_bottom" colspan="2"></td>
+	<td class="maintable_bottom_rightcorner"><img src="images/themes/maintable_bottom_right.png" alt=""/></td>
+</tr>
+
+<!-- FOOTER -->
+<tr>
+	<td colspan="3" style="padding: 8px 0 0 0; text-align: center;" class="logout nowrap">
+		
+		<a class="nolink logout"
+		   href="https://www.ksh.hu/copyright"
+		   target="_blank">
+			© 2026 KSH
+		</a>
+		
+	</td>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</tr>
+
+</table>
+</div>
+	<!-- jquery -->
+    <script type="text/javascript" src="jquery/jquery-assembled_131126.js"></script>
+    <script type="text/javascript">
+    	jQuery.noConflict();
+    </script>
+	<script type="text/javascript" src="includes/lib/prototype.js"></script>
+	<script type="text/javascript" src="includes/lib/scriptaculous.js?load=effects"></script>
+	<script type="text/javascript" src="includes/modalbox.js"></script>
+	<link rel="stylesheet" href="dist/themes/default/style.min.css" />
+	<script type="text/javascript" src="js/jquery.min.js"></script>
+	<script src="dist/jstree.min.js"></script>	
+	<script type="text/javascript" src="js/kshFunctions.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,398 @@
+[
+ {
+  "code": "AAAA",
+  "name": "Népesség száma, összetétele - népszámlálás"
+ },
+ {
+  "code": "AAAB",
+  "name": "Továbbvezetett népesség"
+ },
+ {
+  "code": "AAAC",
+  "name": "Háztartástípus, családösszetétel, életviszonyok - népszámlálás"
+ },
+ {
+  "code": "AABA",
+  "name": "Élveszületés"
+ },
+ {
+  "code": "AABB",
+  "name": "Halálozás"
+ },
+ {
+  "code": "AABC",
+  "name": "Házasságkötés"
+ },
+ {
+  "code": "AABD",
+  "name": "Válás"
+ },
+ {
+  "code": "AABE",
+  "name": "Magzati veszteség"
+ },
+ {
+  "code": "AACA",
+  "name": "Mobilitás - népszámlálás"
+ },
+ {
+  "code": "AACB",
+  "name": "Belföldi vándorlás"
+ },
+ {
+  "code": "AACC",
+  "name": "Nemzetközi vándorlás"
+ },
+ {
+  "code": "ABAA",
+  "name": "Foglalkoztatás - népszámlálás"
+ },
+ {
+  "code": "ABBA",
+  "name": "Munkaerő-piaci részvétel"
+ },
+ {
+  "code": "ABCA",
+  "name": "Keresetek"
+ },
+ {
+  "code": "ABCB",
+  "name": "Munkaerő költség"
+ },
+ {
+  "code": "ACAA",
+  "name": "Iskolázottság - népszámlálás"
+ },
+ {
+  "code": "ACBA",
+  "name": "Iskolarendszerű oktatás - köznevelés, szakképzés"
+ },
+ {
+  "code": "ACBB",
+  "name": "Iskolarendszerű oktatás - felsőoktatás"
+ },
+ {
+  "code": "ACCA",
+  "name": "Egész életen át tartó tanulás (felnőttek képzésben való részvétele)"
+ },
+ {
+  "code": "ADAC",
+  "name": "Megbetegedések, balesetek"
+ },
+ {
+  "code": "ADBA",
+  "name": "Egészségügyi alapellátás"
+ },
+ {
+  "code": "ADBB",
+  "name": "Megelőzés"
+ },
+ {
+  "code": "ADCA",
+  "name": "Járóbeteg-szakellátás"
+ },
+ {
+  "code": "ADCB",
+  "name": "Fekvőbeteg-gyógyintézeti ellátás"
+ },
+ {
+  "code": "ADCD",
+  "name": "Egyéb egészségügyi ellátások"
+ },
+ {
+  "code": "AEAA",
+  "name": "Fogyasztás színvonala, szerkezete"
+ },
+ {
+  "code": "AEBA",
+  "name": "Jövedelmek, szegénység"
+ },
+ {
+  "code": "AFAA",
+  "name": "Nyugdíjak, ellátások, járadékok és egyéb járandóságok"
+ },
+ {
+  "code": "AFAB",
+  "name": "Egészségbiztosítási ellátások"
+ },
+ {
+  "code": "AFAC",
+  "name": "Családtámogatás"
+ },
+ {
+  "code": "AFAD",
+  "name": "Segélyezés"
+ },
+ {
+  "code": "AFBA",
+  "name": "Gyermekjóléti ellátások és gyermekvédelem"
+ },
+ {
+  "code": "AFBB",
+  "name": "Szociális szolgáltatások"
+ },
+ {
+  "code": "AGAA",
+  "name": "Épület, lakás - népszámlálás"
+ },
+ {
+  "code": "AGBA",
+  "name": "Lakásállomány"
+ },
+ {
+  "code": "AGCA",
+  "name": "Önkormányzati ingatlanvagyon"
+ },
+ {
+  "code": "AGEA",
+  "name": "Építési engedélyek"
+ },
+ {
+  "code": "AGFA",
+  "name": "Lakásépítés, -megszűnés"
+ },
+ {
+  "code": "AGGA",
+  "name": "Kommunális ellátás"
+ },
+ {
+  "code": "AIAA",
+  "name": "Televízió- és rádióműsor"
+ },
+ {
+  "code": "AIAC",
+  "name": "Könyvkiadás"
+ },
+ {
+  "code": "AIAD",
+  "name": "Mozi, film"
+ },
+ {
+  "code": "AKAA",
+  "name": "Időfelhasználás, időmérleg"
+ },
+ {
+  "code": "BBAA",
+  "name": "GDP termelése, éves"
+ },
+ {
+  "code": "BBAD",
+  "name": "GDP felhasználása, éves"
+ },
+ {
+  "code": "BBAF",
+  "name": "Jövedelemszámlák, éves"
+ },
+ {
+  "code": "BBAG",
+  "name": "Jövedelemszámlák, negyedéves"
+ },
+ {
+  "code": "BBAJ",
+  "name": "Kormányzati számlák, éves"
+ },
+ {
+  "code": "BBAL",
+  "name": "Forrás- és felhasználástáblák, ÁKM"
+ },
+ {
+  "code": "BCAA",
+  "name": "Gazdasági szervezetek (regisztrált, működő)"
+ },
+ {
+  "code": "BCAB",
+  "name": "Nonprofit szervezetek"
+ },
+ {
+  "code": "BCBA",
+  "name": "Vállalkozások éves teljesítménymutatói"
+ },
+ {
+  "code": "BCBB",
+  "name": "Vállalkozások negyedéves teljesítménymutatói"
+ },
+ {
+  "code": "BCBC",
+  "name": "Külföldi leányvállalatok tevékenysége (FATS)"
+ },
+ {
+  "code": "BCCA",
+  "name": "Negyedéves beruházásstatisztikai jelentés"
+ },
+ {
+  "code": "BCCB",
+  "name": "Éves beruházásstatisztikai jelentések"
+ },
+ {
+  "code": "BCDA",
+  "name": "Ipari termelés, értékesítés és rendelésállomány"
+ },
+ {
+  "code": "BCDB",
+  "name": "Ipari termékek"
+ },
+ {
+  "code": "BCEA",
+  "name": "Belkereskedelmi egységek, üzletek"
+ },
+ {
+  "code": "BCEB",
+  "name": "Kiskereskedelmi forgalom üzlettípusonként"
+ },
+ {
+  "code": "BDAA",
+  "name": "Földhasználat"
+ },
+ {
+  "code": "BDAC",
+  "name": "Növénytermesztés"
+ },
+ {
+  "code": "BDAE",
+  "name": "Állatállomány és állati termékek"
+ },
+ {
+  "code": "BDAJ",
+  "name": "Gazdaságszerkezet - mezőgazdaság"
+ },
+ {
+  "code": "BDAK",
+  "name": "Mezőgazdasági számlarendszer"
+ },
+ {
+  "code": "BDBA",
+  "name": "Az erdőgazdálkodási tevékenység tényszámai"
+ },
+ {
+  "code": "BDCC",
+  "name": "Energiamérlegek"
+ },
+ {
+  "code": "BDDA",
+  "name": "Építőipar"
+ },
+ {
+  "code": "BDEC",
+  "name": "Járműállomány"
+ },
+ {
+  "code": "BDED",
+  "name": "Közlekedési balesetek"
+ },
+ {
+  "code": "BDFA",
+  "name": "Vasúti szállítás (áru és személy)"
+ },
+ {
+  "code": "BDFB",
+  "name": "Közúti teherszállítás"
+ },
+ {
+  "code": "BDFC",
+  "name": "Közúti személyszállítás"
+ },
+ {
+  "code": "BDFF",
+  "name": "Légi szállítás (áru- és személy)"
+ },
+ {
+  "code": "BDGA",
+  "name": "Szálláshely-szolgáltatás"
+ },
+ {
+  "code": "BDGD",
+  "name": "Turisztikai kereslet"
+ },
+ {
+  "code": "BDGE",
+  "name": "Vendéglátóhelyek (száma, bevétele, forgalma)"
+ },
+ {
+  "code": "BFAA",
+  "name": "Külkereskedelmi termékforgalom"
+ },
+ {
+  "code": "BFAB",
+  "name": "Szolgáltatás-külkereskedelem"
+ },
+ {
+  "code": "BFBD",
+  "name": "Külföldi működőtőke"
+ },
+ {
+  "code": "BGAA",
+  "name": "Fogyasztói árak"
+ },
+ {
+  "code": "BGBA",
+  "name": "Lakáspiaci árak"
+ },
+ {
+  "code": "BGCA",
+  "name": "Ipari termelői árak"
+ },
+ {
+  "code": "BGDA",
+  "name": "Építőipari termelői árak"
+ },
+ {
+  "code": "BGEA",
+  "name": "Mezőgazdasági termelői árak"
+ },
+ {
+  "code": "BGEB",
+  "name": "Mezőgazdasági ráfordítási árak"
+ },
+ {
+  "code": "BGFA",
+  "name": "Külkereskedelmi árak"
+ },
+ {
+  "code": "BGGA",
+  "name": "Szolgáltatási kibocsátási árak"
+ },
+ {
+  "code": "BHAA",
+  "name": "Kutatás-fejlesztés"
+ },
+ {
+  "code": "BHBA",
+  "name": "Innováció"
+ },
+ {
+  "code": "CABA",
+  "name": "Levegőszennyezés"
+ },
+ {
+  "code": "CABB",
+  "name": "Szennyvíz"
+ },
+ {
+  "code": "CABC",
+  "name": "Hulladék"
+ },
+ {
+  "code": "CAEA",
+  "name": "Környezetvédelmi ráfordítások, ipar"
+ },
+ {
+  "code": "CBBA",
+  "name": "Települési, járási statisztika"
+ },
+ {
+  "code": "CCBA",
+  "name": "Távközlés (vezetékes és mobil) és műsorszórás"
+ },
+ {
+  "code": "CCBC",
+  "name": "Internetszolgáltatás"
+ },
+ {
+  "code": "CCBD",
+  "name": "Információtechnológiai szolgáltatás (IT)"
+ },
+ {
+  "code": "CCBE",
+  "name": "Információs és kommunikációs eszközök felhasználása, elektronikus kereskedelem"
+ }
+]

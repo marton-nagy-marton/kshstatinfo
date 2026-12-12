@@ -1,0 +1,351 @@
+cube_code,dimension_name,dimension_code,member_code,member_name,parent_code,depth
+NT5C01,Mutatók,,NTAC001,Népesség száma január 1-jén (fő),,0
+NT5C01,Mutatók,,NTAC003,Évközepi népesség száma (fő),,0
+NT5C01,Időszak,,2015,2015. év,,0
+NT5C01,Időszak,,2016,2016. év,,0
+NT5C01,Időszak,,2017,2017. év,,0
+NT5C01,Nem,,N101_TOTAL,Mindösszesen Nem,,0
+NT5C01,Korcsoport,,N103_TOTAL,Mindösszesen Korcsoport,,0
+NT5C01,Terület,,TERU_T150B_TOTAL,Mindösszesen Terület,,0
+LD1A01,Nemek,,L176A_TOTAL,Mindösszesen Nemek,,0
+LD1A01,Nemek,,L176_1,Férfi,,0
+LD1A01,Nemek,,L176_2,Nő,,0
+LD1A01,Mutatók,,LDBA001,Foglalkoztatottak száma nemek szerint (1000 fő),,0
+LD1A01,Időszak,,2001,2001. év,,0
+LD1A01,Időszak,,2001-N1,2001. év 1. negyedév,,0
+LD1A01,Időszak,,2001-N2,2001. év 2. negyedév,,0
+LD1A01,Időszak,,2001-N3,2001. év 3. negyedév,,0
+LD1A01,Időszak,,2001-N4,2001. év 4. negyedév,,0
+LD1A01,Időszak,,2002,2002. év,,0
+LD1A01,Időszak,,2002-N1,2002. év 1. negyedév,,0
+LD1A01,Időszak,,2002-N2,2002. év 2. negyedév,,0
+LD1A01,Időszak,,2002-N3,2002. év 3. negyedév,,0
+LD1A01,Időszak,,2002-N4,2002. év 4. negyedév,,0
+LD1A01,Időszak,,2003,2003. év,,0
+LD1A01,Időszak,,2003-N1,2003. év 1. negyedév,,0
+LD1A01,Időszak,,2003-N2,2003. év 2. negyedév,,0
+LD1A01,Időszak,,2003-N3,2003. év 3. negyedév,,0
+LD1A01,Időszak,,2003-N4,2003. év 4. negyedév,,0
+LD1A01,Időszak,,2004,2004. év,,0
+LD1A01,Időszak,,2004-N1,2004. év 1. negyedév,,0
+LD1A01,Időszak,,2004-N2,2004. év 2. negyedév,,0
+LD1A01,Időszak,,2004-N3,2004. év 3. negyedév,,0
+LD1A01,Időszak,,2004-N4,2004. év 4. negyedév,,0
+LD1A01,Időszak,,2005,2005. év,,0
+LD1A01,Időszak,,2005-N1,2005. év 1. negyedév,,0
+LD1A01,Időszak,,2005-N2,2005. év 2. negyedév,,0
+LD1A01,Időszak,,2005-N3,2005. év 3. negyedév,,0
+LD1A01,Időszak,,2005-N4,2005. év 4. negyedév,,0
+LD1A01,Időszak,,2006,2006. év,,0
+LD1A01,Időszak,,2006-N1,2006. év 1. negyedév,,0
+LD1A01,Időszak,,2006-N2,2006. év 2. negyedév,,0
+LD1A01,Időszak,,2006-N3,2006. év 3. negyedév,,0
+LD1A01,Időszak,,2006-N4,2006. év 4. negyedév,,0
+LD1A01,Időszak,,2007,2007. év,,0
+LD1A01,Időszak,,2007-N1,2007. év 1. negyedév,,0
+LD1A01,Időszak,,2007-N2,2007. év 2. negyedév,,0
+LD1A01,Időszak,,2007-N3,2007. év 3. negyedév,,0
+LD1A01,Időszak,,2007-N4,2007. év 4. negyedév,,0
+LD1A01,Időszak,,2008,2008. év,,0
+LD1A01,Időszak,,2008-N1,2008. év 1. negyedév,,0
+LD1A01,Időszak,,2008-N2,2008. év 2. negyedév,,0
+LD1A01,Időszak,,2008-N3,2008. év 3. negyedév,,0
+LD1A01,Időszak,,2008-N4,2008. év 4. negyedév,,0
+LD1A01,Összevont korcsoportok,,L166_6,Mindösszesen Összevont korcsoportok,,0
+LD1A01,Foglalkozási viszony,,L168C_TOTAL,Mindösszesen Foglalkozási viszony,,0
+LD1A01,Legmagasabb iskolai végzettség (hosszú),,L169_TOTAL,Mindösszesen Legmagasabb iskolai végzettség (hosszú),,0
+LD1A01,Foglalkozási főcsoportok (FEOR 1 szj),,L174B_TOTAL,Mindösszesen Foglalkozási főcsoportok (FEOR 1 szj),,0
+LD1A01,Nemzetgazdasági ágak,,Y029_====,Mindösszesen Nemzetgazdasági ágak,,0
+KA0010,Mutatók,,KAAC002,Nettó súly kg-ban (kg),,0
+KA0010,Mutatók,,KAAC101,Határparitásos érték forintban (Ft),,0
+KA0010,Mutatók,,KAAC105,Határparitásos érték USA dollárban (USD),,0
+KA0010,Mutatók,,KAAC115,Határparitásos érték Euroban (euro),,0
+KA0010,Időszak,,1999,1999. év,,0
+KA0010,Időszak,,1999-F1,1999. év 1. félév,,0
+KA0010,Időszak,,1999-F2,1999. év 2. félév,,0
+KA0010,Időszak,,1999-0102,1999. január - február,,0
+KA0010,Időszak,,1999-0103,1999. január - március,,0
+KA0010,Időszak,,1999-0104,1999. január - április,,0
+KA0010,Időszak,,1999-0105,1999. január - május,,0
+KA0010,Időszak,,1999-0106,1999. január - június,,0
+KA0010,Időszak,,1999-0107,1999. január - július,,0
+KA0010,Időszak,,1999-0108,1999. január - augusztus,,0
+KA0010,Időszak,,1999-0109,1999. január - szeptember,,0
+KA0010,Időszak,,1999-0110,1999. január - október,,0
+KA0010,Időszak,,1999-0111,1999. január - november,,0
+KA0010,Időszak,,1999-0112,1999. január - december,,0
+KA0010,Időszak,,2000,2000. év,,0
+KA0010,Időszak,,2000-F1,2000. év 1. félév,,0
+KA0010,Időszak,,2000-F2,2000. év 2. félév,,0
+KA0010,Időszak,,2000-0102,2000. január - február,,0
+KA0010,Időszak,,2000-0103,2000. január - március,,0
+KA0010,Időszak,,2000-0104,2000. január - április,,0
+KA0010,Időszak,,2000-0105,2000. január - május,,0
+KA0010,Időszak,,2000-0106,2000. január - június,,0
+KA0010,Időszak,,2000-0107,2000. január - július,,0
+KA0010,Időszak,,2000-0108,2000. január - augusztus,,0
+KA0010,Időszak,,2000-0109,2000. január - szeptember,,0
+KA0010,Időszak,,2000-0110,2000. január - október,,0
+KA0010,Időszak,,2000-0111,2000. január - november,,0
+KA0010,Időszak,,2000-0112,2000. január - december,,0
+KA0010,Időszak,,2001,2001. év,,0
+KA0010,Időszak,,2001-F1,2001. év 1. félév,,0
+KA0010,Időszak,,2001-F2,2001. év 2. félév,,0
+KA0010,Időszak,,2001-0102,2001. január - február,,0
+KA0010,Időszak,,2001-0103,2001. január - március,,0
+KA0010,Időszak,,2001-0104,2001. január - április,,0
+KA0010,Időszak,,2001-0105,2001. január - május,,0
+KA0010,Időszak,,2001-0106,2001. január - június,,0
+KA0010,Időszak,,2001-0107,2001. január - július,,0
+KA0010,Időszak,,2001-0108,2001. január - augusztus,,0
+KA0010,Időszak,,2001-0109,2001. január - szeptember,,0
+KA0010,Időszak,,2001-0110,2001. január - október,,0
+KA0010,Időszak,,2001-0111,2001. január - november,,0
+KA0010,Időszak,,2001-0112,2001. január - december,,0
+KA0010,Időszak,,2002,2002. év,,0
+KA0010,Időszak,,2002-F1,2002. év 1. félév,,0
+KA0010,Időszak,,2002-F2,2002. év 2. félév,,0
+KA0010,Időszak,,2002-0102,2002. január - február,,0
+KA0010,Időszak,,2002-0103,2002. január - március,,0
+KA0010,Időszak,,2002-0104,2002. január - április,,0
+KA0010,Időszak,,2002-0105,2002. január - május,,0
+KA0010,Időszak,,2002-0106,2002. január - június,,0
+KA0010,Időszak,,2002-0107,2002. január - július,,0
+KA0010,Időszak,,2002-0108,2002. január - augusztus,,0
+KA0010,Időszak,,2002-0109,2002. január - szeptember,,0
+KA0010,Időszak,,2002-0110,2002. január - október,,0
+KA0010,Időszak,,2002-0111,2002. január - november,,0
+KA0010,Időszak,,2002-0112,2002. január - december,,0
+KA0010,Időszak,,2003,2003. év,,0
+KA0010,Időszak,,2003-F1,2003. év 1. félév,,0
+KA0010,Időszak,,2003-F2,2003. év 2. félév,,0
+KA0010,Időszak,,2003-0102,2003. január - február,,0
+KA0010,Időszak,,2003-0103,2003. január - március,,0
+KA0010,Időszak,,2003-0104,2003. január - április,,0
+KA0010,Időszak,,2003-0105,2003. január - május,,0
+KA0010,Időszak,,2003-0106,2003. január - június,,0
+KA0010,Időszak,,2003-0107,2003. január - július,,0
+KA0010,Időszak,,2003-0108,2003. január - augusztus,,0
+KA0010,Időszak,,2003-0109,2003. január - szeptember,,0
+KA0010,Időszak,,2003-0110,2003. január - október,,0
+KA0010,Időszak,,2003-0111,2003. január - november,,0
+KA0010,Időszak,,2003-0112,2003. január - december,,0
+KA0010,Időszak,,2004,2004. év,,0
+KA0010,Időszak,,2004-F1,2004. év 1. félév,,0
+KA0010,Időszak,,2004-F2,2004. év 2. félév,,0
+KA0010,Időszak,,2004-0102,2004. január - február,,0
+KA0010,Időszak,,2004-0103,2004. január - március,,0
+KA0010,Időszak,,2004-0104,2004. január - április,,0
+KA0010,Időszak,,2004-0105,2004. január - május,,0
+KA0010,Időszak,,2004-0106,2004. január - június,,0
+KA0010,Időszak,,2004-0107,2004. január - július,,0
+KA0010,Időszak,,2004-0108,2004. január - augusztus,,0
+KA0010,Időszak,,2004-0109,2004. január - szeptember,,0
+KA0010,Időszak,,2004-0110,2004. január - október,,0
+KA0010,Időszak,,2004-0111,2004. január - november,,0
+KA0010,Időszak,,2004-0112,2004. január - december,,0
+KA0010,Időszak,,2005,2005. év,,0
+KA0010,Időszak,,2005-F1,2005. év 1. félév,,0
+KA0010,Időszak,,2005-F2,2005. év 2. félév,,0
+KA0010,Időszak,,2005-0102,2005. január - február,,0
+KA0010,Időszak,,2005-0103,2005. január - március,,0
+KA0010,Időszak,,2005-0104,2005. január - április,,0
+KA0010,Időszak,,2005-0105,2005. január - május,,0
+KA0010,Időszak,,2005-0106,2005. január - június,,0
+KA0010,Időszak,,2005-0107,2005. január - július,,0
+KA0010,Időszak,,2005-0108,2005. január - augusztus,,0
+KA0010,Időszak,,2005-0109,2005. január - szeptember,,0
+KA0010,Időszak,,2005-0110,2005. január - október,,0
+KA0010,Időszak,,2005-0111,2005. január - november,,0
+KA0010,Időszak,,2005-0112,2005. január - december,,0
+KA0010,Időszak,,2006,2006. év,,0
+KA0010,Időszak,,2006-F1,2006. év 1. félév,,0
+KA0010,Időszak,,2006-F2,2006. év 2. félév,,0
+KA0010,Időszak,,2006-0102,2006. január - február,,0
+KA0010,Időszak,,2006-0103,2006. január - március,,0
+KA0010,Időszak,,2006-0104,2006. január - április,,0
+KA0010,Időszak,,2006-0105,2006. január - május,,0
+KA0010,Időszak,,2006-0106,2006. január - június,,0
+KA0010,Időszak,,2006-0107,2006. január - július,,0
+KA0010,Időszak,,2006-0108,2006. január - augusztus,,0
+KA0010,Időszak,,2006-0109,2006. január - szeptember,,0
+KA0010,Időszak,,2006-0110,2006. január - október,,0
+KA0010,Időszak,,2006-0111,2006. január - november,,0
+KA0010,Időszak,,2006-0112,2006. január - december,,0
+KA0010,Ország (ld. Módszertan!),,K27A002_TOTAL,Összesen,,0
+KA0010,Termék (SITC 1-2.poz. szerint),,K39A001_TOTAL,Összesen,,0
+KA0010,Ügylettípus (Import),,K89_1==,Import,,0
+KA0010,Ügylettípus (Import),,K89_2==,Export,,0
+UAE101,Mutatók,,UAEE101,Nemzetgazdasági ágazatok és háztartások üvegházha... (ezer tonna CO2 ekvivalens),,0
+UAE101,Mutatók,,UAEE102,Nemzetgazdasági ágazatok és háztartások szén-dioxid (CO2) kibocs... (1000 tonna),,0
+UAE101,Mutatók,,UAEE103,Nemzetgazdasági ágazatok és háztartások szén-dioxid (CO2) kibocs... (1000 tonna),,0
+UAE101,Mutatók,,UAEE104,Nemzetgazdasági ágazatok és háztartások biomasszából származó sz... (1000 tonna),,0
+UAE101,Mutatók,,UAEE105,Nemzetgazdasági ágazatok és háztartások dinitrogén-oxid (N2O) kibocsá... (tonna),,0
+UAE101,Mutatók,,UAEE106,Nemzetgazdasági ágazatok és háztartások metán (CH4) kibocsátása (tonna),,0
+UAE101,Mutatók,,UAEE107,Nemzetgazdasági ágazatok és háztartások fluorozott szé... (tonna CO2 ekvivalens),,0
+UAE101,Mutatók,,UAEE108,Nemzetgazdasági ágazatok és háztartások perfluor-karbo... (tonna CO2 ekvivalens),,0
+UAE101,Mutatók,,UAEE109,Nemzetgazdasági ágazatok és háztartások kén-hexafluori... (tonna CO2 ekvivalens),,0
+UAE101,Mutatók,,UAEE110,Nemzetgazdasági ágazatok és háztartások savasodást oko... (tonna SO2 ekvivalens),,0
+UAE101,Mutatók,,UAEE111,Nemzetgazdasági ágazatok és háztartások nitrogén-oxidok (NOx) kibocsá... (tonna),,0
+UAE101,Mutatók,,UAEE112,Nemzetgazdasági ágazatok és háztartások kén-oxidok (SOx) kibocsátása (tonna),,0
+UAE101,Mutatók,,UAEE113,Nemzetgazdasági ágazatok és háztartások ammónia (NH3) kibocsátása (tonna),,0
+UAE101,Mutatók,,UAEE114,Nemzetgazdasági ágazatok és háztartások ózon-prekurz... (tonna NMVOC ekvivalens),,0
+UAE101,Mutatók,,UAEE115,Nemzetgazdasági ágazatok és háztartások nem metán illékony szerves ve... (tonna),,0
+UAE101,Mutatók,,UAEE116,Nemzetgazdasági ágazatok és háztartások szén-monoxid (CO) kibocsátása (tonna),,0
+UAE101,Mutatók,,UAEE117,Nemzetgazdasági ágazatok és háztartások legfeljebb 10 mikron átmérőjű... (tonna),,0
+UAE101,Mutatók,,UAEE118,"Nemzetgazdasági ágazatok és háztartások legfeljebb 2,5 mikron átmérőj... (tonna)",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_UWAANG==,NG== Nemzetgazdaság összesen,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_ABAAA,"A Mezőgazdaság, erdőgazdaság, halászat",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_AAAA01==,"01== Növénytermesztés, állattenyésztés, vadgazdálkodás és kapcsolódó szolg...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_AAAA02==,02== Erdőgazdálkodás,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_AAAA03==,"03== Halászat, halgazdálkodás",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_BBBBB,"B Bányászat, kőfejtés",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CNCCC,C Feldolgozóipar,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CAATCA==,"10-12 CA Élelmiszer, ital, dohánytermék gyártása",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CBATCB==,"13-15 Textília, ruházat, bőr és bőrtermék gyártása",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CCAAXX==,"16-18 Fafeldolgozás (kivéve: bútor), fonottáru gyártása; Papír, papírtermék ...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CCAA16==,"16== Fafeldolgozás (kivéve: bútor), fonottáru gyártása",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CCAA17==,"17== Papír, papírtermék gyártása",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CCAA18==,18== Nyomdai és egyéb sokszorosítási tevékenység,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CDAA19==,"19== Kokszgyártás, kőolaj-feldolgozás",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CEAA20==,"20== Vegyi anyag, termék gyártása",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CFAA21==,21== Gyógyszergyártás,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CGAAXX==,"22-23 Gumi-, műanyag termék gyártása; Nemfém ásványi termék gyártása",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CGAA22==,"22== Gumi-, műanyag termék gyártása",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CGAA23==,23== Nemfém ásványi termék gyártása,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CHAAXX==,24-25 Fémalapanyag gyártása; Fémfeldolgozási termék gyártása,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CHAA24==,24== Fémalapanyag gyártása,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CHAA25==,25== Fémfeldolgozási termék gyártása,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CIAA26==,"26== Számítógép, elektronikai, optikai termék gyártása",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CJAA27==,27== Villamos berendezés gyártása,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CKAA28==,"28== Gép, gépi berendezés gyártása",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CLAAXX==,29-30 Közúti jármű gyártása; Egyéb jármű gyártása,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CLAA29==,29== Közúti jármű gyártása,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CLAA30==,30== Egyéb jármű gyártása,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CMAXXX==,"31-33 Bútorgyártás; egyéb feldolgozóipari tevékenység; Ipari gép, berendezés...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CMANBG==,31-32 Bútorgyártás; egyéb feldolgozóipari tevékenység,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_CMAA33==,"33== Ipari gép, berendezés, eszköz javítása",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_DDDDD,"D Villamosenergia-, gáz-, gőzellátás, légkondicionálás",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_EEEEE,"E Vízellátás, szennyvíz gyűjtése, kezelése, hulladékgazdálkodás, kármen...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_EEAA36==,"36== Víztermelés, -kezelés, -ellátás",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_EEANSV==,"37-39 Szennyvíz gyűjtése, kezelése, hulladékgazdálkodás; Szennyeződésmentesí...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_FFFFF,F Építőipar,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_GGGGG,"G Kereskedelem, gépjárműjavítás",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_GGAA45==,"45== Gépjármű, motorkerékpár kereskedelme, javítása",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_GGAA46==,"46== Nagykereskedelem (kivéve: jármű, motorkerékpár)",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_GGAA47==,"47== Kiskereskedelem (kivéve: gépjármű, motorkerékpár)",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_HHHHH,"H Szállítás, raktározás",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_HHAA49==,"49== Szárazföldi, csővezetékes szállítás",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_HHAA50==,50== Vízi szállítás,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_HHAA51==,51== Légi szállítás,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_HHAA52==,"52== Raktározás, szállítást kiegészítő tevékenység",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_HHAA53==,"53== Postai, futárpostai tevékenység",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_IIIII,"I Szálláshely-szolgáltatás, vendéglátás",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_JJJJJ,"J Információ, kommunikáció",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_JAAXXX==,"58-60 Kiadói tevékenység; Film, video, televízióműsor gyártása, hangfelvétel...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_JAAA58==,58== Kiadói tevékenység,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_JAANFV==,"59-60 Film, video, televízióműsor gyártása, hangfelvétel-kiadás, műsorösszeá...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_JBAA61==,61== Távközlés,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_JCATJC==,62-63 Információ-technológiai és egyéb információs szolgáltatás,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_KKKKK,"K Pénzügyi, biztosítási tevékenység",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_KKAA64==,"64== Pénzügyi közvetítés (kivéve: biztosítási, nyugdíjpénztári tevékenység)",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_KKAA65==,"65== Biztosítás, viszontbiztosítás, nyugdíjalapok (kivéve: kötelező társad...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_KKAA66==,66== Egyéb pénzügyi tevékenység,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_LLLLL,L Ingatlanügyletek,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_LLAA682A,68A ebből: saját lakás szolgáltatás,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_MMMMM,"M Szakmai, tudományos, műszaki tevékenység",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_MAAXXX==,"69-71 Jogi, számviteli, üzleti tevékenység; Építészmérnöki tevékenység, műsz...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_MAANJO==,"69+70 Jogi, számviteli, üzleti tevékenység",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_MAAA71==,"71== Mérnöki és építészmérnöki tevékenység; műszaki vizsgálat, elemzés",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_MBAA72==,"72== Tudományos kutatás, fejlesztés",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_MCAXXX==,"73-75 Reklám, piackutatás; Egyéb szakmai, tudományos, műszaki tevékenység; Á...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_MCAA73==,"73== Reklám, piackutatás",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_MCANEG==,"74-75 Egyéb szakmai, tudományos, műszaki tevékenység, állat-egészségügyi ell...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_NNNNN,N Adminisztratív és szolgáltatást támogató tevékenység,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_NNAA77==,"77== Kölcsönzés, operatív lízing",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_NNAA78==,78== Munkaerőpiaci szolgáltatás,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_NNAA79==,"79== Utazásközvetítés, utazásszervezés, egyéb foglalás",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_NNANBI==,"80-82 Biztonsági, nyomozói tevékenység, építményüzemeltetés, zöldterület-kez...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_OOOOO,"O Közigazgatás, védelem, kötelező társadalombiztosítás",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_PPPPP,P Oktatás,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_QQQQQ,"Q Humán egészségügyi, szociális ellátás",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_QAAA86==,86== Humán-egészségügyi ellátás,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_QBATQB==,87-88 Szociális ellátás,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_RRRRR,"R Művészet, szórakoztatás, szabadidő",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_RRANAM==,"90-92 Alkotó-, művészeti, szórakoztató tevékenység; könyvtári, levéltári, mú...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_RRAA93==,"93== Sport-, szórakoztató, szabadidős tevékenység",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_SSSSS,S Egyéb szolgáltatás,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_SSAA94==,94== Érdekképviselet,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_SSAA95==,"95== Számítógép, személyi, háztartási cikk javítása",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_SSAA96==,96== Egyéb személyi szolgáltatás,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_TTTTT,"T Háztartás munkaadói tevékenysége, termék elő-állítása, szolgáltatás v...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_UUUUU,U Területen kívüli szervezet,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_XXXXXX==,A háztartások levegőkibocsátásai,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_XXXXXXA=,100== Közlekedés (Levegőkibocsátási számlák),,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_XXXXXXB=,101== Fűtés/hűtés (Levegőkibocsátási számlák),,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_XXXXXXC=,102== Egyéb (Levegőkibocsátási számlák),,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_YYYYY===,Összekötő elemek,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_ZZZZZ===,103== A levegőkibocsátási számlák összesen,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_YYYYYA==,104-107 A nemzeti rezidensek alábbi külföldi tevékenységei nélkül (Levegőkib...,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_YYYYYAA=,104== Külföldön üzemeltetett nemzeti halászhajók (Levegőkibocsátási számlák),,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_YYYYYAB=,105== Szárazföldi közlekedés (Levegőkibocsátási számlák),,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_YYYYYAC=,106== Vízi közlekedés (Levegőkibocsátási számlák),,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_YYYYYAD=,107== Légi közlekedés (Levegőkibocsátási számlák),,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_YYYYYB==,"108-110 A nem rezidensek alábbi, az adott ország területén végzett tevékenys...",,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_YYYYYBA=,108== Szárazföldi közlekedés (Levegőkibocsátási számlák),,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_YYYYYBB=,109== Vízi közlekedés (Levegőkibocsátási számlák),,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_YYYYYBC=,110== Légi közlekedés (Levegőkibocsátási számlák),,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_YYYYYC==,111== Egyéb kiigazítások és statisztikai eltérések,,0
+UAE101,Nemzetgazdasági ágazatok (UAE - Légszennyezés),,Y581_YYYYYD==,112== Teljes szennyezőanyag kibocsátás az UNFCCC/CLRTAP részére történt beje...,,0
+UAE101,Időszak,,1990,1990. év,,0
+UAE101,Időszak,,1991,1991. év,,0
+UAE101,Időszak,,1992,1992. év,,0
+UAE101,Időszak,,1993,1993. év,,0
+UAE101,Időszak,,1994,1994. év,,0
+UAE101,Időszak,,1995,1995. év,,0
+UAE101,Időszak,,1996,1996. év,,0
+UAE101,Időszak,,1997,1997. év,,0
+UAE101,Időszak,,1998,1998. év,,0
+UAE101,Időszak,,1999,1999. év,,0
+UAE101,Időszak,,2000,2000. év,,0
+UAE101,Időszak,,2001,2001. év,,0
+UAE101,Időszak,,2002,2002. év,,0
+UAE101,Időszak,,2003,2003. év,,0
+UAE101,Időszak,,2004,2004. év,,0
+UAE101,Időszak,,2005,2005. év,,0
+UAE101,Időszak,,2006,2006. év,,0
+UAE101,Időszak,,2007,2007. év,,0
+UAE101,Időszak,,2008,2008. év,,0
+UAE101,Időszak,,2009,2009. év,,0
+UAE101,Időszak,,2010,2010. év,,0
+UAE101,Időszak,,2011,2011. év,,0
+UAE101,Időszak,,2012,2012. év,,0
+UAE101,Időszak,,2013,2013. év,,0
+UAE101,Időszak,,2014,2014. év,,0
+UAE101,Időszak,,2015,2015. év,,0
+UAE101,Időszak,,2016,2016. év,,0
+UAE101,Időszak,,2017,2017. év,,0
+UAE101,Időszak,,2018,2018. év,,0
+UAE101,Időszak,,2019,2019. év,,0
+UAE101,Időszak,,2020,2020. év,,0
+UAE101,Időszak,,2021,2021. év,,0
+UAE101,Időszak,,2022,2022. év,,0
+UAE101,Időszak,,2023,2023. év,,0
+UAE101,Időszak,,2024,2024. év,,0
+YE1A02,Mutatók,,YEAA001,A működő vállalkozások száma (db),,0
+YE1A02,Mutatók,,YEAA030,Nettó árbevétel (1000 Ft),,0
+YE1A02,Mutatók,,YEAA031,Termelési érték (1000 Ft),,0
+YE1A02,Mutatók,,YEAA032,Termékek újraeladásából származó bruttó árrés (1000 Ft),,0
+YE1A02,Mutatók,,YEAA033,Hozzáadott érték tényező költségen (1000 Ft),,0
+YE1A02,Mutatók,,YEAA034,Bruttó működési eredmény (1000 Ft),,0
+YE1A02,Mutatók,,YEAA040,Termékek és szolgáltatások összes vásárlása (1000 Ft),,0
+YE1A02,Mutatók,,YEAA041,Változatlan formában újraértékesítésre szánt termékek és szolgáltat... (1000 Ft),,0
+YE1A02,Mutatók,,YEAA045,Személyi jellegű kifizetések (1000 Ft),,0
+YE1A02,Mutatók,,YEAA046,Munkajövedelem (1000 Ft),,0
+YE1A02,Mutatók,,YEAA047,Társadalombiztosítási és egyéb bérjárulékok (1000 Ft),,0
+YE1A02,Időszak,,2001,2001. év,,0
+YE1A02,Időszak,,2002,2002. év,,0
+YE1A02,Időszak,,2003,2003. év,,0
+YE1A02,"TEÁOR'98 - C-I, K, M-O ágazatok",,Y059M_TOTAL,Összesen,,0
+NT5C01,Nem,,N101_1,Férfi,N101_TOTAL,1
+NT5C01,Nem,,N101_2,Nő,N101_TOTAL,1

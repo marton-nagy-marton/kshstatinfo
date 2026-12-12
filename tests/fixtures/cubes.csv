@@ -1,0 +1,10 @@
+theme_code,theme_name,cube_code,cube_title
+AAAA,"Népesség száma, összetétele - népszámlálás",WB1A02,Népesség a fontosabb demográfiai és iskolázottsági és gazdasági aktivitási jellemzők szerint régiónként
+AAAB,Továbbvezetett népesség,NT1A01,A továbbszámított 15 éves és idősebb népesség száma családi állapot szerint
+AAAB,Továbbvezetett népesség,NT5C01,A továbbszámított népesség száma járások szerint 2015-től
+AAAB,Továbbvezetett népesség,NT6C01,A továbbszámított népesség száma járások szerint
+ABBA,Munkaerő-piaci részvétel,LD1A01,Foglalkoztatottak száma nemek szerint
+BCBA,Vállalkozások éves teljesítménymutatói,YE1A02,Teljesítmény mutatók
+BFAA,Külkereskedelmi termékforgalom,KA0010,Feladó/rendeltetési országonkénti termékadatok SITC szerint
+BHAA,Kutatás-fejlesztés,HA0A06,K + F számított létszáma
+CABA,Levegőszennyezés,UAE101,Nemzetgazdasági ágazatok és háztartások üvegházhatású gáz- és légszennyező anyag kibocsátása

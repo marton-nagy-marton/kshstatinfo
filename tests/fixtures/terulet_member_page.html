@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	
+	<meta http-equiv="cache-control" content="no-cache"/>
+	<meta http-equiv="Expires" content="-1"/>
+	<meta http-equiv="Pragma" content="no-cache"/>
+	<link rel="stylesheet" type="text/css" href="css/ksh.css" />
+
+	<!-- javascript functions -->
+    <script type="text/javascript" src="jquery/jquery-assembled_131126.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<script type="text/javascript">
+		var contextPath = "/Statinfo";
+		var language = "hu";
+	</script>
+	<link rel="stylesheet" href="includes/modalbox.css" type="text/css" media="screen" />
+
+	<title>KSH Statinfo v42</title>
+</head>
+
+<body onload="fixPanel(true); jumpHaDetails();" onunload="storeHaDetailsScrollPos();" onclick="hideDiv(event);">
+
+
+
+<div class="tooltip" id="tooltip"></div>
+
+	
+	
+
+	<!-- define help form -->
+	
+
+	
+	
+
+	<!-- HEADER -->
+	<table width="100%" class="headertable">
+	<tr>
+		<td style="text-align: left">
+			<table cellpadding="0" cellspacing="0">
+			<tr>
+
+
+				<td style="padding-left: 225px; color:rgb(102, 102, 102)">
+				<div id="crumbs">
+
+			
+
+			</div>
+				</td>
+			</tr>
+			</table>
+		</td>
+		<!-- logout -->
+		<td>
+			<table style="float: right"><tr>
+			<!-- user -->
+			
+			
+			<!-- help -->
+		<td  class="logout nowrap">
+			<a class="nolink logout" href=""
+					onclick="window.open('help/KSH_Statinfo_Felhasznaloi_Kezikonyv.pdf')">
+			     Súgó
+			  </a>
+		</td>
+		<!-- calendar -->
+		<td  class="logout nowrap">
+			| <a class="nolink logout" target="_blank" href="https://www.ksh.hu/tajekoztatasi-adatbazis-naptar"
+					>
+			     Naptár
+			  </a>
+		</td>
+		<!-- metainformation -->
+		<td  class="logout nowrap">
+			 | <a class="nolink logout" target="_blank"
+				 href="http://www.ksh.hu/apps/meta.objektum?p_lang=HU&p_menu_id=120&p_ot_id=100&p_obj_id=AAAB">
+					Módszertan</a>
+		</td>
+				<!-- language -->
+		
+
+			<td  class="logout nowrap">
+				| <a class="nolink logout" href="haDetails.jsp?lang=en">
+					English
+				</a>
+			</td>
+			
+			<!-- number of users -->
+
+	   	    
+			<!-- logout -->
+			<td class="logout">
+				| <a class="nolink logout" href="LogoutServlet">Kezdőlap</a>
+			</td>
+			
+			
+			</tr></table>
+		</td>
+		<td style="width: 9px"></td>
+	</tr>
+
+	<!-- USER NOTIFICATION BAR -->
+	<tr>
+		<td colspan="4">
+		
+		</td>
+	</tr>
+
+	</table>
+
+	<!-- CONTENT -->
+	<table class="maintable" id="maintable" cellpadding="0" cellspacing="0" style="width: 100%">
+	<tr>
+		<td class="left-panel">
+			<form action="haDetails.jsp" method="post" style="height: 100%">
+				
+
+
+
+
+
+
+
+
+
+<table cellpadding="0" cellspacing="0" style="height: 100%" id="navigator_table">
+<tr>
+<td style="vertical-align: top;">
+
+<!-- NAVIGATOR PANEL -->
+	<table class="navigator_panel" id="navigator_panel" cellspacing="0" cellpadding="0" style="height: 100%">
+	<tr style="width: 100%;">
+		<td class="nav_shadow"></td>
+		<td style="vertical-align: top;">
+			<!-- NAVIGATOR -->
+			<table class="navigator" cellpadding="0" cellspacing="0">
+			<!-- header -->
+		  	<tr class="nav_header">
+		  		<td class="nav_header_left"></td>
+		  		<td class="nav_header" style="font-weight:bold;">Mutatók, dimenziók és dimenzió elemek kiválasztása</td>
+				<td class="nav_header">
+<!-- 					onmouseover="this.style.cursor='pointer'; this.src='images/navigator/helpButtonMO.png'" onmouseout="this.style.cursor='default'; this.src='images/navigator/helpButton.png'" -->
+
+					<img style="padding-right: 5px; padding-left: 6px; display:inline-block;" 
+					onmouseover="showATooltip('Mutatók, dimenziók és dimenzióelemek kiválasztása: itt választható ki mely dimenziók kerüljenek a táblázat sorába vagy oszlopába, milyen sorrendben, ill. mely dimenzió elemek és mutatók legyenek láthatóak. ',event)" 
+					onmouseout="hideTooltip()" alt="" src="images/table/definitions.png">
+					
+					
+				</td>
+				<td class="nav_header_right"></td>
+			</tr>
+		    
+			<tr>
+				<td class="nav_left" style="vertical-align: top;"></td>
+				<td colspan="2" style="vertical-align: top;">
+					<!-- navigator -->
+					
+					<table cellpadding="0" id="navi01">
+<tr>
+<td class="tabbuttonpanel">
+<div class="left">
+<table cellpadding="0">
+<tr>
+<td class="selectedtab_left">
+<img src="images/selectedtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="elements" value="Elemek" title="Elemek felsorolása" class="tab navigatortab selectedtab" onmouseover="this.style.cursor='pointer'"/>
+</td>
+<td class="selectedtab_right">
+<img src="images/selectedtab_right.png" alt=""/>
+</td>
+<td class="notselectedtab_left">
+<img src="images/notselectedtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="search" value="Keres" title="Elemek kiválasztása keresési feltételek alapján" class="tab navigatortab notselectedtab" onmouseover="this.style.cursor='pointer'"/>
+</td>
+<td class="notselectedtab_right">
+<img src="images/notselectedtab_right.png" alt=""/>
+</td>
+<td class="disabledtab_left">
+<img src="images/disabledtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="levels" value="Szintek" title="Elemek kiválasztása hierarchia szintek szerint" class="tab navigatortab disabledtab" disabled="disabled"/>
+</td>
+<td class="disabledtab_right">
+<img src="images/disabledtab_right.png" alt=""/>
+</td>
+<td class="disabledtab_left">
+<img src="images/disabledtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="family" value="Család" title="Elemek kiválasztása egy elem családján belül" class="tab navigatortab disabledtab" disabled="disabled"/>
+</td>
+<td class="disabledtab_right">
+<img src="images/disabledtab_right.png" alt=""/>
+</td>
+<td class="disabledtab_left">
+<img src="images/disabledtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="attribute" value="Ismérvek" title="Elemek kiválasztása csoportosító ismérvek alapján" class="tab navigatortab disabledtab" disabled="disabled"/>
+</td>
+<td class="disabledtab_right">
+<img src="images/disabledtab_right.png" alt=""/>
+</td>
+</tr>
+</table>
+</div>
+</td>
+</tr>
+<tr>
+<th class="dimension-title">
+Terület</th>
+</tr>
+<tr>
+<td class="slicerinfo">
+Több elem együttes kiválasztásához helyezze át a dimenziót a <a href="?wcfd8e1e0c6">
+sorba</a>
+ vagy az <a href="?wcff8198057">
+oszlopba</a>!</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 1em">
+<input type="radio" name="wcf8aae89e4" value="wcf4d2c0f33" id="box-TERU_T150B_TOTAL" checked="checked"/>
+<input type="hidden" name="wcf4d2c0f33.valid" value="x" id="wcf4d2c0f33.valid"/>
+<input type="image" id="wcfa1e7aa26.expand" name="wcfa1e7aa26.expand" src="images/table/expand.png"/>
+Mindösszesen Terület</div>
+</td>
+</tr>
+<tr>
+<td class="memberpanel nowrap">
+<table>
+<tr>
+<td class="memberpanel nowrap">
+</td>
+<td class="memberpanel" style="width: 100%; text-align: right">
+<div class="nowrap">
+ <input type="submit" name="navi01.membernav.ok" value="OK" class="button"/>
+  <input type="submit" name="navi01.membernav.cancel" value="Mégse" class="button"/>
+  <input type="submit" name="navi01.membernav.selectNone" value="Törlés" class="button"/>
+ </div>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+				</td>
+				<td class="nav_right" style="vertical-align: top;"></td>
+			</tr>
+			<tr>
+				<td class="nav_bottomleft"></td>
+				<td colspan="2" class="nav_bottom"></td>
+				<td class="nav_bottomright"></td>
+			</tr>
+			</table>
+		</td>
+	</tr>
+	</table>
+
+</td>
+
+<!-- show / hide -->
+<td style="vertical-align: top; width: 10px;">
+	<table cellpadding="0" cellspacing="0">
+	<tr>
+		<td class="toolbar_shadow"></td>
+	</tr>
+	<tr>
+		<td style="text-align: center;">
+			<div type="image" id="hideNavButton" style="width: 9px; height: 166px; background-image: url('images/navigator/hideNav.png'); cursor: w-resize"
+				title="Szűrő átméretezése" alt="hide" style="margin: 0px 1px 0px 1px;"/>
+		</td>
+	</tr>
+	</table>
+</td>
+</tr></table>
+
+			</form>
+		</td>
+		
+		
+		
+		
+
+		<!-- TABLE PANEL -->
+		<td class="tablepanel">
+			<table class="tablepanel" cellspacing="0" cellpadding="0">
+				<tr>
+					<!-- HEADER -->
+					<td class="toolbar_left"><img src="images/toolbar/toolbar_left.png" alt=""/></td>
+					<td class="toolbar" style="text-align: left">
+						<table cellspacing="0">
+							<tr>
+								<td class="tabletitle">A továbbszámított népesség száma járások szerint 2015-től
+								</td>
+							</tr>
+							<tr>
+								<td class="vonkortitle">Magyarország lakónépessége
+								</td>
+							</tr>
+						</table>
+					</td>
+					<td class="toolbar_right"><img src="images/toolbar/toolbar_right.png" alt=""/></td>
+				</tr>
+				<tr style="height: 100%;">
+					<td colspan="4" class="table_column table_border">
+						<div style="height: 100%; text-align: center">
+							<table class="table_place" cellpadding="0" cellspacing="0"
+								   style="height: 100%; width: 95%; margin: 0px auto">
+								<tr>
+									<td></td>
+									<td>
+										<form action="haDetails.jsp" method="post" style="height: 100%">
+										<!-- tab form -->
+										<table cellpadding="0" cellspacing="0" class="tabpanel">
+											<tr>
+												
+												<td>
+													<table cellpadding="0" cellspacing="0"
+														   style="margin: 0px 1px 0px 0px;">
+														<tr>
+															<td class="selectedtab_left"></td>
+															<td><input name="tab.tab0" type="submit"
+																	   class="tab selectedtab"
+																	   value="Megjegyzés"
+																	   onmouseover="this.style.cursor='pointer';"
+																	   onmouseout="this.style.cursor='default';"/></td>
+															<td class="selectedtab_right"></td>
+														</tr>
+													</table>
+												</td>
+												
+												<td>
+													<table cellpadding="0" cellspacing="0"
+														   style="margin: 0px 1px 0px 0px;">
+														<tr>
+															<td class="notselectedtab_left"></td>
+															<td><input name="tab.tab1" type="submit"
+																	   class="tab notselectedtab"
+																	   value="Mutatók"
+																	   onmouseover="this.style.cursor='pointer';"
+																	   onmouseout="this.style.cursor='default';"/></td>
+															<td class="notselectedtab_right"></td>
+														</tr>
+													</table>
+												</td>
+												<td>
+													<table cellpadding="0" cellspacing="0"
+														   style="margin: 0px 1px 0px 0px;">
+														<tr>
+															<td class="notselectedtab_left"></td>
+															<td><input name="tab.tab2" type="submit"
+																	   class="tab notselectedtab"
+																	   value="Mutató definíciók"
+																	   onmouseover="this.style.cursor='pointer';"
+																	   onmouseout="this.style.cursor='default';"/></td>
+															<td class="notselectedtab_right"></td>
+														</tr>
+													</table>
+												</td>
+												
+											</tr>
+										</table>
+										</form>
+									</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td class="table_shadow" style="width: 7px; vertical-align: top;">
+										<img src="images/table/table_shadow.png" alt=""/>
+									</td>
+									<td style="height: 100%; width: 100%">
+										<table cellpadding="0" cellspacing="0" class="tabletable">
+											<tr>
+												
+												
+												<td class="details details_description">
+													<table style="width: 100%; height: 100%">
+														<tr>
+															<td style="width: 100%; height: 100%"
+																style="text-align: left; padding-left: 10px">
+																<div id="detail_panel" class="detail_panel"
+																	 style="height: 90%;">
+																	<div style="padding: 10px;">
+																		Az adatok 2015?2017 között a 2011. október 1-jei népszámlálás bázisán számított és a 2022. október 1-jei népszámlálás alapján revideált adatok.
+																	</div>
+																	<div align="center">
+																		<form action="haDetails.jsp" method="post" style="height: 100%">
+
+																			<input type="submit"
+																				   value="Tovább a mutatók kiválasztásához"
+																				   name="tab.tab1" class="button"/>
+																		</form>
+																	</div>
+																</div>
+															</td>
+														</tr>
+													</table>
+												</td>
+												
+												
+												
+												
+											</tr>
+										</table>
+									</td>
+									<td class="table_right_details" style="width: 6px"><img
+											src="images/table/table_right_details.png" alt=""/></td>
+								</tr>
+								
+
+								<tr id="errorMessageTr" style='display: none;'>
+									<td colspan="3" class="buttonpanel">
+										<div class="errorMessage" id="errorMessage"
+											 style="font-size: 11pt; background-color: rgb(242,240,227);">
+											
+										</div>
+									</td>
+								</tr>
+								<tr>
+									<td colspan="3" class="buttonpanel">
+										<table cellpadding="0" cellspacing="0" width="100%">
+											<tr>
+												<td style="width: 33%; text-align: left" class="tech_id">
+													Technikai azonosító
+													: NT5C01
+												</td>
+												<td style="width: 33%; text-align: center">
+													<form action="haDetails.jsp" method="post" style="height: 100%">
+														<input type="submit" class="button"
+															   value="Megjelenít"
+															   name="tab.show.button"
+															   onmouseover="this.style.cursor='pointer';"
+															   onmouseout="this.style.cursor='default';"/>
+														<input type="submit" class="button"
+															   value="Vissza"
+															   name="tab.cancel.button"
+															   onmouseover="this.style.cursor='pointer';"
+															   onmouseout="this.style.cursor='default';"/>
+													</form>
+												</td>
+												<td style="width: 33%"></td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+							</table>
+						</div>
+					</td>
+				</tr>
+				<tr>
+					<td class="table_bottom_left"><img src="images/table/table_bottom_left.png" alt=""/></td>
+					<td class="table_bottom" style="width: 100%"></td>
+					<td class="table_bottom_right"><img src="images/table/table_bottom_right.png" alt=""/></td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+	<!-- FOOTER -->
+	<tr>
+		
+		<td colspan="2" style="padding: 8px 0 0 0; text-align: center;" class="logout nowrap">
+			
+			<a class="nolink logout"
+			   href="https://www.ksh.hu/copyright"
+			   target="_blank">
+				© 2026 KSH
+			</a>
+			
+		</td>
+	</tr>
+	</table>
+	<!-- Javascripts at the bottom of the page -->
+	<script type="text/javascript" src="includes/lib/prototype.js"></script>
+	<script type="text/javascript" src="includes/lib/scriptaculous.js?load=effects"></script>
+	<script type="text/javascript" src="includes/modalbox.js"></script>
+	<script type="text/javascript" src="js/kshFunctions.js"></script>
+</body>
+</html>
+

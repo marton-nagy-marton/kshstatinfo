@@ -1,0 +1,1053 @@
+theme_code,theme_name,cube_code,cube_title
+AAAA,"Népesség száma, összetétele - népszámlálás",WB1A02,Népesség a fontosabb demográfiai és iskolázottsági és gazdasági aktivitási jellemzők szerint régiónként
+AAAA,"Népesség száma, összetétele - népszámlálás",WB1A03,Népesség a fontosabb család- és háztartásjellemzők szerint régiónként
+AAAA,"Népesség száma, összetétele - népszámlálás",WB1A08,Népesség a fontosabb demográfiai és család jellemzők szerint megyénkként
+AAAA,"Népesség száma, összetétele - népszámlálás",WD1S01,Mikrocenzus népességadatai országos egyéni választókerületenként
+AAAA,"Népesség száma, összetétele - népszámlálás",WD1S02,Mikrocenzus népességadatai  település jogállásonként
+AAAA,"Népesség száma, összetétele - népszámlálás",WD2C01,Mikrocenzus népességadatai a fontosabb család- és háztartásjellemzők szerint régiónként
+AAAA,"Népesség száma, összetétele - népszámlálás",WD2C02,Mikrocenzus népességadatai a fontosabb demográfiai jellemzők szerint régiónként
+AAAB,Továbbvezetett népesség,NT1A01,A továbbszámított 15 éves és idősebb népesség száma családi állapot szerint
+AAAB,Továbbvezetett népesség,NT1B01,A továbbszámított népesség száma települések szerint
+AAAB,Továbbvezetett népesség,NT1C01,A továbbszámított népesség száma kistérségek szerint
+AAAB,Továbbvezetett népesség,NT1C02,A továbbszámított népesség száma megyék és a település jogállása szerint
+AAAB,Továbbvezetett népesség,NT1C04,A továbbszámított népesség száma népességnagyság-kategória szerint
+AAAB,Továbbvezetett népesség,NT2B01,A továbbszámított népesség száma települések szerint
+AAAB,Továbbvezetett népesség,NT2C01,A továbbszámított népesség száma kistérségek szerint
+AAAB,Továbbvezetett népesség,NT2C02,A továbbszámított népesség száma vármegyék és a település jogállása szerint
+AAAB,Továbbvezetett népesség,NT3B01,A továbbszámított népesség száma települések szerint 2008-tól
+AAAB,Továbbvezetett népesség,NT3C01,A továbbszámított népesség száma kistérségek szerint 2008-tól
+AAAB,Továbbvezetett népesség,NT4B01,A továbbszámított népesség száma települések szerint 2013-tól
+AAAB,Továbbvezetett népesség,NT4C01,A továbbszámított népesség száma járások szerint 2013-tól
+AAAB,Továbbvezetett népesség,NT5B01,A továbbszámított népesség száma települések szerint 2015-től
+AAAB,Továbbvezetett népesség,NT5C01,A továbbszámított népesség száma járások szerint 2015-től
+AAAB,Továbbvezetett népesség,NT6B01,A továbbszámított népesség száma települések szerint
+AAAB,Továbbvezetett népesség,NT6C01,A továbbszámított népesség száma járások szerint
+AAAC,"Háztartástípus, családösszetétel, életviszonyok - népszámlálás",WD1C01,Mikrocenzus családadatai országos egyéni választókerületenként
+AAAC,"Háztartástípus, családösszetétel, életviszonyok - népszámlálás",WD1C02,Mikrocenzus családadatai település jogállásonként
+AAAC,"Háztartástípus, családösszetétel, életviszonyok - népszámlálás",WD1H01,Mikrocenzus háztartásadatai országos egyéni választókerületenként
+AAAC,"Háztartástípus, családösszetétel, életviszonyok - népszámlálás",WD1H02,Mikrocenzus háztartásadatai  település jogállásonként
+AAAC,"Háztartástípus, családösszetétel, életviszonyok - népszámlálás",WD2C07,Népszámlálás háztartásadatai régiónként
+AAAC,"Háztartástípus, családösszetétel, életviszonyok - népszámlálás",WD2C08,Mikrocenzus háztartásadatai régiónként
+AAAC,"Háztartástípus, családösszetétel, életviszonyok - népszámlálás",WD2C09,Népszámlálás családadatai régiónként
+AAAC,"Háztartástípus, családösszetétel, életviszonyok - népszámlálás",WD2C10,Mikrocenzus családadatai régiónként
+AABA,Élveszületés,NS3A01,Az élveszületések adatai kistérségek szerint
+AABA,Élveszületés,NS3A02,Az élveszületések adatai kistérségek szerint
+AABA,Élveszületés,NS3A03,Az élveszületések adatai vármegyék és jogállás szerint
+AABA,Élveszületés,NS3A04,Az élveszületések adatai népességnagyság-kategóriák szerint
+AABA,Élveszületés,NS3A05,Az élveszületések adatai kistérségek szerint
+AABA,Élveszületés,NS3A06,Az élveszületések adatai járások szerint 2013-tól
+AABA,Élveszületés,NS3A07,Az élveszületések adatai járások szerint 2015-től
+AABB,Halálozás,NH3A01,Halálozás kistérségek szerint
+AABB,Halálozás,NH3A02,Halálozás kistérségek szerint
+AABB,Halálozás,NH3A03,Halálozás vármegyék és jogállás szerint
+AABB,Halálozás,NH3A04,Halálozás népességnagyság-kategóriák szerint
+AABB,Halálozás,NH3A05,Halálozás kistérségek szerint
+AABB,Halálozás,NH3A06,Halálozás járások szerint 2013-tól
+AABB,Halálozás,NH3A07,Halálozás járások szerint 2015-től
+AABB,Halálozás,NH3B01,Csecsemőhalálozás kistérségek szerint
+AABB,Halálozás,NH3B02,Csecsemőhalálozás kistérségek szerint
+AABB,Halálozás,NH3B03,Csecsemőhalálozás vármegyék és jogállás szerint
+AABB,Halálozás,NH3B04,Csecsemőhalálozás népességnagyság-kategóriák szerint
+AABB,Halálozás,NH3B05,Csecsemőhalálozás kistérségek szerint
+AABB,Halálozás,NH3B06,Csecsemőhalálozás járások szerint 2013-tól
+AABB,Halálozás,NH3B07,Csecsemőhalálozás járások szerint 2015-től
+AABB,Halálozás,NH3C01,Születés körüli halálozás kistérségek szerint
+AABB,Halálozás,NH3C02,Születés körüli halálozás kistérségek szerint
+AABB,Halálozás,NH3C03,Születés körüli halálozás vármegyék és jogállás szerint
+AABB,Halálozás,NH3C04,Születés körüli halálozás népességnagyság-kategóriák szerint
+AABB,Halálozás,NH3C05,Születés körüli halálozás kistérségek szerint
+AABB,Halálozás,NH3C07,Születés körüli halálozás járások szerint 2013-tól
+AABB,Halálozás,NH3C08,Születés körüli halálozás járások szerint 2015-től
+AABC,Házasságkötés,NZ3A01,Házasság kistérségek szerint
+AABC,Házasságkötés,NZ3A02,Házasság kistérségek szerint
+AABC,Házasságkötés,NZ3A03,Házasság vármegyék és jogállás szerint
+AABC,Házasságkötés,NZ3A04,Házasság népességnagyság-kategóriák szerint
+AABC,Házasságkötés,NZ3A05,Házasság kistérségek szerint
+AABC,Házasságkötés,NZ3A06,Házasságkötések száma járások szerint 2013-tól
+AABC,Házasságkötés,NZ3A07,Házasságkötések száma járások szerint 2015-től
+AABD,Válás,NL3A01,Válás kistérségek szerint
+AABD,Válás,NL3A02,Válás kistérségek szerint
+AABD,Válás,NL3A03,Válás vármegyék és jogállás szerint
+AABD,Válás,NL3A04,Válás népességnagyság-kategóriák szerint
+AABD,Válás,NL3A05,Válás kistérségek szerint
+AABD,Válás,NL3A06,Válások száma járások szerint 2013-tól
+AABD,Válás,NL3A07,Válások száma járások szerint 2015-től
+AABE,Magzati veszteség,NV1A01,A terhességmegszakítások adatai kistérségek szerint
+AABE,Magzati veszteség,NV1A02,A terhességmegszakítások adatai kistérségek szerint
+AABE,Magzati veszteség,NV1A03,A terhességmegszakítások adatai vármegyék és a település jogállása szerint
+AABE,Magzati veszteség,NV1A05,A terhességmegszakítások adatai népességnagyság-kategória szerint
+AABE,Magzati veszteség,NV1A06,A terhességmegszakítások adatai kistérségek szerint
+AABE,Magzati veszteség,NV1A07,Terhességmegszakítások adatai járások szerint 2013-tól
+AABE,Magzati veszteség,NV1A08,Terhességmegszakítások adatai járások szerint 2015-től
+AABE,Magzati veszteség,NV1B01,A korai és középidős magzati halálozások adatai kistérségek szerint
+AABE,Magzati veszteség,NV1B02,A korai és középidős magzati halálozások adatai kistérségek szerint
+AABE,Magzati veszteség,NV1B03,A korai és középidős magzati halálozások adatai vármegyék és a település jogállása szerint
+AABE,Magzati veszteség,NV1B05,A korai és középidős magzati halálozások adatai népességnagyság-kategória szerint
+AABE,Magzati veszteség,NV1B06,A korai és középidős magzati halálozások adatai kistérségek szerint
+AABE,Magzati veszteség,NV1B07,Korai és középidős magzati halálozások adatai járások szerint 2013-tól
+AABE,Magzati veszteség,NV1B08,Korai és középidős magzati halálozások adatai járások szerint 2015-től
+AABE,Magzati veszteség,NV1C01,A késői magzati halálozások adatai kistérségek szerint
+AABE,Magzati veszteség,NV1C02,A késői magzati halálozások adatai kistérségek szerint
+AABE,Magzati veszteség,NV1C03,A késői magzati halálozások adatai vármegyék és a település jogállása szerint
+AABE,Magzati veszteség,NV1C05,A késői magzati halálozások adatai népességnagyság-kategória szerint
+AABE,Magzati veszteség,NV1C06,A késői magzati halálozások adatai kistérségek szerint
+AABE,Magzati veszteség,NV1C07,Késői magzati halálozások adatai járások szerint 2013-tól
+AABE,Magzati veszteség,NV1C08,Késői magzati halálozások adatai járások szerint 2015-től
+AACA,Mobilitás - népszámlálás,WB1A04,Népesség a fontosabb vándorlási jellemzők szerint megyénkként
+AACB,Belföldi vándorlás,NB1A00,Vándorlások adatai
+AACB,Belföldi vándorlás,NB1A01,Vándorlások adatai területi egységenként
+AACB,Belföldi vándorlás,NB1A02,Vándorlások adatai a települések jogállása szerint
+AACB,Belföldi vándorlás,NB1A03,Vándorlások adatai a települések népességnagysága szerint
+AACB,Belföldi vándorlás,NB1A04,Vándorlások adatai területi egységek között (oda-el kereszttábla)
+AACB,Belföldi vándorlás,NB1B01,Költözések adatai területi egységen belül
+AACB,Belföldi vándorlás,NB1B02,Költözések adatai települések jogállása szerint
+AACB,Belföldi vándorlás,NB1B03,Költözések adatai települések népességnagysága szerint
+AACB,Belföldi vándorlás,NB1C01,Budapest kerületein belüli költözés
+AACB,Belföldi vándorlás,NB1C02,Budapest kerületei közötti költözések (oda-el kereszttábla)
+AACB,Belföldi vándorlás,NB2A01,Vándorlások adatai területi egységenként
+AACB,Belföldi vándorlás,NB2A04,Vándorlások adatai területi egységek között (oda-el kereszttábla)
+AACB,Belföldi vándorlás,NB2B01,Költözések adatai területi egységen belül
+AACB,Belföldi vándorlás,NB3A01,Vándorlások adatai területi egységenként
+AACB,Belföldi vándorlás,NB3A04,Vándorlások adatai területi egységek között (oda-el kereszttábla)
+AACB,Belföldi vándorlás,NB3B01,Költözések adatai területi egységen belül
+AACB,Belföldi vándorlás,NB4A01,Vándorlások adatai területi egységenként
+AACB,Belföldi vándorlás,NB4A04,Vándorlások adatai területi egységek között (oda-el kereszttábla)
+AACB,Belföldi vándorlás,NB4B01,Költözések adatai területi egységen belül
+AACC,Nemzetközi vándorlás,NN1A01,Külföldi állampolgárok vándorlása
+AACC,Nemzetközi vándorlás,NN1B01,Magyar állampolgárságot kapott személyek
+AACC,Nemzetközi vándorlás,NN1B02,Magyar állampolgárok nemzetközi vándorlása
+ABAA,Foglalkoztatás - népszámlálás,WB1A05,Népesség a fontosabb foglalkoztatottsági jellemzők szerint a munkahely régiója szerint
+ABAA,Foglalkoztatás - népszámlálás,WB1A06,Népesség fontosabb foglalkoztatottsági jellemzői a lakóhely régiója szerint
+ABAA,Foglalkoztatás - népszámlálás,WB1A07,Népesség a fontosabb foglalkoztatottsági jellemzők a lakóhely népességnagyság-csoportja és régiója szerint
+ABAA,Foglalkoztatás - népszámlálás,WD2C04,Mikrocenzus népességadatai a fontosabb foglalkoztatottsági jellemzői szerint régiónként
+ABBA,Munkaerő-piaci részvétel,LD1A01,Foglalkoztatottak száma nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD1A02,Foglalkoztatottak száma korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD1A03,"Foglalkoztatottak száma nemzetgazdasági ágak, ágazatok szerint"
+ABBA,Munkaerő-piaci részvétel,LD1A04,Foglalkoztatottak száma megyék szerint
+ABBA,Munkaerő-piaci részvétel,LD1B01,Alkalmazottak száma nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD1B02,Alkalmazottak száma korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD1B03,"Alkalmazottak száma nemzetgazdasági ágak, ágazatok szerint"
+ABBA,Munkaerő-piaci részvétel,LD1C01,Munkanélküliek száma nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD1C02,Munkanélküliek száma korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD1D01,Gazdaságilag aktívak száma nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD1D02,Gazdaságilag aktívak száma korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD1D03,Gazdaságilag aktívak száma megyék szerint
+ABBA,Munkaerő-piaci részvétel,LD1E01,Gazdaságilag nem aktívak száma nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD1E02,Gazdaságilag nem aktívak száma korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD1E03,Gazdaságilag nem aktívak száma megyék szerint
+ABBA,Munkaerő-piaci részvétel,LD1F011,"15-74 éves népesség száma gazdasági aktivitás szerint, nemenként"
+ABBA,Munkaerő-piaci részvétel,LD1F021,15-74 éves népesség gazdasági aktivitási mutatói nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD1F031,"15-74 éves népesség száma gazdasági aktivitás szerint, összevont korcsoportonként"
+ABBA,Munkaerő-piaci részvétel,LD1F041,15-74 éves népesség gazdasági aktivitási mutatói összevont korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD1G011,"15-64 éves népesség száma gazdasági aktivitás szerint, nemenként"
+ABBA,Munkaerő-piaci részvétel,LD1G021,15-64 éves népesség gazdasági aktivitási mutatói nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD1G031,"15-64 éves népesség száma gazdasági aktivitás szerint, összevont korcsoportonként"
+ABBA,Munkaerő-piaci részvétel,LD1G041,15-64 éves népesség gazdasági aktivitási mutatói összevont korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD1H01,Megyei adatok gazdasági aktivitás szerint
+ABBA,Munkaerő-piaci részvétel,LD1H02,Gazdasági aktivitási mutatók megyék szerint
+ABBA,Munkaerő-piaci részvétel,LD1I01,20-64 évesek foglalkoztatási rátája nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD2A01,Foglalkoztatottak száma nemek szerint (Nemzetgazdasági ág esetén TEÁOR 08)
+ABBA,Munkaerő-piaci részvétel,LD2A02,Foglalkoztatottak száma korcsoportok szerint (Nemzetgazdasági ág esetén TEÁOR 08)
+ABBA,Munkaerő-piaci részvétel,LD2A031,"Foglalkoztatottak száma nemzetgazdasági ágak, ágazatok szerint (Nemzetgazdasági ág esetén TEÁOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD2A04,Foglalkoztatottak száma megyék szerint (Nemzetgazdasági ág esetén TEÁOR 08)
+ABBA,Munkaerő-piaci részvétel,LD2B01,Alkalmazottak száma nemek szerint (Nemzetgazdasági ág esetén TEÁOR 08)
+ABBA,Munkaerő-piaci részvétel,LD2B02,Alkalmazottak száma korcsoportok szerint (Nemzetgazdasági ág esetén TEÁOR 08)
+ABBA,Munkaerő-piaci részvétel,LD2B031,"Alkalmazottak száma nemzetgazdasági ágak, ágazatok szerint (Nemzetgazdasági ág esetén TEÁOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD2C01,Munkanélküliek száma nemek szerint (Nemzetgazdasági ág esetén TEÁOR 08)
+ABBA,Munkaerő-piaci részvétel,LD2C02,Munkanélküliek száma korcsoportok szerint (Nemzetgazdasági ág esetén TEÁOR 08)
+ABBA,Munkaerő-piaci részvétel,LD3A011,"Foglalkoztatottak száma nemek szerint (TEÁOR 08, FEOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD3A021,"Foglalkoztatottak száma korcsoportok szerint (TEÁOR 08, FEOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD3B011,"Alkalmazottak száma nemek szerint (TEÁOR 08, FEOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD3B021,"Alkalmazottak száma korcsoportok szerint (TEÁOR 08, FEOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD3C01,"Munkanélküliek száma nemek szerint (TEÁOR 08, FEOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD3C02,"Munkanélküliek száma korcsoportok szerint (TEÁOR 08, FEOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD4A01,"15-74 éves foglalkoztatottak száma nemek szerint (Aktivitás 21, TEÁOR 08, FEOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD4A02,"15-74 éves foglalkoztatottak száma korcsoportok szerint (Aktivitás 21, TEÁOR 08, FEOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD4A03,"15-74 éves foglalkoztatottak száma nemzetgazdasági ágak, ágazatok szerint (Aktivitás 21, Nemzetgazdasági ág esetén TEÁOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD4A04,"15-74 éves foglalkoztatottak száma megyék szerint (Aktivitás 21, Nemzetgazdasági ág esetén TEÁOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD4B01,"15-74 éves alkalmazottak száma nemek szerint (Aktivitás 21, TEÁOR 08, FEOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD4B02,"15-74 éves alkalmazottak száma korcsoportok szerint (Aktivitás 21, TEÁOR 08, FEOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD4B03,"15-74 éves alkalmazottak száma nemzetgazdasági ágak, ágazatok szerint (Aktivitás 21, Nemzetgazdasági ág esetén TEÁOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD4C01,"15-74 éves munkanélküliek száma nemek szerint (Aktivitás 21, TEÁOR 08, FEOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD4C02,"15-74 éves munkanélküliek száma korcsoportok szerint (Aktivitás 21, TEÁOR 08, FEOR 08)"
+ABBA,Munkaerő-piaci részvétel,LD4D01,15-74 éves gazdaságilag aktívak száma nemek szerint (Aktivitás 21)
+ABBA,Munkaerő-piaci részvétel,LD4D02,15-74 éves gazdaságilag aktívak száma korcsoportok szerint (Aktivitás 21)
+ABBA,Munkaerő-piaci részvétel,LD4D03,15-74 éves gazdaságilag aktívak száma megyék szerint (Aktivitás 21)
+ABBA,Munkaerő-piaci részvétel,LD4E01,15-74 éves gazdaságilag nem aktívak száma nemek szerint (Aktivitás 21)
+ABBA,Munkaerő-piaci részvétel,LD4E02,15-74 éves gazdaságilag nem aktívak száma korcsoportok szerint (Aktivitás 21)
+ABBA,Munkaerő-piaci részvétel,LD4E03,15-74 éves gazdaságilag nem aktívak száma megyék szerint (Aktivitás 21)
+ABBA,Munkaerő-piaci részvétel,LD4F02,15-74 éves népesség gazdasági aktivitása nemek szerint (Aktivitás 21)
+ABBA,Munkaerő-piaci részvétel,LD4F04,15-74 éves népesség gazdasági aktivitása összevont korcsoportok szerint (Aktivitás 21)
+ABBA,Munkaerő-piaci részvétel,LD4G02,15-64 éves népesség gazdasági aktivitása nemek szerint (Aktivitás 21)
+ABBA,Munkaerő-piaci részvétel,LD4G04,15-64 éves népesség gazdasági aktivitása összevont korcsoportok szerint (Aktivitás 21)
+ABBA,Munkaerő-piaci részvétel,LD4H02,15-74 éves népesség  gazdasági aktivitása megyék szerint (Aktivitás 21)
+ABBA,Munkaerő-piaci részvétel,LD4I01,20-64 évesek foglalkoztatási rátája nemek szerint (Aktivitás 21)
+ABBA,Munkaerő-piaci részvétel,LD4J01,"15-89 éves népesség száma gazdasági aktivitás szerint, nemenként (Aktivitás 21)"
+ABBA,Munkaerő-piaci részvétel,LD5A01,15-74 éves foglalkoztatottak száma nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD5A02,15-74 éves foglalkoztatottak száma korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD5A03,"15-74 éves foglalkoztatottak száma nemzetgazdasági ágak, ágazatok szerint"
+ABBA,Munkaerő-piaci részvétel,LD5A04,15-74 éves foglalkoztatottak száma megyék szerint
+ABBA,Munkaerő-piaci részvétel,LD5B01,15-74 éves alkalmazottak száma nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD5B02,15-74 éves alkalmazottak száma korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD5B03,"15-74 éves alkalmazottak száma nemzetgazdasági ágak, ágazatok szerint"
+ABBA,Munkaerő-piaci részvétel,LD5C01,15-74 éves munkanélküliek száma nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD5C02,15-74 éves munkanélküliek száma korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD5D01,15-74 éves gazdaságilag aktívak száma nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD5D02,15-74 éves gazdaságilag aktívak száma korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD5D03,15-74 éves gazdaságilag aktívak száma megyék szerint
+ABBA,Munkaerő-piaci részvétel,LD5E01,15-74 éves gazdaságilag nem aktívak száma nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD5E02,15-74 éves gazdaságilag nem aktívak száma korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD5E03,15-74 éves gazdaságilag nem aktívak száma megyék szerint
+ABBA,Munkaerő-piaci részvétel,LD5F02,15-74 éves népesség gazdasági aktivitása nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD5F04,15-74 éves népesség gazdasági aktivitása összevont korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD5G02,15-64 éves népesség gazdasági aktivitása nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD5G04,15-64 éves népesség gazdasági aktivitása összevont korcsoportok szerint
+ABBA,Munkaerő-piaci részvétel,LD5H02,15-74 éves népesség  gazdasági aktivitása megyék szerint
+ABBA,Munkaerő-piaci részvétel,LD5I01,20-64 évesek foglalkoztatási rátája nemek szerint
+ABBA,Munkaerő-piaci részvétel,LD5J01,"15-89 éves népesség száma gazdasági aktivitás szerint, nemenként"
+ABCA,Keresetek,LC314,Nemzetgazdaság munkaügyi adatai (2000 - 2003-ig)
+ABCA,Keresetek,LC315,Versenyszféra munkaügyi adatai
+ABCA,Keresetek,LC4A11,Nemzetgazdaság munkaügyi adatai 2003. év átdolgozott -
+ABCA,Keresetek,LC4A12,Területi munkaügyi adatok 2003. év átdolgozott -
+ABCA,Keresetek,LC4A13,Versenyszféra adatai: 2003. év átdolgozott -
+ABCA,Keresetek,LC501,Nemzetgazdaság munkaügyi adatai
+ABCA,Keresetek,LC502,Területi munkaügyi adatok
+ABCA,Keresetek,LC503,Versenyszféra adatai
+ABCA,Keresetek,LC504,Nemzetgazdaság munkaügyi adatai
+ABCA,Keresetek,LC505,Területi munkaügyi adatok
+ABCA,Keresetek,LC506,Versenyszféra adatai
+ABCA,Keresetek,LG2001TT,Havi kereseti és létszámadatok 2019-től (TEÁOR'08)
+ABCA,Keresetek,LG2005,Havi kereseti és létszámadatok 2019-től (TEÁOR'08)
+ABCA,Keresetek,LG3001,Havi kereseti és létszámadatok 2019-től (TEÁOR'25)
+ABCB,Munkaerő költség,LA101_W,A nemzetgazdaság munkaerőköltség adatai
+ABCB,Munkaerő költség,LA102_W,A vállalkozások munkaerőköltség adatai (4 fő felett)
+ABCB,Munkaerő költség,LA103_W,A nemzetgazdaság munkaerőköltség adatai
+ABCB,Munkaerő költség,LA104_W,A vállalkozások munkaerőköltség adatai (49 fő felett)
+ABCB,Munkaerő költség,LA105_W,A nemzetgazdaság munkaerőköltség adatai
+ABCB,Munkaerő költség,LA106_W,A vállalkozások munkaerőköltség adatai (49 fő felett)
+ABCB,Munkaerő költség,LA107_W,A nemzetgazdaság munkaerőköltség adatai
+ABCB,Munkaerő költség,LA108_W,A vállalkozások munkaerőköltség adatai (4 fő felett)
+ABCB,Munkaerő költség,LA109_W,A nemzetgazdaság munkaerőköltség adatai
+ABCB,Munkaerő költség,LA110_W,A vállalkozások munkaerőköltség adatai (49 fő felett)
+ABCB,Munkaerő költség,LA111_W,A nemzetgazdaság munkaerőköltség adatai
+ABCB,Munkaerő költség,LA112_W,A vállalkozások munkaerőköltség adatai (4 fő felett)
+ACAA,Iskolázottság - népszámlálás,WB1A11,"Népesség a fontosabb demográfiai, iskolázottsági és foglalkoztatottsági jellemzők szerint, régiónként"
+ACAA,Iskolázottság - népszámlálás,WD2C03,"Mikrocenzus népességadatai a fontosabb iskolázottsági jellemzők szerint, régiónként"
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1001,Főbb köznevelési adatok
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1002,Résztvevők a köznevelésben
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1003,Végzettek a köznevelésben
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1004,Szakmai képzés
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1005,"Gyógypedagógiai oktatás (Sajátos nevelési igényű gyermekek, tanulók)"
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1006,"Gyermekek, tanulók száma életkoruk szerint"
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1011,Főbb köznevelési adatok
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1012,Résztvevők a köznevelésben
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1013,Végzettek a köznevelésben
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1014,Szakmai képzés
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1015,"Sajátos nevelési igényű gyermekek, tanulók (Gyógypedagógiai oktatás)"
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1016,"Gyermekek, tanulók száma életkoruk szerint"
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1021,Főbb köznevelési és szakképzési adatok
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1022,Résztvevők a köznevelésben és szakképzésben
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1023,Végzettek a köznevelésben és szakképzésben
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1024,Szakmai képzés
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1025,"Sajátos nevelési igényű gyermekek, tanulók"
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1026,"Gyermekek, tanulók száma életkoruk szerint"
+ACBA,"Iskolarendszerű oktatás - köznevelés, szakképzés",HB1031,Főbb köznevelési és szakképzési adatok
+ACBB,Iskolarendszerű oktatás - felsőoktatás,HC1001,Főbb felsőoktatási adatok (az intézmény székhelye szerint)
+ACBB,Iskolarendszerű oktatás - felsőoktatás,HC1003,"Hallgatók, végzettek a felsőoktatásban (az intézmény székhelye szerint)"
+ACBB,Iskolarendszerű oktatás - felsőoktatás,HC1005,Képzési terület a felsőoktatásban
+ACBB,Iskolarendszerű oktatás - felsőoktatás,HC1007,Hallgatók száma életkoruk szerint
+ACBB,Iskolarendszerű oktatás - felsőoktatás,HC1008,Külföldi hallgatók száma országok szerint
+ACBB,Iskolarendszerű oktatás - felsőoktatás,HC1011,Főbb felsőoktatási adatok (az intézmény székhelye szerint)
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE1A01,Képzést támogató vállalkozások gazdasági ágazat szerint
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE1A02,Képzést támogató vállalkozások létszám-kategória szerint
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE1B01,Képzést nem támogató vállalkozások gazdasági ágazat szerint
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE1B02,Képzést nem támogató vállalkozások létszám-kategória szerint
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE1C01,"Részvétel a szakmai képzésben, nemenként, gazdasági ágazat szerint"
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE1C02,"Részvétel a szakmai képzésben, nemenként, létszám-kategória szerint"
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE1C03,"Részvétel a szakmai képzésben, korcsoportonként, gazdasági ágazat szerint"
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE1C04,"Részvétel a szakmai képzésben, korcsoportonként, létszám-kategória szerint"
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE1D01,"Képzési munkaidő kedvezmény, gazdasági ágazat szerint"
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE1D02,"Képzési munkaidő kedvezmény, létszám-kategória szerint"
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE1E01,"Képzési költségek, gazdasági ágazat szerint"
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE1E02,"Képzési költségek, létszám-kategória szerint"
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE2A01,Képzést támogató vállalkozások gazdasági ágazat szerint
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE2B01,Képzést nem támogató vállalkozások gazdasági ágazat szerint
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE2C01,"Részvétel a szakmai képzésben, nemenként, gazdasági ágazat szerint"
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE2D01,"Képzési munkaidő kedvezmény, gazdasági ágazat szerint"
+ACCA,Egész életen át tartó tanulás (felnőttek képzésben való részvétele),HE2E01,"Képzési költségek, gazdasági ágazat szerint"
+ADAC,"Megbetegedések, balesetek",FE1A08_W,Gyermekek betegségei
+ADAC,"Megbetegedések, balesetek",FE1A09_W,Felnőttek betegségei
+ADBA,Egészségügyi alapellátás,FE0A01_W,Háziorvosok és házi gyermekorvosok száma
+ADBA,Egészségügyi alapellátás,FE0A04_W,Háziorvosokhoz bejelentkezettek
+ADBA,Egészségügyi alapellátás,FE0A06_W,Házi gyermekorvosokhoz bejelentkezettek
+ADBA,Egészségügyi alapellátás,FE0A07_W,A háziorvosok betegforgalma
+ADBA,Egészségügyi alapellátás,FE0A12_W,"Háziorvosok, házi gyermekorvosok elektronikus elérhetősége"
+ADBA,Egészségügyi alapellátás,FE0A16_W,Házi gyermekorvosokhoz bejelentkezettek
+ADBA,Egészségügyi alapellátás,FE0A17_W,A házi gyermekorvosok betegforgalma
+ADBA,Egészségügyi alapellátás,FE0A20_W,Háziorvosi és házi gyermekorvosi praxisok adatai
+ADBA,Egészségügyi alapellátás,FE0A21_W,Háziorvosok és házi gyermekorvosok száma
+ADBA,Egészségügyi alapellátás,FE0A30_W,Háziorvosi és házi gyermekorvosi praxisok adatai
+ADBA,Egészségügyi alapellátás,FE0A31_W,Háziorvosi és házi gyermekorvosi praxisok adatai
+ADBA,Egészségügyi alapellátás,FE0A37_W,Háziorvosok és házi gyermekorvosok betegforgalma
+ADBA,Egészségügyi alapellátás,FE1A01_W,Háziorvosok és házi gyermekorvosok száma
+ADBA,Egészségügyi alapellátás,FE1A02_W,Háziorvosra és házi gyermekorvosra jutó lakosok
+ADBA,Egészségügyi alapellátás,FE1A03_W,Háziorvosokhoz bejelentkezettek
+ADBA,Egészségügyi alapellátás,FE1A04_W,Háziorvosokhoz bejelentkezettek
+ADBA,Egészségügyi alapellátás,FE1A05_W,Házi gyermekorvosokhoz bejelentkezettek
+ADBA,Egészségügyi alapellátás,FE1A06_W,Házi gyermekorvosokhoz bejelentkezettek
+ADBA,Egészségügyi alapellátás,FE1A07_W,Betegforgalom
+ADBB,Megelőzés,FO1A01_W,Nyilvántartott várandós anyák
+ADBB,Megelőzés,FO1A02_W,Fokozott gondozást igénylő várandós anyák
+ADBB,Megelőzés,FO1A03_W,Az év folyamán újonnan nyilvántartásba vett várandós anyák
+ADBB,Megelőzés,FO1A04_W,Várandós anyák gondozása
+ADBB,Megelőzés,FO1B01,Az év folyamán nyilvántartott 0-6 éves gyermekek havi átlagos száma
+ADBB,Megelőzés,FO1B02,Fokozott gondozást igénylő 0-6 évesek havi átlagos száma
+ADBB,Megelőzés,FO1B03,A védőnők által gondozott csecsemők és kisgyermekek száma
+ADBB,Megelőzés,FO1B04,A védőnők által gondozott csecsemőknél és kisgyermekeknél észlelt elváltozások
+ADBB,Megelőzés,FO1B05,A 0-6 éves gyermekeknél történt védőnői látogatások száma
+ADBB,Megelőzés,FO1B06,A 0-6 éves gyermekek részére nyújtott védőnői tanácsadás
+ADBB,Megelőzés,FO1B06_W,A 0-6 éves gyermekek részére nyújtott védőnői tanácsadás
+ADBB,Megelőzés,FO1C01,A védőnői adatok főbb mutatói járásonként
+ADBB,Megelőzés,FO1C02,Védőnői állások
+ADCA,Járóbeteg-szakellátás,FE1B01_W,Járóbeteg-szakellátást végző intézetek
+ADCA,Járóbeteg-szakellátás,FE1B02_W,Járóbeteg-szakellátás
+ADCB,Fekvőbeteg-gyógyintézeti ellátás,FE2B03,Fekvőbeteg-gyógyintézetek ágyszáma és betegforgalma
+ADCB,Fekvőbeteg-gyógyintézeti ellátás,FE2B04,Fekvőbeteg-gyógyintézetek ágyszáma és betegforgalma
+ADCD,Egyéb egészségügyi ellátások,FE1D01,Az Országos Mentőszolgálat főbb adatai
+ADCD,Egyéb egészségügyi ellátások,FE1D02,Mentőfeladat
+ADCD,Egyéb egészségügyi ellátások,FE1D03,Mentőfeladatok a szállítás célja szerint
+ADCD,Egyéb egészségügyi ellátások,FE1D04,Mentési esetek a feltalálás helyszíne szerint
+ADCD,Egyéb egészségügyi ellátások,FE1D05,Mentési esetek a mentés oka szerint
+ADCD,Egyéb egészségügyi ellátások,FE1D06,Betegszállítás
+ADCD,Egyéb egészségügyi ellátások,FE1D07,Légi mentés
+AEAA,"Fogyasztás színvonala, szerkezete",OB1001,"Háztartások száma, összetétele régiók szerint"
+AEAA,"Fogyasztás színvonala, szerkezete",OB1001D,"Háztartások száma, összetétele decilisek szerint"
+AEAA,"Fogyasztás színvonala, szerkezete",OB1001R,"Háztartások száma, összetétele régiók szerint"
+AEAA,"Fogyasztás színvonala, szerkezete",OB1002,Lakásadatok régiók szerint
+AEAA,"Fogyasztás színvonala, szerkezete",OB1002D,Lakásadatok decilisek szerint
+AEAA,"Fogyasztás színvonala, szerkezete",OB1002R,Lakásadatok régiók szerint
+AEAA,"Fogyasztás színvonala, szerkezete",OB1003,Fogyasztás régiók szerint
+AEAA,"Fogyasztás színvonala, szerkezete",OB1003D,A háztartások egy főre jutó éves fogyasztási kiadása decilisek szerint
+AEAA,"Fogyasztás színvonala, szerkezete",OB1003R,A háztartások egy főre jutó éves fogyasztási kiadása régiók szerint
+AEAA,"Fogyasztás színvonala, szerkezete",OB1004,Tartós fogyasztási cikkek régiók szerint
+AEAA,"Fogyasztás színvonala, szerkezete",OB1004D,Tartós fogyasztási cikkek decilisek szerint
+AEAA,"Fogyasztás színvonala, szerkezete",OB1004R,Tartós fogyasztási cikkek régiók szerint
+AEAA,"Fogyasztás színvonala, szerkezete",OB1006,Háztartások fogyasztása régiók szerint
+AEAA,"Fogyasztás színvonala, szerkezete",OB1006D,A háztartások egy főre jutó éves élelmiszerfogyasztás mennyisége decilisek szerint
+AEAA,"Fogyasztás színvonala, szerkezete",OB1006R,A háztartások egy főre jutó éves élelmiszerfogyasztás mennyisége régiók szerint
+AEBA,"Jövedelmek, szegénység",OB1005,"A háztartások egy főre jutó éves átlagos jövedelme jövedelemforrások szerint, régiónként"
+AEBA,"Jövedelmek, szegénység",OB1005D,"A háztartások egy főre jutó éves átlagos jövedelme jövedelemforrások szerint, decilisenként"
+AEBA,"Jövedelmek, szegénység",OB1005OT,"A háztartások egy főre jutó éves átlagos jövedelme jövedelemforrások szerint, jövedelmi ötödönként"
+AEBA,"Jövedelmek, szegénység",OB1005R,"A háztartások egy főre jutó éves átlagos jövedelme jövedelemforrások szerint, régiónként"
+AEBA,"Jövedelmek, szegénység",OB1012,Szegénység vagy társadalmi kirekesztődés nemek szerint
+AEBA,"Jövedelmek, szegénység",OB1013,Szegénység vagy társadalmi kirekesztődés korcsoport szerint
+AEBA,"Jövedelmek, szegénység",OB1014,Szegénység vagy társadalmi kirekesztődés gazdasági aktivitás szerint
+AEBA,"Jövedelmek, szegénység",OB1015,Szegénység vagy társadalmi kirekesztődés háztartástípus szerint
+AEBA,"Jövedelmek, szegénység",OB1016,Szegénység vagy társadalmi kirekesztődés régiók szerint 2016-ig
+AEBA,"Jövedelmek, szegénység",OB1017,Szegénység vagy társadalmi kirekesztődés településtípus szerint
+AEBA,"Jövedelmek, szegénység",OB1018,Szegénység vagy társadalmi kirekesztődés iskolai végzettség szerint
+AEBA,"Jövedelmek, szegénység",OB1019,Szegénység vagy társadalmi kirekesztődés régiók szerint  2017-től
+AEBA,"Jövedelmek, szegénység",OB1112,Szegénység vagy társadalmi kirekesztődés nemek szerint
+AEBA,"Jövedelmek, szegénység",OB1113,Szegénység vagy társadalmi kirekesztődés korcsoport szerint
+AEBA,"Jövedelmek, szegénység",OB1114,Szegénység vagy társadalmi kirekesztődés gazdasági aktivitás szerint
+AEBA,"Jövedelmek, szegénység",OB1115,Szegénység vagy társadalmi kirekesztődés háztartástípus szerint
+AEBA,"Jövedelmek, szegénység",OB1117,Szegénység vagy társadalmi kirekesztődés településtípus szerint
+AEBA,"Jövedelmek, szegénység",OB1118,Szegénység vagy társadalmi kirekesztődés iskolai végzettség szerint
+AEBA,"Jövedelmek, szegénység",OB1119,Szegénység vagy társadalmi kirekesztődés régiók szerint
+AEBA,"Jövedelmek, szegénység",OB1B01,Szubjektív jóllét nemek szerint
+AEBA,"Jövedelmek, szegénység",OB1B02,Szubjektív jóllét korcsoport szerint
+AEBA,"Jövedelmek, szegénység",OB1B03,Szubjektív jóllét iskolai végzettség szerint
+AFAA,"Nyugdíjak, ellátások, járadékok és egyéb járandóságok",FU1C01,"Nyugdíjak, nyugdíjszerű ellátások"
+AFAA,"Nyugdíjak, ellátások, járadékok és egyéb járandóságok",FU1C02,"Nyugdíjak, ellátások, járadékok és egyéb járandóságok"
+AFAB,Egészségbiztosítási ellátások,FU1A01_W,Egészségbiztosítási ellátások
+AFAB,Egészségbiztosítási ellátások,FU2A01,Táppénz (a foglalkoztatás típusa szerint)
+AFAB,Egészségbiztosítási ellátások,FU2A02,Táppénz
+AFAC,Családtámogatás,FU1B01,Családtámogatási ellátások
+AFAC,Családtámogatás,FU1B02_W,Családtámogatási ellátások
+AFAC,Családtámogatás,FU1B03,Családtámogatási ellátások
+AFAD,Segélyezés,FV1A01_W,Szociális támogatások
+AFAD,Segélyezés,FV1B01_W,Főbb kiadáskompenzáló szociális támogatások és átmeneti segély
+AFAD,Segélyezés,FV1B02,Egyes eseti szociális támogatások 1995-2005
+AFAD,Segélyezés,FV1B03,Egyes eseti szociális támogatások 2006-tól
+AFAD,Segélyezés,FV1B04,Települési támogatás
+AFBA,Gyermekjóléti ellátások és gyermekvédelem,FM1A01,Napközbeni ellátás
+AFBA,Gyermekjóléti ellátások és gyermekvédelem,FM1B01,A gyermekjóléti szolgálat gondozási tevékenysége
+AFBA,Gyermekjóléti ellátások és gyermekvédelem,FM1B02,Család és gyermekjóléti szolgálatoknál és központoknál megjelent és ellátott személyek
+AFBA,Gyermekjóléti ellátások és gyermekvédelem,FS1A01_W,Bölcsödei ellátás
+AFBA,Gyermekjóléti ellátások és gyermekvédelem,FS1A02,Bölcsődei ellátás
+AFBA,Gyermekjóléti ellátások és gyermekvédelem,FS1A03,Gyermekek napközbeni ellátásának adatai
+AFBA,Gyermekjóléti ellátások és gyermekvédelem,FS1B01_W,Gyámhatósági tevékenység
+AFBA,Gyermekjóléti ellátások és gyermekvédelem,FS1C02_W,Gyermekvédelmi szakellátás
+AFBA,Gyermekjóléti ellátások és gyermekvédelem,FS1C04,Nevelőszülők adatai
+AFBA,Gyermekjóléti ellátások és gyermekvédelem,FS1P01,Gyermekvédelmi szakellátásban élők adatai
+AFBB,Szociális szolgáltatások,FT1A02_W,Szociális alap- és nappali ellátás
+AFBB,Szociális szolgáltatások,FT1B01_W,Bentlakásos szociális intézményi ellátás
+AFBB,Szociális szolgáltatások,FT1D01,Támogatott lakhatás
+AFBB,Szociális szolgáltatások,FT2B01_W,Bentlakásos szociális intézményi ellátás
+AFBB,Szociális szolgáltatások,FU2B09,Családsegítő szolgáltatást igénybe vevők (2008)
+AFBB,Szociális szolgáltatások,FU2B10,Családsegítő szolgáltatást igénybe vevők (2009-től)
+AFBB,Szociális szolgáltatások,FU2B11,Családsegítő szolgáltatást igénybe vevők hozott problémái (2008-tól)
+AFBB,Szociális szolgáltatások,FU2B12,Családsegítő szervezeti egységek (2008-tól)
+AFBB,Szociális szolgáltatások,FU2B13,Családsegítő szolgálatokban szakmai munkavégzésben foglalkoztatottak (2008)
+AFBB,Szociális szolgáltatások,FU2B14,Családsegítő szolgálatokban szakmai munkavégzésben foglalkoztatottak (2009-től)
+AFBB,Szociális szolgáltatások,FU3B10,Családsegítő szolgáltatást igénybe vevők (2009-től)
+AFBB,Szociális szolgáltatások,FU3B11,Családsegítő szolgáltatást igénybe vevők hozott problémái (2008-tól)
+AFBB,Szociális szolgáltatások,FU3B12,Családsegítő szervezeti egységek (2008-tól)
+AFBB,Szociális szolgáltatások,FU3B14,Családsegítő szolgálatokban szakmai munkavégzésben foglalkoztatottak (2009-től)
+AGAA,"Épület, lakás - népszámlálás",WB1A09,"A lakott lakások fontosabb jellemzői, régiónként"
+AGAA,"Épület, lakás - népszámlálás",WB1A10,"A lakott lakások fontosabb jellemzői, megyénként"
+AGAA,"Épület, lakás - népszámlálás",WD2C05,Mikrocenzus lakásadatai a lakott lakások főbb jellemzői szerint régiónként
+AGAA,"Épület, lakás - népszámlálás",WD2C06,Mikrocenzus lakásadatai a lakott lakások felszereltsége szerint régiónként
+AGBA,Lakásállomány,RD1A01,Lakásállomány
+AGBA,Lakásállomány,RD1A02,Lakásállomány járásonként
+AGCA,Önkormányzati ingatlanvagyon,RI1001,Az önkormányzatok ingatlanvagyona területi egységek szerint
+AGCA,Önkormányzati ingatlanvagyon,RI1002,Az önkormányzatok ingatlanvagyona településtípusok szerint
+AGCA,Önkormányzati ingatlanvagyon,RI1003,Az önkormányzatok ingatlanvagyona népességnagyság-kategóriák szerint
+AGCA,Önkormányzati ingatlanvagyon,RI1004,Az önkormányzatok ingatlanvagyona területi egységek szerint
+AGEA,Építési engedélyek,RA1A01_W,Építési engedélyek
+AGFA,"Lakásépítés, -megszűnés",RB1A02,Épített lakások
+AGFA,"Lakásépítés, -megszűnés",RC1A02,Megszűnt lakások
+AGGA,Kommunális ellátás,UE101,A települések gázellátása
+AGGA,Kommunális ellátás,UE102,Távfűtés- és melegvízellátás
+AGGA,Kommunális ellátás,UE104,Távfűtésbe és melegvízellátásba bekapcsolt fogyasztók (2011-től)
+AGGA,Kommunális ellátás,UE105,Villamosenergia-szolgáltatás - Villamos energia fogyasztói és hálózati adatok
+AGGA,Kommunális ellátás,UE106,A települések gázellátása
+AIAA,Televízió- és rádióműsor,HF1001,Műsorszolgáltatók
+AIAA,Televízió- és rádióműsor,HF1002,Műsoridő
+AIAA,Televízió- és rádióműsor,HF1003,Műsoridő nyelvenként
+AIAC,Könyvkiadás,HK1001,Kiadványfajták
+AIAC,Könyvkiadás,HK1002,"Kiadott könyvek, füzetek témakör szerint"
+AIAC,Könyvkiadás,HK1003,"Kiadott könyvek, füzetek példányszám-kategóriák szerint"
+AIAC,Könyvkiadás,HK1004,"Kiadott könyvek, füzetek a megjelenés nyelve szerint"
+AIAC,Könyvkiadás,HK1005,"Kiadott könyvek, füzetek a szerző nemzetisége szerint"
+AIAC,Könyvkiadás,HK1006,Kiadott szépirodalom műfaj szerint
+AIAC,Könyvkiadás,HK1007,Ifjúsági és gyermekirodalom
+AIAC,Könyvkiadás,HK1008,Tankönyvek oktatási fokozatok szerint
+AIAD,"Mozi, film",HI1001,Mozi forgalmi adatok
+AIAD,"Mozi, film",HI1002,Mozitermek
+AIAD,"Mozi, film",HI1003,Egész estés filmek
+AKAA,"Időfelhasználás, időmérleg",FI1001,A lakosság időfelhasználásának változása 1986 és 2000 között
+BBAA,"GDP termelése, éves",GPK002,Egy főre jutó GDP vásárlóerő-paritáson
+BBAA,"GDP termelése, éves",GPK201,"A kibocsátás és a bruttó hozzáadott érték volumenindexei, valamint a bruttó hozzáadott érték implicit árindexei, előző év=100,0"
+BBAA,"GDP termelése, éves",GPK202,Piaci és nem piaci kibocsátás a nemzetgazdaságban
+BBAA,"GDP termelése, éves",GPKA03,A GDP levezetése
+BBAA,"GDP termelése, éves",GPKB04,A kibocsátás és a bruttó hozzáadott érték
+BBAA,"GDP termelése, éves",GPKC03_W,Bruttó hozzáadott érték (folyó áron)  (2011. május)
+BBAA,"GDP termelése, éves",GPKC04_W,Bruttó hozzáadott érték (folyó áron)
+BBAA,"GDP termelése, éves",GPKD03,"Bruttó hozzáadott érték, GDP, 1 főre jutó GDP (folyó áron) TEÁOR'03 (2011. május)"
+BBAA,"GDP termelése, éves",GPKD04,"Bruttó hozzáadott érték, GDP, 1 főre jutó GDP (folyó áron) TEÁOR'08"
+BBAD,"GDP felhasználása, éves",GPK004,Háztartások fogyasztási kiadásai
+BBAD,"GDP felhasználása, éves",GPK006,A bruttó hazai termék (GDP) felhasználásának volumenindexe
+BBAD,"GDP felhasználása, éves",GPK007,A bruttó hazai termék (GDP) felhasználásának implicit árindexei
+BBAD,"GDP felhasználása, éves",GPK008,Bruttó állóeszköz-felhalmozás
+BBAD,"GDP felhasználása, éves",GPK009,Nettó eszközállomány értéke nemzetgazdasági ág és eszközcsoport szerint (folyó és előző évi áron)
+BBAD,"GDP felhasználása, éves",GPK010,Bruttó eszközállomány értéke nemzetgazdasági ág és eszközcsoport szerint (folyó és előző évi áron)
+BBAD,"GDP felhasználása, éves",GPK011,"Területi bruttó állóeszköz-felhalmozás, folyó áron, NUTS II szinten"
+BBAD,"GDP felhasználása, éves",GPK012,A bruttó állóeszköz-felhalmozás értéke szektoros és eszközcsoportos bontásban
+BBAD,"GDP felhasználása, éves",GPK013,A készletek állománya szektoros és ágazatos bontásban
+BBAD,"GDP felhasználása, éves",GPK014,A készletváltozás szektoros és ágazatos bontásban
+BBAD,"GDP felhasználása, éves",GPK015,Bruttó és nettó eszközállomány értéke eszközcsoportok és szektorok szerint (folyó és előző évi áron)
+BBAD,"GDP felhasználása, éves",GPKF04,A bruttó hazai termék (GDP) végső felhasználása
+BBAF,"Jövedelemszámlák, éves",GPK103,"Háztartási szektor területi jövedelemszámlái (folyó áron, NUTS II szinten)"
+BBAF,"Jövedelemszámlák, éves",GPK104,A háztartásoknak folyósított társadalmi juttatások folyó áron
+BBAF,"Jövedelemszámlák, éves",GPKE04,Jövedelmek keletkezése
+BBAF,"Jövedelemszámlák, éves",GPKE05,Jövedelmek keletkezése (ESA'95)
+BBAF,"Jövedelemszámlák, éves",GPKG04,Bruttó nemzeti jövedelem (GNI)
+BBAF,"Jövedelemszámlák, éves",GPKH01,Területi munkavállalói jövedelem
+BBAG,"Jövedelemszámlák, negyedéves",GPK102,Negyedéves jövedelmek keletkezése
+BBAG,"Jövedelemszámlák, negyedéves",GPK105,A nemzetgazdaság negyedéves nem pénzügyi szektorszámlái
+BBAG,"Jövedelemszámlák, negyedéves",GPK106,"A nemzetgazdaság negyedéves nem pénzügyi szektorszámlái, szezonálisan és naptárhatással kiigazított adatok"
+BBAJ,"Kormányzati számlák, éves",PKG101,A kormányzati kiadások funkciók szerinti osztályozása
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1001,Forrástábla (a piaci beszerzési árra való átmenetet is tartalmazza)
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1002,Felhasználástábla piaci beszerzési áron
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1003,"Szimmetrikus ÁKM (szervezet x szervezet) tábla, alapáron, folyó áron"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1004,"Szimmetrikus ÁKM (szervezet x szervezet) tábla a hazai kibocsátásra, alapáron, folyó áron"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1005,"Szimmetrikus import mátrix (szervezet x szervezet), folyó áron"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1006,"Szimmetrikus ÁKM (termék x termék) tábla alapáron, folyó áron"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1007,"Szimmetrikus ÁKM (termék x termék) tábla a hazai kibocsátásra, alapáron, folyó áron"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1008,"Szimmetrikus import mátrix (termék x termék), folyó áron"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1011,Forrástábla (a piaci beszerzési árra való átmenetet is tartalmazza) TEÁOR 08
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1012,Felhasználástábla piaci beszerzési áron TEÁOR 08
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1013,"Szimmetrikus ÁKM (szervezet x szervezet) tábla, alapáron, folyó áron TEÁOR 08"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1014,"Szimmetrikus ÁKM (szervezet x szervezet) tábla a hazai kibocsátásra, alapáron, folyó áron TEÁOR 08"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1015,"Szimmetrikus import mátrix (szervezet x szervezet), folyó áron TEÁOR 08"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1016,"Szimmetrikus ÁKM (termék x termék) tábla alapáron, folyó áron TEÁOR 08"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1017,"Szimmetrikus ÁKM (termék x termék) tábla a hazai kibocsátásra, alapáron, folyó áron TEÁOR 08"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1018,"Szimmetrikus import mátrix (termék x termék), folyó áron TEÁOR 08"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1101,Forrástábla (a piaci beszerzési árra való átmenetet is tartalmazza) TEÁOR 08 (ESA2010)
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1102,Felhasználástábla piaci beszerzési áron TEÁOR 08 (ESA2010)
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1103,Felhasználástábla alapáron TEÁOR 08 (ESA2010)
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1104,Felhasználástábla a hazai kibocsátásra alapáron TEÁOR 08 (ESA2010)
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1105,Felhasználástábla az importra alapáron TEÁOR 08 (ESA2010)
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1106,Kereskedelmi és szállítási árrés mátrix TEÁOR 08 (ESA2010)
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1107,Termékadók és -támogatások egyenlege TEÁOR 08 (ESA2010)
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1108,"Szimmetrikus ÁKM (szervezet x szervezet) tábla, alapáron, folyó áron TEÁOR 08 (ESA2010)"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1109,"Szimmetrikus ÁKM (szervezet x szervezet) tábla a hazai kibocsátásra, alapáron, folyó áron TEÁOR 08 (ESA2010"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1110,"Szimmetrikus import mátrix (szervezet x szervezet), folyó áron TEÁOR 08 (ESA2010)"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1111,"Szimmetrikus ÁKM (termék x termék) tábla alapáron, folyó áron TEÁOR 08 (ESA2010)"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1112,"Szimmetrikus ÁKM (termék x termék) tábla a hazai kibocsátásra, alapáron, folyó áron TEÁOR 08 (ESA2010)"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1113,"Szimmetrikus import mátrix (termék x termék), folyó áron TEÁOR 08 (ESA2010)"
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1114,Termékadók TEÁOR?08 (ESA2010)
+BBAL,"Forrás- és felhasználástáblák, ÁKM",PP1115,Terméktámogatások TEÁOR?08 (ESA2010)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB1A01_W,Regisztrált gazdasági szervezetek
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB1A02,Újonnan regisztrált gazdasági szervezetek
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB1A03_W,Működő vállalkozások száma
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB1A04_W,Működő vállalkozások száma
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB1A05_W,Működő vállalkozások száma
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB2A01_W,Regisztrált gazdasági szervezetek
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB2A02,Újonnan regisztrált gazdasági szervezetek
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB2A03_W,Regisztrált gazdasági szervezetek
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB2A04,Újonnan regisztrált gazdasági szervezetek
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB2A05_W,Működő vállalkozások száma
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB2A06_W,Működő vállalkozások száma (járások szerinti bontás)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB2A07_W,Vállalkozásdemográfia
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB2A08_W,Vállalkozásdemográfia
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB2A09_W,Vállalkozásdemográfia (TEÁOR'08)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB3A04,Regisztrált gazdasági szervezetek - Újonnan regisztrált szervezetek (mozgó sokaság)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB3A05,Regisztrált gazdasági szervezetek - Összes szervezet (év végi állapot)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB3A08,Regisztrált gazdasági szervezetek - Megszűnt szervezetek (mozgó sokaság)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB4A00,Regisztrált gazdasági szervezetek - Összes szervezet (hó végi állapot)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB4A01,Regisztrált gazdasági szervezetek - Újonnan regisztrált szervezetek (mozgó sokaság)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB4A03,Regisztrált gazdasági szervezetek - Megszűnt szervezetek (mozgó sokaság)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB4A04,Regisztrált gazdasági szervezetek - Eljárás alá került szervezetek (mozgó sokaság)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB4A05,Regisztrált gazdasági szervezetek - Tevékenységüket szüneteltető egyéni vállalkozók (hó végi állapot)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB5A00,Regisztrált gazdasági szervezetek - Összes szervezet (hó végi állapot)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB5A01,Regisztrált gazdasági szervezetek - Újonnan regisztrált szervezetek (mozgó sokaság)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB5A03,Regisztrált gazdasági szervezetek - Megszűnt szervezetek (mozgó sokaság)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB5A04,Regisztrált gazdasági szervezetek - Eljárás alá került szervezetek (mozgó sokaság)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB5A05,Regisztrált gazdasági szervezetek - Tevékenységüket szüneteltető egyéni vállalkozók (hó végi állapot)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB6A00,Regisztrált gazdasági szervezetek - Összes szervezet (év végi állapot)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB6A01,Regisztrált gazdasági szervezetek - Újonnan regisztrált szervezetek (mozgó sokaság)
+BCAA,"Gazdasági szervezetek (regisztrált, működő)",VB6A02,Regisztrált gazdasági szervezetek - Megszűnt szervezetek (mozgó sokaság)
+BCAB,Nonprofit szervezetek,PG1001,Nonprofit szektor adatai
+BCBA,Vállalkozások éves teljesítménymutatói,YE1A01,Munkaügyi mutatók
+BCBA,Vállalkozások éves teljesítménymutatói,YE1A02,Teljesítmény mutatók
+BCBA,Vállalkozások éves teljesítménymutatói,YE1A04,Éves gazdaságszerkezeti adatok létszámkategóriánként
+BCBA,Vállalkozások éves teljesítménymutatói,YE1A05_W,Telepi statisztikai mutatók
+BCBA,Vállalkozások éves teljesítménymutatói,YE2A01,Munkaügyi és teljesítményadatok
+BCBA,Vállalkozások éves teljesítménymutatói,YE2A02,Éves gazdaságszerkezeti adatok létszámkategóriánként
+BCBA,Vállalkozások éves teljesítménymutatói,YE2A03_W,Éves telepi gazdaságszerkezeti adatok
+BCBA,Vállalkozások éves teljesítménymutatói,YE301,Munkaügyi és teljesítményadatok (jogi egység szinten)
+BCBA,Vállalkozások éves teljesítménymutatói,YE301_G,Vállalkozások munkaügyi és teljesítménymutatói tevékenység szerinti bontásban
+BCBA,Vállalkozások éves teljesítménymutatói,YE302,Éves gazdaságszerkezeti adatok létszámkategóriánként (jogi egység szinten)
+BCBA,Vállalkozások éves teljesítménymutatói,YE302_G,Vállalkozások munkaügyi és teljesítménymutatói létszám-kategóriánként
+BCBA,Vállalkozások éves teljesítménymutatói,YE303_W,Telepi statisztikai adatok
+BCBA,Vállalkozások éves teljesítménymutatói,YE3031,Telepi statisztikai adatok (jogi egység szinten)
+BCBA,Vállalkozások éves teljesítménymutatói,YE3031_G,Telepi statisztikai mutatók
+BCBA,Vállalkozások éves teljesítménymutatói,YE304,"Munkaügyi és teljesítménymutatók 2005. évtől, TEÁOR'08 szerint"
+BCBA,Vállalkozások éves teljesítménymutatói,YE308_G,"Vállakozások munkaügyi és teljesítménymutatói létszám-kategóriánként (TEÁOR'08, előzetes adatok)"
+BCBA,Vállalkozások éves teljesítménymutatói,YE308_T,"Vállakozások munkaügyi és teljesítménymutatói létszám-kategóriánként (TEÁOR'25, előzetes adatok)"
+BCBA,Vállalkozások éves teljesítménymutatói,YE310_G,Vállalkozások munkaügyi és teljesítménymutatói megyei bontásban
+BCBA,Vállalkozások éves teljesítménymutatói,YE4011,"Kis- és középvállalkozások statisztikája 2013-tól régiós, TEÁOR 1 jegyen és KKV kategóriás bontásban a kkv körbe nem tartozó vállalkozásokkal együtt"
+BCBA,Vállalkozások éves teljesítménymutatói,YE4011_G,"Kis- és középvállalkozások statisztikája régiós, TEÁOR'08 1 jegyen és KKV kategóriás bontásban a kkv körbe nem tartozó vállalkozásokkal együtt"
+BCBA,Vállalkozások éves teljesítménymutatói,YE4011_T,"Kis- és középvállalkozások statisztikája régiós, TEÁOR'25 1 jegyen és KKV kategóriás bontásban a kkv körbe nem tartozó vállalkozásokkal együtt"
+BCBA,Vállalkozások éves teljesítménymutatói,YE4021,Kis- és középvállalkozások statisztikája 2013-tól régiós és gazdálkodási forma szerinti bontásban
+BCBA,Vállalkozások éves teljesítménymutatói,YE403,Kis- és középvállalkozások statisztikája 2013-tól TEÁOR 3 számjegyen és KKV kategóriás bontásban a KKV körbe nem tartozó vállalkozásokkal együtt
+BCBA,Vállalkozások éves teljesítménymutatói,YE403_G,Kis- és középvállalkozások statisztikája TEÁOR'08 3 számjegyen és KKV kategóriás bontásban a KKV körbe nem tartozó vállalkozásokkal együtt
+BCBA,Vállalkozások éves teljesítménymutatói,YE403_T,Kis- és középvállalkozások statisztikája TEÁOR'25 3 számjegyen és KKV kategóriás bontásban a KKV körbe nem tartozó vállalkozásokkal együtt
+BCBB,Vállalkozások negyedéves teljesítménymutatói,PI205,"Negyedéves teljesítménystatisztikai adatok, 4 fő felett"
+BCBB,Vállalkozások negyedéves teljesítménymutatói,PI206,"Negyedéves teljesítménystatisztikai adatok, 4 fő felett"
+BCBC,Külföldi leányvállalatok tevékenysége (FATS),YE204,Magyarországon működő külföldi irányítású leányvállalatok statisztikája (Inward FATS) tevékenységi és földrajzi bontás szerint
+BCBC,Külföldi leányvállalatok tevékenysége (FATS),YE204B,Magyarországon működő külföldi irányítású leányvállalatok statisztikája (Inward FATS) tevékenységi és földrajzi bontás szerint (jogi egység szinten)
+BCBC,Külföldi leányvállalatok tevékenysége (FATS),YE204C,Magyarországon működő külföldi irányítású leányvállalatok statisztikája (Inward FATS) tevékenységi és földrajzi bontás szerint (gazdasági egység szinten)
+BCBC,Külföldi leányvállalatok tevékenysége (FATS),YE205,Magyarországon működő külföldi irányítású leányvállalatok statisztikája (Inward FATS) földrajzi bontás szerint
+BCBC,Külföldi leányvállalatok tevékenysége (FATS),YE205B,Magyarországon működő külföldi irányítású leányvállalatok statisztikája (Inward FATS) földrajzi bontás szerint (jogi egység szinten)
+BCBC,Külföldi leányvállalatok tevékenysége (FATS),YE205C,Magyarországon működő külföldi irányítású leányvállalatok statisztikája (Inward FATS) földrajzi bontás szerint (gazdasági egység szinten)
+BCBC,Külföldi leányvállalatok tevékenysége (FATS),YE206B,Magyarországon működő külföldi irányítású leányvállalatok statisztikája (Inward FATS) tevékenységi és földrajzi bontás szerint - jogi egység szinten (EU27_2020)
+BCBC,Külföldi leányvállalatok tevékenysége (FATS),YE207B,Magyarországon működő külföldi irányítású leányvállalatok statisztikája (Inward FATS) földrajzi bontás szerint - jogi egység szinten (EU27_2020)
+BCBC,Külföldi leányvállalatok tevékenysége (FATS),YE208C,Magyarországon működő külföldi irányítású leányvállalatok statisztikája (Inward FATS) tevékenységi és földrajzi bontás szerint - gazdasági egység szinten (EU27_2020)
+BCBC,Külföldi leányvállalatok tevékenysége (FATS),YE209C,Magyarországon működő külföldi irányítású leányvállalatok statisztikája (Inward FATS) földrajzi bontás szerint - gazdasági egység szinten (EU27_2020)
+BCCA,Negyedéves beruházásstatisztikai jelentés,BC1002,A nemzetgazdasági beruházások teljesítményértéke és volumenindexei anyagi-műszaki összetétel szerinti bontásban
+BCCA,Negyedéves beruházásstatisztikai jelentés,BC1003U,Költségvetési szervek beruházási adatai
+BCCA,Negyedéves beruházásstatisztikai jelentés,BC1004U,Vállalkozások beruházási adatai
+BCCA,Negyedéves beruházásstatisztikai jelentés,BC1006_W,A nemzetgazdasági beruházások adatai TEÁOR'08 nemzetgazdasági ágak szerinti bontásban
+BCCA,Negyedéves beruházásstatisztikai jelentés,BC1007,Nemzetgazdasági beruházások adatai
+BCCA,Negyedéves beruházásstatisztikai jelentés,BC1008,A nemzetgazdasági beruházások adatai
+BCCA,Negyedéves beruházásstatisztikai jelentés,BC1009,"A nemzetgazdasági beruházások teljesítményértéke és volumenindexei (előző év azonos időszaka=100,0), fixbázisú és szezonálisan kiigazított volumenindexei (2015 = 100,0)"
+BCCA,Negyedéves beruházásstatisztikai jelentés,BC1010,"A nemzetgazdasági beruházások teljesítményértéke és volumenindexei (előző év azonos időszaka=100,0), fixbázisú és szezonálisan kiigazított volumenindexei (2021 = 100,0)"
+BCCB,Éves beruházásstatisztikai jelentések,YE306_W,Éves beruházási adatok SBS módszertan szerint (jogi egység szinten)
+BCCB,Éves beruházásstatisztikai jelentések,YE309_G,Éves beruházási adatok enterprise szinten
+BCDA,"Ipari termelés, értékesítés és rendelésállomány",ID402,Az ipar termelése területi egységek szerint
+BCDA,"Ipari termelés, értékesítés és rendelésállomány",ID403_W,Az ipar termelési és értékesítési adatai szakágazatok szerint
+BCDA,"Ipari termelés, értékesítés és rendelésállomány",ID410,Az ipar termelése és értékesítése rendeltetés szerinti ágazatcsoportonként
+BCDA,"Ipari termelés, értékesítés és rendelésállomány",ID420_W,Az ipar rendelés adatai
+BCDA,"Ipari termelés, értékesítés és rendelésállomány",ID421,Az ipar összefoglaló adatai
+BCDA,"Ipari termelés, értékesítés és rendelésállomány",ID422,Az ipari alágak fix bázisú termelési és értékesítési volumenindexei 2015 = 100.0
+BCDA,"Ipari termelés, értékesítés és rendelésállomány",ID424,Az ipar fix bázisú termelési és értékesítési volumenindexei rendeltetés szerinti ágazatcsoportonként 2015 = 100.0
+BCDA,"Ipari termelés, értékesítés és rendelésállomány",ID425,Az ipari ágazatok (2 számjegyű) fix bázisú termelési volumenindexei 2015 = 100.0
+BCDA,"Ipari termelés, értékesítés és rendelésállomány",ID426_W,Az ipar rendelés adatai
+BCDA,"Ipari termelés, értékesítés és rendelésállomány",ID427,Az ipar összefoglaló adatai
+BCDA,"Ipari termelés, értékesítés és rendelésállomány",ID428,Az ipari alágak fix bázisú termelési és értékesítési volumenindexei 2021 = 100.0
+BCDA,"Ipari termelés, értékesítés és rendelésállomány",ID430,Az ipar fix bázisú termelési és értékesítési volumenindexei rendeltetés szerinti ágazatcsoportonként 2021 = 100.0
+BCDA,"Ipari termelés, értékesítés és rendelésállomány",ID431,Az ipari ágazatok (2 számjegyű) fix bázisú termelési volumenindexei 2021 = 100.0
+BCDB,Ipari termékek,IA1A01_W,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A03,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A04,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A05,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A06,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A07,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A08,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A09,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A10,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A11,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A12,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A13,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A14,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A15,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A16,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A17,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A18,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A19,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A20,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A21,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A22,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A23,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A24,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A25,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A26,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A27,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A28,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A29,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A30,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A31,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A32,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A33,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A34,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A35,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A36,Bérmunkában előállított termékek mennyisége és értékesítése
+BCDB,Ipari termékek,IA1A37,Ipari termékek és szolgáltatások éves termelése
+BCDB,Ipari termékek,IA1A38,Bérmunkában előállított termékek mennyisége és értékesítése
+BCEA,"Belkereskedelmi egységek, üzletek",KK107,Belkereskedelmi egységek
+BCEA,"Belkereskedelmi egységek, üzletek",KK108,Belkereskedelmi egységek
+BCEA,"Belkereskedelmi egységek, üzletek",KK109,Belkereskedelmi egységek
+BCEA,"Belkereskedelmi egységek, üzletek",KK1A04,Belkereskedelmi egységek
+BCEA,"Belkereskedelmi egységek, üzletek",KK1A04X,Belkereskedelmi egységek
+BCEB,Kiskereskedelmi forgalom üzlettípusonként,KF1001,Kiskereskedelmi üzletek forgalma üzlettípusonként - bázis 2000
+BCEB,Kiskereskedelmi forgalom üzlettípusonként,KF1002,Kiskereskedelmi üzletek forgalma üzlettípusonként - bázis 2005
+BCEB,Kiskereskedelmi forgalom üzlettípusonként,KF1003,"Kiskereskedelmi üzletek forgalma üzlettípusonként (2010=100,0) - második becslés"
+BCEB,Kiskereskedelmi forgalom üzlettípusonként,KF1004,"Kiskereskedelmi üzletek forgalma üzlettípusonként  (2010=100,0) - első becslés"
+BCEB,Kiskereskedelmi forgalom üzlettípusonként,KF1005,"Kiskereskedelmi üzletek forgalma üzlettípusonként  (2015=100,0) - első becslés"
+BCEB,Kiskereskedelmi forgalom üzlettípusonként,KF1006,"Kiskereskedelmi üzletek forgalma üzlettípusonként (2015=100,0) - második becslés"
+BCEB,Kiskereskedelmi forgalom üzlettípusonként,KF1007,"Kiskereskedelmi üzletek forgalma üzlettípusonként (2015=100,0)"
+BCEB,Kiskereskedelmi forgalom üzlettípusonként,KF1008,"Kiskereskedelmi üzletek forgalma üzlettípusonként (2021=100,0)"
+BDAA,Földhasználat,MF1A01,"Földterület használata, május 31."
+BDAA,Földhasználat,MF1A04,"Földterület használata, május 31. (új módszertan)"
+BDAA,Földhasználat,MF1A05,"Megyék földterület használata, május 31."
+BDAA,Földhasználat,MF1A10,Földterület használat
+BDAA,Földhasználat,MF1A11,Szántó- és gyepterületek ára és bérleti díja
+BDAA,Földhasználat,MF1A12,Használt mezőgazdasági terület nagysága
+BDAC,Növénytermesztés,MG1A01,Fontosabb gyümölcsfélék terméseredményei
+BDAC,Növénytermesztés,MN1A01_W,"Fontosabb szántóföldi növények és zöldségfélék, valamint a gyep és a nád terméseredményei"
+BDAC,Növénytermesztés,MN1A04_W,"Fontosabb szántóföldi növények és zöldségfélék, valamint a gyep és a nád terméseredményei, 2009-től"
+BDAC,Növénytermesztés,MN1A05,Növénytermesztés
+BDAC,Növénytermesztés,MN1B05,Öntözött alapterületre vonatkozó adatok
+BDAC,Növénytermesztés,MN1B06,Szervestrágyázott alapterületre vonatkozó adatok
+BDAC,Növénytermesztés,MN1B07,Műtrágyázott alapterületre vonatkozó adatok
+BDAC,Növénytermesztés,MN1B08,Hígtrágyázott alapterületre vonatkozó adatok 2016-tól
+BDAC,Növénytermesztés,MN1B09,Istállótrágyázott alapterületre vonatkozó adatok 2016-tól
+BDAE,Állatállomány és állati termékek,MA1A02,Állatállomány kor és ivar szerinti bontásban
+BDAE,Állatállomány és állati termékek,MA1A03,Állatállomány gazdálkodási formák szerint
+BDAE,Állatállomány és állati termékek,MA1A04,Állatállomány megyék szerint
+BDAE,Állatállomány és állati termékek,MA1A05,Állatállomány vármegyék szerint 2020-tól
+BDAE,Állatállomány és állati termékek,MA1A07,Állatállomány kor és ivar szerinti bontásban
+BDAE,Állatállomány és állati termékek,MA1T01,"Tej termelése, felhasználása"
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO1001,Gazdaságok általános szerkezeti adatai
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO1011,Gazdaságok általános szerkezeti adatai
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO1A05,Alkalmazottak száma
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO1A06,Családi munkaerő
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO1A15,Alkalmazottak száma
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO1A16,Családi munkaerő
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO2A07,Használt és bérelt terület nagysága
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO2A17,Használt és bérelt terület nagysága
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO4A05,Szántóföldi növénytermesztés
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO4A15,Szántóföldi növénytermesztés
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO6A13,Szőlőtermesztés
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO6A14,Szőlőtermesztés
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO7A13,Gyümölcstermesztés
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO7A14,Gyümölcstermesztés
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO8A01,Állattenyésztés
+BDAJ,Gazdaságszerkezet - mezőgazdaság,MO8A03,Állattenyésztés
+BDAK,Mezőgazdasági számlarendszer,MR2B01,Az agrárgazdaság hitelei a hitelfelvevő főtevékenysége szerint
+BDAK,Mezőgazdasági számlarendszer,MR2B02,Az agrárgazdaság hitelei a hitelfelvevő részletes gazdálkodási formája szerint
+BDAK,Mezőgazdasági számlarendszer,MR3A01,Regionális Mezőgazdasági Számlarendszer
+BDBA,Az erdőgazdálkodási tevékenység tényszámai,UB101,Fakitermelés
+BDBA,Az erdőgazdálkodási tevékenység tényszámai,UB102,Vadállomány
+BDBA,Az erdőgazdálkodási tevékenység tényszámai,UB103,Fafajok területfoglalása az összes erdővel borított területen
+BDCC,Energiamérlegek,EG1A01,Összevont primer energiahordozó-mérleg
+BDCC,Energiamérlegek,EG1A02,Fizikai Energiaáramlási Számlák kulcs-indikátorai
+BDCC,Energiamérlegek,EG1A04,Összevont primer energiahordozó-mérleg
+BDDA,Építőipar,EB101_W,Az építőipar építménycsoportos adatai
+BDDA,Építőipar,EB102_W,Az építőipar területi adatai
+BDDA,Építőipar,EB201_W,Az építőipar építménycsoportos adatai
+BDDA,Építőipar,EB202_W,Az építőipar területi adatai
+BDDA,Építőipar,EF201,Az építőipar összefoglaló adatai
+BDDA,Építőipar,EF202_W,Az építőipar ágazati adatai
+BDDA,Építőipar,EF204,Fontosabb termelési adatok
+BDDA,Építőipar,EF205,Az építőipar termelése területi egységek szerint
+BDDA,Építőipar,EF210,Az építőipari vállalkozások szerződésadatai
+BDDA,Építőipar,EF214,Az építőipar fix bázisú termelési volumenindexei
+BDDA,Építőipar,EF220,Az építőipari vállalkozások szerződésadatai
+BDDA,Építőipar,EF221,Az építőipar összefoglaló adatai
+BDDA,Építőipar,EF224,Az építőipar fix bázisú termelési volumenindexei
+BDDA,Építőipar,EF225,Az építőipar fontosabb adatai
+BDDA,Építőipar,EF226,Az építőipar ágazati adatai
+BDDA,Építőipar,EF227,'Építőipar területi adatai
+BDDA,Építőipar,EF228,Az építőipari vállalkozások szerződésadatai
+BDDA,Építőipar,EF229,Az építőipar fixbázisú volumenindexei
+BDDA,Építőipar,EF230,Az építőipar fontosabb adatai
+BDDA,Építőipar,EF231,Az építőipar ágazati adatai
+BDDA,Építőipar,EF232,Az építőipari vállalkozások szerződésadatai
+BDDA,Építőipar,EF233,Az építőipar fixbázisú volumenindexei
+BDEC,Járműállomány,DE1A02,Közútigépjármű-állomány
+BDEC,Járműállomány,DE1A03,Személygépjármű-állomány
+BDEC,Járműállomány,DE1A04,Autóbusz-állomány
+BDEC,Járműállomány,DE1A05,Tehergépjármű-állomány
+BDEC,Járműállomány,DE1A06,Közútijármű-állomány (2004-2005)
+BDEC,Járműállomány,DE1A07,Közútigépjármű-állomány 2004-től
+BDEC,Járműállomány,DE1A09,Autóbusz-állomány 2004-től
+BDEC,Járműállomány,DE1A10,Tehergépjármű-állomány 2004-től
+BDEC,Járműállomány,DE206,Közútijármű-állomány 2008-tól
+BDEC,Járműállomány,DE207,Közútigépjármű-állomány
+BDEC,Járműállomány,DE209,Autóbusz-állomány 2008-tól
+BDEC,Járműállomány,DE210,Tehergépjármű-állomány 2008-tól
+BDEC,Járműállomány,DE2A01,Közútijármű-állomány 2006-tól
+BDEC,Járműállomány,DE2A02,Közútigépjármű-állomány
+BDEC,Járműállomány,DE2A03,Személygépjármű-állomány
+BDEC,Járműállomány,DE2A04,Autóbusz-állomány 2006-tól
+BDEC,Járműállomány,DE2A05,Tehergépjármű-állomány 2006-tól
+BDEC,Járműállomány,DE306,Közútijármű-állomány 2018-tól
+BDEC,Járműállomány,DE307,Közútigépjármű-állomány 2018-tól
+BDEC,Járműállomány,DE309,Autóbusz-állomány 2018-tól
+BDEC,Járműállomány,DE310,Tehergépjármű-állomány 2018-tól
+BDEC,Járműállomány,DE406,Magyarországon első alkalommal forgalomba helyezett közúti járműállomány
+BDEC,Járműállomány,DE407,Magyarországon első alkalommal forgalomba helyezett közúti gépjárműállomány
+BDEC,Járműállomány,DE408,Magyarországon első alkalommal forgalomba helyezett közúti személygépjármű-állomány
+BDEC,Járműállomány,DE409,Magyarországon első alkalommal forgalomba helyezett közúti autóbusz-állomány
+BDEC,Járműállomány,DE410,Magyarországon első alkalommal forgalomba helyezett közúti áruszállító tehergépjármű-állomány
+BDED,Közlekedési balesetek,JA1A01,Közúti balesetek
+BDED,Közlekedési balesetek,JA1A02,Ittasan okozott közúti balesetek
+BDED,Közlekedési balesetek,JA1B01,Személysérülések kimenetele
+BDED,Közlekedési balesetek,JA2A01,Közúti balesetek
+BDED,Közlekedési balesetek,JA2A02,Ittasan okozott közúti balesetek
+BDED,Közlekedési balesetek,JA2B01,Személysérülések kimenetele
+BDFA,Vasúti szállítás (áru és személy),DB1A04,Vasúti áruszállítás
+BDFA,Vasúti szállítás (áru és személy),DL1B01,A vasúti áruszállítás teljesítmény adatai
+BDFB,Közúti teherszállítás,DA1A01,A közúti áruszállítás adatai teherkategória szerinti bontásban
+BDFB,Közúti teherszállítás,DA1A02,A közúti áruszállítás adatai szakág kód szerinti bontásban
+BDFB,Közúti teherszállítás,DA1A03,A közúti áruszállítás adatai relációk szerinti bontásban
+BDFC,Közúti személyszállítás,DB1B01,Helyi személyszállítás
+BDFF,Légi szállítás (áru- és személy),DJ1B01,Nagyobb magyarországi repülőterek adatai
+BDFF,Légi szállítás (áru- és személy),DJ1B02,Repülőterek forgalmi adatai
+BDGA,Szálláshely-szolgáltatás,GB1001,Kereskedelmi szálláshelyek bevételei
+BDGA,Szálláshely-szolgáltatás,GB1002,Kereskedelmi szálláshelyek vendégforgalma
+BDGA,Szálláshely-szolgáltatás,GB1003,Kereskedelmi szálláshelyek kapacitás-kihasználtsága
+BDGA,Szálláshely-szolgáltatás,GB1004,Kereskedelmi szálláshelyek kapacitása havonta
+BDGA,Szálláshely-szolgáltatás,GB1005,"Kereskedelmi szálláshelyek kapacitása, tárgyév július 31-re vonatkozó adat"
+BDGA,Szálláshely-szolgáltatás,GB1006,Kereskedelmi szálláshelyek bevételei
+BDGA,Szálláshely-szolgáltatás,GB1007,Kereskedelmi szálláshelyek vendégforgalma
+BDGA,Szálláshely-szolgáltatás,GB1008,Kereskedelmi szálláshelyek kapacitás-kihasználtsága
+BDGA,Szálláshely-szolgáltatás,GB1009,Kereskedelmi szálláshelyek kapacitása havonta
+BDGA,Szálláshely-szolgáltatás,GB1010,"Kereskedelmi szálláshelyek kapacitása, tárgyév július 31-re vonatkozó adat"
+BDGA,Szálláshely-szolgáltatás,GB1011,Kereskedelmi szálláshelyek bevételei
+BDGA,Szálláshely-szolgáltatás,GB1011E,Kereskedelmi szálláshelyek bevételei - éves
+BDGA,Szálláshely-szolgáltatás,GB1012,Kereskedelmi szálláshelyek vendégforgalma
+BDGA,Szálláshely-szolgáltatás,GB1013,Kereskedelmi szálláshelyek kapacitás-kihasználtsága
+BDGA,Szálláshely-szolgáltatás,GB1013E,Kereskedelmi szálláshelyek kapacitás-kihasználtsága - éves
+BDGA,Szálláshely-szolgáltatás,GB1014,Kereskedelmi szálláshelyek kapacitása havonta
+BDGA,Szálláshely-szolgáltatás,GB1015,"Kereskedelmi szálláshelyek kapacitása, tárgyév július 31-re vonatkozó adat"
+BDGA,Szálláshely-szolgáltatás,GB1016,Kereskedelmi szálláshelyek külföldi vendégforgalma
+BDGA,Szálláshely-szolgáltatás,GB1020,Kereskedelmi szálláshelyek külföldi vendégforgalma (exGB1016)
+BDGA,Szálláshely-szolgáltatás,GB1021,Településszintű kereskedelmi szálláshelyi adatok - kiemelt települések adatai
+BDGA,Szálláshely-szolgáltatás,GB1022,Gyógyszállók mutatói
+BDGA,Szálláshely-szolgáltatás,GB1023,Kereskedelmi szálláshelyek SZÉP-Kártya adatai
+BDGA,Szálláshely-szolgáltatás,GB1023E,Kereskedelmi szálláshelyek SZÉP-Kártya adatai - éves
+BDGA,Szálláshely-szolgáltatás,GB1024,Gyógyszállók mutatói
+BDGA,Szálláshely-szolgáltatás,GB1024E,Gyógyszállók mutatói - éves
+BDGA,Szálláshely-szolgáltatás,GB2011E,Turisztikai szálláshelyek bevételei
+BDGA,Szálláshely-szolgáltatás,GB2012,Turisztikai szálláshelyek vendégforgalma
+BDGA,Szálláshely-szolgáltatás,GB2013,Turisztikai szálláshelyek kapacitása havonta
+BDGA,Szálláshely-szolgáltatás,GB2015,"Turisztikai szálláshelyek kapacitása, tárgyév júliusára vonatkozó adat"
+BDGA,Szálláshely-szolgáltatás,GB2016,Turisztikai szálláshelyek külföldi vendégforgalma küldő országok szerint
+BDGA,Szálláshely-szolgáltatás,GB2113,Szálloda típusú egységek kapacitás-kihasználtsága
+BDGA,Szálláshely-szolgáltatás,GJ1A01,"Magánszálláshelyek kapacitása, tárgyév július 31-re vonatkozó adat"
+BDGA,Szálláshely-szolgáltatás,GJ1A02,Magánszálláshelyek vendégforgalma
+BDGA,Szálláshely-szolgáltatás,GJ2A01,Üzleti célú egyéb szálláshelyek kapacitása 2010 -
+BDGA,Szálláshely-szolgáltatás,GJ2A02,Üzleti célú egyéb szálláshelyek vendégforgalma 2010 -
+BDGD,Turisztikai kereslet,GA1D01,Határátkelők személyforgalma
+BDGD,Turisztikai kereslet,GA2D01,Határátkelők járműforgalma
+BDGD,Turisztikai kereslet,GA2D02,Határátkelők járműforgalma (Közúti)
+BDGD,Turisztikai kereslet,GA2D03,Határátkelők járműforgalma (nem vízi)
+BDGD,Turisztikai kereslet,GA2D04,Határátkelők közúti járműforgalma
+BDGD,Turisztikai kereslet,GA2D05,Határátkelők buszforgalma
+BDGD,Turisztikai kereslet,GF1A06,Többnapos belföldi utak jellemzői régi sarokszámokkal
+BDGD,Turisztikai kereslet,GF1A07EA,Többnapos belföldi utak jellemzői
+BDGD,Turisztikai kereslet,GF1A08,Utazási aktivitás (többnapos belföldi utazások)
+BDGD,Turisztikai kereslet,GF1A10,Egynapos turisztikai célú belföldi utazások
+BDGD,Turisztikai kereslet,GG1A03,A lakosság utazásai külföldön
+BDGD,Turisztikai kereslet,GH2A01_W,A Magyarországra tett külföldi utazásokhoz kapcsolódó kiadások 2007-2019
+BDGD,Turisztikai kereslet,GH2A02_W,Magyarországra tett külföldi utazások főbb mutatói 2007-2019
+BDGD,Turisztikai kereslet,GH2A03_W,A Magyarországra tett külföldi utazások száma a látogatók neme és korcsoportja szerint 2007-2019
+BDGD,Turisztikai kereslet,GH3A01_W,A Magyarországra tett külföldi utazásokhoz kapcsolódó kiadások 2017-től (új motivációs szerkezetben)
+BDGD,Turisztikai kereslet,GH3A02_W,Magyarországra tett külföldi utazások főbb mutatói 2017-től (új motivációs szerkezetben)
+BDGD,Turisztikai kereslet,GH3A03_W,A Magyarországra tett külföldi utazások száma a látogatók neme és korcsoportja szerint 2017-től (új motivációs szerkezetben)
+BDGD,Turisztikai kereslet,GH4A01_W,A Magyarországra tett külföldi utazásokhoz kapcsolódó kiadások 2022-től
+BDGD,Turisztikai kereslet,GH4A02_W,Magyarországra tett külföldi utazások főbb mutatói 2022-től
+BDGD,Turisztikai kereslet,GH4A03_W,A Magyarországra tett külföldi utazások száma a látogatók neme és korcsoportja szerint 2022-től
+BDGE,"Vendéglátóhelyek (száma, bevétele, forgalma)",KK1A05U,Termelőibor-kimérés
+BDGE,"Vendéglátóhelyek (száma, bevétele, forgalma)",KK1A06U,Vendéglátóhelyek száma
+BDGE,"Vendéglátóhelyek (száma, bevétele, forgalma)",KK1A07,Termelőibor-kimérés
+BDGE,"Vendéglátóhelyek (száma, bevétele, forgalma)",KK207,Vendéglátóhelyek száma
+BDGE,"Vendéglátóhelyek (száma, bevétele, forgalma)",KK208,Vendéglátóhelyek száma
+BFAA,Külkereskedelmi termékforgalom,KA0010,Feladó/rendeltetési országonkénti termékadatok SITC szerint
+BFAA,Külkereskedelmi termékforgalom,KA0020,Feladó/rendeltetési országcsoportonkénti termékadatok SITC szerint
+BFAA,Külkereskedelmi termékforgalom,KA0030,Feladó/rendeltetési országonkénti termékadatok MKN szerint
+BFAA,Külkereskedelmi termékforgalom,KA0040,Feladó/rendeltetési országcsoportonkénti termékadatok MKN szerint
+BFAA,Külkereskedelmi termékforgalom,KA0050,Feladó/rendeltetési országonkénti termékadatok TEÁOR szerint
+BFAA,Külkereskedelmi termékforgalom,KA0060,Feladó/rendeltetési országcsoportonkénti termékadatok TEÁOR szerint
+BFAA,Külkereskedelmi termékforgalom,KA0070,Termékadatok az importáló/exportáló vállalkozás ágazata szerint
+BFAA,Külkereskedelmi termékforgalom,KA0100,Termékszintű adatok MKN szerint (2008-ig)
+BFAA,Külkereskedelmi termékforgalom,KA0110,Termékszintű adatok KN szerint (2008-2015)
+BFAA,Külkereskedelmi termékforgalom,KA0120,Termékszintű adatok KN szerint (2015. évtől)
+BFAA,Külkereskedelmi termékforgalom,KA0130,Termékszintű adatok KN szerint (2022. évtől)
+BFAA,Külkereskedelmi termékforgalom,KA0270,Termékadatok az importáló/exportáló vállalkozás ágazata szerint (TEÁOR'08)
+BFAA,Külkereskedelmi termékforgalom,KA0280,Termékadatok az importáló/exportáló vállalkozás ágazata szerint (TEÁOR'25)
+BFAA,Külkereskedelmi termékforgalom,KA0300,Feladó/rendeltetési országonkénti termékadatok SITC szerint (EU-27_2020)
+BFAA,Külkereskedelmi termékforgalom,KA0301,Feladó/rendeltetési országonkénti termékadatok SITC szerint (EU-27_2020) (SITC 3 pozícióra)
+BFAA,Külkereskedelmi termékforgalom,KA0310,Feladó/rendeltetési országcsoportonkénti termékadatok KN szerint (EU-27_2020)
+BFAA,Külkereskedelmi termékforgalom,KA0320,"Feladó/rendeltetési országcsoportonkénti termék TEÁOR'08 szerint, EU-27_2020"
+BFAA,Külkereskedelmi termékforgalom,KA0330,Feladó/rendeltetési országonkénti termékadatok SITC szerint (EU-27_2020)
+BFAA,Külkereskedelmi termékforgalom,KA0331,Feladó/rendeltetési országonkénti termékadatok SITC szerint (EU-27_2020) (SITC 3 pozícióra)
+BFAA,Külkereskedelmi termékforgalom,KA0500,Feladó/rendeltetési országonkénti termékadatok az importáló/exportáló vállalkozás ágazata (TEÁOR'08) szerint
+BFAA,Külkereskedelmi termékforgalom,KA0510,Feladó/rendeltetési országonkénti termékadatok az importáló/exportáló vállalkozás ágazata (TEÁOR'25) szerint
+BFAA,Külkereskedelmi termékforgalom,KA1001,Származási/rendeltetési országonkénti termékadatok SITC szerint (2004.áprilisig)
+BFAA,Külkereskedelmi termékforgalom,KA1002,Szerződő országonkénti termékadatok SITC szerint (2004.áprilisig)
+BFAA,Külkereskedelmi termékforgalom,KA1003,Származási/rendeltetési országonkénti termékadatok MKN szerint (2004.áprilisig)
+BFAA,Külkereskedelmi termékforgalom,KA1004,Szerződő országonkénti termékadatok MKN szerint (2004.áprilisig)
+BFAA,Külkereskedelmi termékforgalom,KA1005,Származási/rendeltetési országonkénti termékadatok termék TEÁOR szerint (2004.áprilisig)
+BFAA,Külkereskedelmi termékforgalom,KA1006,Termékadatok a vállalkozás ágazata szerint (2004.áprilisig)
+BFAA,Külkereskedelmi termékforgalom,KAB020,Feladó/rendeltetési országonkénti termékadatok SITC szerint
+BFAA,Külkereskedelmi termékforgalom,KAB030,Feladó/rendeltetési országonkénti termékadatok SITC szerint
+BFAA,Külkereskedelmi termékforgalom,KAB040,Feladó/rendeltetési országcsoportonkénti termékadatok KN szerint
+BFAA,Külkereskedelmi termékforgalom,KAB060,Feladó/rendeltetési országcsoportonkénti termék TEÁOR szerint
+BFAA,Külkereskedelmi termékforgalom,KAB260,Feladó/rendeltetési országcsoportonkénti termék TEÁOR'08 szerint
+BFAA,Külkereskedelmi termékforgalom,KAB360,Feladó/rendeltetési országcsoportonkénti termék TEÁOR'08 szerint
+BFAA,Külkereskedelmi termékforgalom,KAB440,Feladó/rendeltetési országcsoportonkénti termékadatok KN szerint
+BFAA,Külkereskedelmi termékforgalom,KE2003,"Külkereskedelmi volumenindexek előző év azonos időszaki bázison, 2007-től"
+BFAA,Külkereskedelmi termékforgalom,KE2004,"Külkereskedelmi volumenindexek előző év azonos időszaki bázison, 2013-tól"
+BFAA,Külkereskedelmi termékforgalom,KE2005,"Külkereskedelmi volumenindexek előző év azonos időszaki bázison, 2020-tól, EU-27_2020"
+BFAA,Külkereskedelmi termékforgalom,KE2006,"Külkereskedelmi volumenindexek előző év azonos időszaki bázison, 2023-tól, EU-27_2020"
+BFAB,Szolgáltatás-külkereskedelem,KD31E,Fontosabb ország-partnereink szolgáltatás-külkereskedelmi export forgalmának értéke
+BFAB,Szolgáltatás-külkereskedelem,KD31I,Fontosabb ország-partnereink szolgáltatás-külkereskedelmi import forgalmának értéke
+BFAB,Szolgáltatás-külkereskedelem,KDA02_W,A szolgáltatás-külkereskedelmi forgalom értéke
+BFAB,Szolgáltatás-külkereskedelem,KDA11,A szolgáltatás-külkereskedelmi forgalom értéke szolgáltatás fajtánként
+BFAB,Szolgáltatás-külkereskedelem,KDA12,A szolgáltatás-külkereskedelmi forgalom értéke szolgáltatás fajtánként
+BFAB,Szolgáltatás-külkereskedelem,KDA21,A szolgáltatás-külkereskedelmi forgalom értéke országonként
+BFAB,Szolgáltatás-külkereskedelem,KDA22,A szolgáltatás-külkereskedelmi forgalom értéke országonként
+BFAB,Szolgáltatás-külkereskedelem,KDA32_W,A szolgáltatás-külkereskedelmi forgalom értéke (EU-27_2020)
+BFAB,Szolgáltatás-külkereskedelem,KDA42,A szolgáltatás-külkereskedelmi forgalom értéke országonként (EU-27_2020)
+BFBD,Külföldi működőtőke,GPEC01_W,Külföldi érdekeltségű vállalkozások adatai
+BFBD,Külföldi működőtőke,GPEC02,Külföldi érdekeltségű vállalkozások adatai
+BFBD,Külföldi működőtőke,GPEC03,Bruttó átlagkeresetek a külföldi érdekeltségű vállalkozásokban
+BFBD,Külföldi működőtőke,GPEC04,Külföldi érdekeltségű vállalkozások beruházásai
+BFBD,Külföldi működőtőke,GPEC05,Külföldi érdekeltségű vállalkozások bruttó hozzáadott értéke
+BFBD,Külföldi működőtőke,GPEC06,Külföldi érdekeltségű vállalkozások külkereskedelmi termékforgalma
+BFBD,Külföldi működőtőke,GPEC07,Külföldi érdekeltségű vállalkozások külkereskedelmi termékforgalma
+BFBD,Külföldi működőtőke,GPEC071,Külföldi érdekeltségű vállalkozások külkereskedelmi termékforgalma
+BFBD,Külföldi működőtőke,GPEC08,Külföldön működő magyar tőke
+BFBD,Külföldi működőtőke,GPEC09,Külföldön működő magyar tőke
+BFBD,Külföldi működőtőke,GPEC10_W,Külföldi érdekeltségű vállalkozások adatai
+BFBD,Külföldi működőtőke,GPEC11,Bruttó átlagkeresetek a külföldi érdekeltségű vállalkozásokban
+BFBD,Külföldi működőtőke,GPEC12,Külföldi érdekeltségű vállalkozások beruházásai
+BFBD,Külföldi működőtőke,GPEC13,Külföldi érdekeltségű vállalkozások bruttó hozzáadott értéke
+BFBD,Külföldi működőtőke,GPEC14,Külföldön működő magyar tőke
+BFBD,Külföldi működőtőke,GPEC15_W,Külföldi érdekeltségű vállalkozások adatai
+BFBD,Külföldi működőtőke,GPEC16,Külföldi közvetlen tőkebefektetéssel működő vállalkozások (BPM6)
+BFBD,Külföldi működőtőke,GPEC18,Külföldi közvetlentőke-befektetések Magyarországon (BPM6)
+BGAA,Fogyasztói árak,SF1A05,"Fogyasztói árindex , 1990. évi bázison"
+BGAA,Fogyasztói árak,SF1A06,"Lakosság rétegeinek fogyasztói árindexe, termék- és szolgáltatás főcsoportok szerint, havi"
+BGAA,Fogyasztói árak,SF1A07,"Fogyasztói árindex  termék- és szolgáltatás csoportok szerint, havi"
+BGAA,Fogyasztói árak,SF1A08,"Lakosság rétegeinek fogyasztói árindexe,  termék- és szolgáltatás főcsoportok szerint, éves"
+BGAA,Fogyasztói árak,SF1A09,"Fogyasztói árindex  termék- és szolgáltatáscsoportok szerint, éves"
+BGAA,Fogyasztói árak,SF1A10,Változatlan adótartalmú fogyasztói árindex (VAI)
+BGAA,Fogyasztói árak,SF2A02,"Fogyasztói-árindexek az egyéni fogyasztás rendeltetés szerinti osztályozás (COICOP'2013) alapján, havi"
+BGAA,Fogyasztói árak,SF2A04,"Fogyasztói-árindexek az egyéni fogyasztás rendeltetés szerinti osztályozás (COICOP'2013) alapján, éves"
+BGAA,Fogyasztói árak,SF3A02,"Fogyasztói-árindexek az egyéni fogyasztás rendeltetés szerinti osztályozás (COICOP?2018) alapján, havi"
+BGAA,Fogyasztói árak,SF3A04,"Fogyasztói-árindexek az egyéni fogyasztás rendeltetés szerinti osztályozás (COICOP?2018) alapján, éves"
+BGBA,Lakáspiaci árak,SL1A01,Értékesített használt lakások száma és átlagos ára
+BGBA,Lakáspiaci árak,SL1A02,Értékesített használt lakások száma és átlagos ára
+BGCA,Ipari termelői árak,SI1A02,"Havi termelői árindexek, ágazati rendben"
+BGCA,Ipari termelői árak,SI1B03,Éves ipari termelői árindex idősora
+BGCA,Ipari termelői árak,SI1B04,Éves ipari termelői árindex idősora
+BGCA,Ipari termelői árak,SI201,Havi termelői árindexek ágazati rendben(TEÁOR'08)
+BGCA,Ipari termelői árak,SI202,Éves ipari termelői árindexek ágazati rendben (TEÁOR'08)
+BGCA,Ipari termelői árak,SI2A01,"Havi termelői árindex ágazati rendben, 2010. évi bázison"
+BGCA,Ipari termelői árak,SI2A02,"Éves termelői árindex ágazati rendben, 2010. évi bázison"
+BGCA,Ipari termelői árak,SI3A01,Havi termelői árindex ágazati rendben 2015. évi bázison
+BGCA,Ipari termelői árak,SI3A02,"Éves termelői árindex ágazati rendben, 2015. évi bázison"
+BGCA,Ipari termelői árak,SI4A01,Havi termelői árindex ágazati rendben 2021. évi bázison
+BGCA,Ipari termelői árak,SI4A02,"Éves termelői árindex ágazati rendben, 2021. évi bázison"
+BGDA,Építőipari termelői árak,SE1001,Az építőipar termelői árindexei
+BGDA,Építőipari termelői árak,SE10021,Építmények negyedéves termelői árindexei
+BGDA,Építőipari termelői árak,SE10022,Építmények éves termelői árindexei
+BGDA,Építőipari termelői árak,SE20011,Az építőipar negyedéves termelői árindexei (TEÁOR'08)
+BGDA,Építőipari termelői árak,SE20012,Az építőipar éves termelői árindexei (TEÁOR'08)
+BGEA,Mezőgazdasági termelői árak,MR1A01,Termelői árak (piac természetes mértékegységben)
+BGEA,Mezőgazdasági termelői árak,MR1A02,Termelői árak (piac állat darabra)
+BGEA,Mezőgazdasági termelői árak,MR1A03_W,Termelői árak
+BGEA,Mezőgazdasági termelői árak,MR1A05,Termelői árindex
+BGEA,Mezőgazdasági termelői árak,MR1A051,Mezőgazdasági termelői árindex előző év = 100 %
+BGEA,Mezőgazdasági termelői árak,MR1A052,Mezőgazdasági termelői árindex 2005 éves bázishoz viszonyítva
+BGEA,Mezőgazdasági termelői árak,MR1A054,"Mezőgazdasági termelői árindexe, 2015=100%"
+BGEA,Mezőgazdasági termelői árak,MR1A055,Mezőgazdasági termelői árindex előző év = 100 %
+BGEA,Mezőgazdasági termelői árak,MR1A056,"Mezőgazdasági termelői árindex, 2020=100%"
+BGEA,Mezőgazdasági termelői árak,MR1A09,"Mezőgazdasági termelői árindexe, 2010=100%"
+BGEA,Mezőgazdasági termelői árak,MR1A10_W,Termelői árak (bővített)
+BGEB,Mezőgazdasági ráfordítási árak,MR1A06,"Ráfordítások árindexe, előző év=100%"
+BGEB,Mezőgazdasági ráfordítási árak,MR1A07,"Ráfordítások árindexe, 2000=100%"
+BGEB,Mezőgazdasági ráfordítási árak,MR1A071,Mezőgazdasági ráfordítások árindexe 2005=100%
+BGEB,Mezőgazdasági ráfordítási árak,MR1A073,"Mezőgazdasági ráfordítások árindexe, 2015=100%"
+BGEB,Mezőgazdasági ráfordítási árak,MR1A074,"Mezőgazdasági ráfordítások árindexe, 2020=100%"
+BGEB,Mezőgazdasági ráfordítási árak,MR1A08,"Mezőgazdasági ráfordítások árindexe, 2010=100%"
+BGEB,Mezőgazdasági ráfordítási árak,MR1T01_W,Takarmányok értékesítési ára
+BGFA,Külkereskedelmi árak,KE1002,Külkereskedelmi termékforgalmi árindexek
+BGFA,Külkereskedelmi árak,KE1003,Külkereskedelmi termékforgalmi árindexek 2007-től
+BGFA,Külkereskedelmi árak,KE1004,Külkereskedelmi termékforgalmi árindexek - kumulált havi
+BGFA,Külkereskedelmi árak,KE1005,Külkereskedelmi termékforgalmi árindexek
+BGFA,Külkereskedelmi árak,KE1006,Külkereskedelmi termékforgalmi árindexek 2013-tól
+BGFA,Külkereskedelmi árak,KE1007,Külkereskedelmi termékforgalmi árindexek - kumulált havi
+BGFA,Külkereskedelmi árak,KE1008,Külkereskedelmi termékforgalmi árindexek
+BGFA,Külkereskedelmi árak,KE1009,Külkereskedelmi termékforgalmi árindexek
+BGFA,Külkereskedelmi árak,KE1010,"Külkereskedelmi termékforgalmi árindexek, EU-27_2020 (negyedéves)"
+BGFA,Külkereskedelmi árak,KE1011,"Külkereskedelmi termékforgalmi árindexek, EU-27_2020"
+BGFA,Külkereskedelmi árak,KE1012,"Külkereskedelmi termékforgalmi árindexek, EU-27_2020 (negyedéves)"
+BGFA,Külkereskedelmi árak,KE1013,"Külkereskedelmi termékforgalmi árindexek, EU-27_2020"
+BGGA,Szolgáltatási kibocsátási árak,SG1A01,Negyedéves szolgáltatási kibocsátásiár-indexek az üzleti partnereknek (B-B) nyújtott szolgáltatások esetében
+BGGA,Szolgáltatási kibocsátási árak,SG1A02,Éves szolgáltatási kibocsátásiár-indexek az üzleti partnereknek (B-B) nyújtott szolgáltatások esetében
+BGGA,Szolgáltatási kibocsátási árak,SG1A03,"Negyedéves szolgáltatási kibocsátásiár-indexek az üzleti partnereknek (B-B) nyújtott szolgáltatások esetében, EBS rendelet szerinti bontásban"
+BGGA,Szolgáltatási kibocsátási árak,SG1A04,"Éves szolgáltatási kibocsátásiár-indexek az üzleti partnereknek (B-B) nyújtott szolgáltatások esetében, EBS rendelet szerinti bontásban"
+BGGA,Szolgáltatási kibocsátási árak,SG2A01,Negyedéves szolgáltatási kibocsátásiár-indexek a teljes ügyfélkörnek (B-ALL) nyújtott szolgáltatások esetében
+BGGA,Szolgáltatási kibocsátási árak,SG2A02,Éves szolgáltatási kibocsátásiár-indexek a teljes ügyfélkörnek (B-ALL) nyújtott szolgáltatások esetében
+BGGA,Szolgáltatási kibocsátási árak,SG2A03,"Negyedéves szolgáltatási kibocsátásiár-indexek a teljes ügyfélkörnek (B-ALL) nyújtott szolgáltatások esetében, EBS rendelet szerinti bontásban"
+BGGA,Szolgáltatási kibocsátási árak,SG2A04,"Éves szolgáltatási kibocsátásiár-indexek a teljes ügyfélkörnek (B-ALL) nyújtott szolgáltatások esetében, EBS rendelet szerinti bontásban"
+BHAA,Kutatás-fejlesztés,HA0A06_W,K + F számított létszáma
+BHAA,Kutatás-fejlesztés,HA0A07_W,K + F számított létszáma
+BHAA,Kutatás-fejlesztés,HA0A08_W,K + F  témák költségei
+BHAA,Kutatás-fejlesztés,HA0A09,K + F témák költségei
+BHAA,Kutatás-fejlesztés,HA1A02_W,K + F tényleges létszáma
+BHAA,Kutatás-fejlesztés,HA2A01,K+F tényleges létszáma
+BHAA,Kutatás-fejlesztés,HA2A02,K+F számított létszáma
+BHAA,Kutatás-fejlesztés,HA2B01,"K + F költség, beruházás, ráfordítás társadalmi gazdasági célok szerint (a felújítások és a kutatóhelyekre nem bontható K+F ráfordítások nélkül)"
+BHAA,Kutatás-fejlesztés,HA2C02,K + F projektek költsége
+BHAA,Kutatás-fejlesztés,HA3A01,K+F tényleges létszáma
+BHAA,Kutatás-fejlesztés,HA3A02,K+F számított létszáma
+BHAA,Kutatás-fejlesztés,HA3A03,K+F-tényleges létszám
+BHAA,Kutatás-fejlesztés,HA3A04,K+F - számított létszám
+BHAA,Kutatás-fejlesztés,HA3B021,"K + F költség, beruházás, ráfordítás"
+BHAA,Kutatás-fejlesztés,HA3B03,"A kutatás, kísérleti fejlesztés ráfordítása pénzügyi források szerint"
+BHAA,Kutatás-fejlesztés,HA3B04,"K + F költség, beruházás, ráfordítás társadalmi gazdasági célok szerint (a felújítások és a kutatóhelyekre nem bontható K+F ráfordítások nélkül)"
+BHAA,Kutatás-fejlesztés,HA3B05,"K+F-költség, K+F-beruházás, K+F-ráfordítás társadalmi gazdasági célok szerint (a felújítások és a kutatóhelyekre nem bontható K+F-ráfordítások nélkül)"
+BHAA,Kutatás-fejlesztés,HA3B06,"K+F-költség, K+F-beruházás, K+F-ráfordítás"
+BHAA,Kutatás-fejlesztés,HA4A01,K+F tényleges állományi létszám
+BHAA,Kutatás-fejlesztés,HA4A02,K+F számított állományi létszáma
+BHAA,Kutatás-fejlesztés,HA4A03,K+F-tényleges létszám
+BHAA,Kutatás-fejlesztés,HA4A04,K+F számított létszám
+BHAA,Kutatás-fejlesztés,HA4B01,"K+F-költség, K+F-beruházás, K+F-ráfordítás"
+BHAA,Kutatás-fejlesztés,HA4B02,"A kutatás, kísérleti fejlesztés ráfordítása pénzügyi források szerint"
+BHAA,Kutatás-fejlesztés,HA4B03,"K+F-költség, K+F-beruházás, K+F-ráfordítás társadalmi gazdasági célok szerint (a felújítások és a kutatóhelyekre nem bontható K+F-ráfordítások nélkül)"
+BHAA,Kutatás-fejlesztés,HA4C01,K + F projektek költsége
+BHAA,Kutatás-fejlesztés,HA4C02,K + F projektek ráfordítása (a kutatóhelyre nem bontható K+F-ráfordítások nélkül)
+BHAA,Kutatás-fejlesztés,HA4D01,"Vállalkozási kutató, fejlesztő helyek főbb adatai gazdasági ágak szerint"
+BHAA,Kutatás-fejlesztés,HA4D02,"Vállalkozási kutató, fejlesztő helyek főbb adatai létszámkategóriák szerint"
+BHAA,Kutatás-fejlesztés,HA4D03,"Vállalkozási kutató, fejlesztő helyek főbb adatai a vállalkozás tulajdonformája szerint"
+BHAA,Kutatás-fejlesztés,HA4D04,Vállalkozási kutató-fejlesztő helyek K+F-ráfordításának felhasználása
+BHAA,Kutatás-fejlesztés,HA4E01,Az államháztartási (költségvetési) kutató-fejlesztő helyek főbb adatai tudományágak szerint
+BHAA,Kutatás-fejlesztés,HA4E02,A felsőoktatási kutató-fejlesztő helyek főbb adatai tudományágak szerint
+BHAA,Kutatás-fejlesztés,HA4E03,A vállalkozási kutató-fejlesztő helyek főbb adatai tudományágak szerint
+BHAA,Kutatás-fejlesztés,HA5A01,K+F tényleges állományi létszám
+BHAA,Kutatás-fejlesztés,HA5A02,K+F számított állományi létszáma
+BHAA,Kutatás-fejlesztés,HA5A03,K+F-tényleges létszám
+BHAA,Kutatás-fejlesztés,HA5A04,K+F számított létszám
+BHAA,Kutatás-fejlesztés,HA5B01,"K+F-költség, K+F-beruházás, K+F-ráfordítás"
+BHAA,Kutatás-fejlesztés,HA5B02,A kutatás-fejlesztés ráfordítása pénzügyi források szerint
+BHAA,Kutatás-fejlesztés,HA5B03,"K+F-költség, K+F-beruházás, K+F-ráfordítás társadalmi gazdasági célok szerint (a kutatóhelyekre nem bontható K+F-ráfordítások nélkül)"
+BHAA,Kutatás-fejlesztés,HA5D01,"Vállalkozási kutató, fejlesztő helyek főbb adatai gazdasági ágak szerint"
+BHAA,Kutatás-fejlesztés,HA5D04,Vállalkozási kutató-fejlesztő helyek K+F-ráfordításának felhasználása
+BHBA,Innováció,HD1001,A termék- és/vagy eljárásinnovációt végző vállalkozások aránya TEÁOR szerint(2010-ig a technológiai innováció elnevezés volt használatban)
+BHBA,Innováció,HD1002,A termék- és/vagy eljárásinnovációt végző vállalkozások aránya létszám-kategóriák szerint(2010-ig a technológiai innováció elnevezés volt használatban)
+BHBA,Innováció,HD1003,A termék- és/vagy eljárásinnováció típusai TEÁOR szerint
+BHBA,Innováció,HD1004,A termék- és/vagy eljárásinnováció típusai létszám-kategóriák szerint
+BHBA,Innováció,HD1005,A technológiai innovációt végző vállalkozások fejlesztők szerinti bontása innováció típusonként TEÁOR szerint
+BHBA,Innováció,HD1006,A technológiai innovációt végző vállalkozások fejlesztők szerinti bontása innováció típusonként létszám-kategóriák szerint
+BHBA,Innováció,HD1007,Az innovatív vállalkozások aránya TEÁOR szerint
+BHBA,Innováció,HD1008,Az innovatív vállalkozások aránya létszám-kategóriák szerint
+BHBA,Innováció,HD1009,A termékinnovátor vállalkozások árbevételének megoszlása a termék újdonsága és TEÁOR szerint
+BHBA,Innováció,HD1010,A termékinnovátor vállalkozások árbevételének megoszlása a termék újdonsága és létszám-kategória szerint
+BHBA,Innováció,HD1011,Az innovatív vállalkozások aránya az együttműködő partnerek és TEÁOR szerint
+BHBA,Innováció,HD1012,Az innovatív vállalkozások aránya az együttműködő partnerek és létszám-kategóriák szerint
+BHBA,Innováció,HD1021,Az innovációs tevékenységet végző vállalkozások aránya az összes vállalkozáson belül TEÁOR szerint
+BHBA,Innováció,HD1022,Az innovációs tevékenységet végző vállalkozások arányai az összes vállalkozáson belül az innovációs tevékenység típusai és TEÁOR szerint
+BHBA,Innováció,HD1023,Az innovációs tevékenységet végző vállalkozások arányai az összes vállalkozáson belül az innovációs tevékenység típusai és létszám-kategória szerint
+BHBA,Innováció,HD1024,Az innovatív vállalkozások arányai az összes vállalkozáson belül a bevezetett innováció típusa és TEÁOR szerint
+BHBA,Innováció,HD1025,Az innovatív vállalkozások arányai az összes vállalkozáson belül a bevezetett innováció típusa és létszám-kategória szerint
+BHBA,Innováció,HD1026,Az innovációs tevékenységet végző vállalkozások aránya régió szerint
+BHBA,Innováció,HD1027,Az innovatív vállalkozások aránya régió szerint
+BHBA,Innováció,HD1028,Az innovatív vállalkozások aránya az innovációt fejlesztő szervezet és létszám-kategória szerint
+BHBA,Innováció,HD1029,Az innovatív vállalkozások aránya az innovációt fejlesztő szervezet és TEÁOR szerint
+BHBA,Innováció,HD1031,Az innovációs tevékenységet végző vállalkozások aránya az összes vállalkozáson belül TEÁOR szerint
+BHBA,Innováció,HD1032,Az innovációs tevékenységet végző vállalkozások arányai az összes vállalkozáson belül az innovációs tevékenység típusai és TEÁOR szerint
+BHBA,Innováció,HD1033,Az innovációs tevékenységet végző vállalkozások arányai az összes vállalkozáson belül az innovációs tevékenység típusai és létszám-kategória szerint
+BHBA,Innováció,HD1034,Az innovatív vállalkozások arányai az összes vállalkozáson belül a bevezetett innováció típusa és TEÁOR szerint
+BHBA,Innováció,HD1035,Az innovatív vállalkozások arányai az összes vállalkozáson belül a bevezetett innováció típusa és létszám-kategória szerint
+BHBA,Innováció,HD1036,Az innovációs tevékenységet végző vállalkozások aránya régió szerint
+BHBA,Innováció,HD1037,Az innovatív vállalkozások aránya régió szerint
+BHBA,Innováció,HD1038,Az innovatív vállalkozások aránya az innovációt fejlesztő szervezet és létszám-kategória szerint
+BHBA,Innováció,HD1039,Az innovatív vállalkozások aránya az innovációt fejlesztő szervezet és TEÁOR szerint
+CABA,Levegőszennyezés,UAE101,Nemzetgazdasági ágazatok és háztartások üvegházhatású gáz- és légszennyező anyag kibocsátása
+CABB,Szennyvíz,UW1L01,Nem közművel összegyűjtött háztartási szennyvíz elszállítása
+CABB,Szennyvíz,UW1L02,"Nem közművel összegyűjtött háztartási szennyvíz elhelyezése, ártalmatlanítása"
+CABB,Szennyvíz,UW401,Közüzemi víztermelés
+CABB,Szennyvíz,UW402,Közüzemi vízelosztás
+CABB,Szennyvíz,UW403,Közüzemi vízszolgáltatás
+CABB,Szennyvíz,UW404,Közüzemi szennyvízelvezetés
+CABB,Szennyvíz,UW405,Közüzemi szennyvízkibocsátás
+CABB,Szennyvíz,UW406,Közüzemi szennyvízkezelés
+CABC,Hulladék,UR1S03,A hulladékszállítás adatai tömegegységben (2001-2003)
+CABC,Hulladék,UR1S05,Hasznosítás vagy ártalmatlanítás - a hulladék tömegére vonatkoztatva (2001-2003)
+CABC,Hulladék,UR2L03,Települési folyékony hulladék gyűjtése (2004-től)
+CABC,Hulladék,UR2L04,"Települési folyékony hulladék elhelyezése, ártalmatlanítása (2004-től)"
+CABC,Hulladék,UR2S00,A közterület-tisztítás adatai
+CABC,Hulladék,UR2S01,A hulladékgyűjtés- és szállítás formája
+CABC,Hulladék,UR2S03,A hulladékszállítás adatai tömegegységben (2006-tól)
+CABC,Hulladék,UR2S05,Hulladékok hasznosítása és ártalmatlanítása
+CABC,Hulladék,UR2S09_W,Hulladékátrakók és válogatóművek adatai
+CABC,Hulladék,UR2S10,A szelektíven begyűjtött hulladék összetétele
+CAEA,"Környezetvédelmi ráfordítások, ipar",UI101C,A nemzetgazdaság környezetvédelmi ráfordításai - beruházások
+CAEA,"Környezetvédelmi ráfordítások, ipar",UI101D,A nemzetgazdaság környezetvédelmi ráfordításai - folyó ráfordítások
+CAEA,"Környezetvédelmi ráfordítások, ipar",UI101E,A nemzetgazdaság környezetvédelmi ráfordításai - külső szolgáltatások
+CAEA,"Környezetvédelmi ráfordítások, ipar",UI102,Közvetlen szennyezéscsökkentést szolgáló környezetvédelmi ipar
+CAEA,"Környezetvédelmi ráfordítások, ipar",UP1A01_W,A nemzetgazdaság környezetvédelmi ráfordításai
+CAEA,"Környezetvédelmi ráfordítások, ipar",UP1A02_W,Az üzleti szektor környezetvédelmi ráfordításai
+CBBA,"Települési, járási statisztika",TA2025_W,Éves településstatisztikai adatok 2025-ös településszerkezetben
+CBBA,"Települési, járási statisztika",TB2022,Népszámlálási adatok 2022-es településszerkezetben
+CBBA,"Települési, járási statisztika",TB2022BP,Budapest kerületeinek népszámlálási adatai
+CBBA,"Települési, járási statisztika",TK1001_W,Budapest kerületeinek éves statisztikai adatai
+CBBA,"Települési, járási statisztika",TV1001,Funkcionális várostérségek adatai (Urban audit adatgyűjtés adatai)
+CBBA,"Települési, járási statisztika",TV1002,Várostérség központok adatai (Urban audit adatgyűjtés adatai)
+CCBA,Távközlés (vezetékes és mobil) és műsorszórás,DK1A01,Vezetékes hálózat
+CCBA,Távközlés (vezetékes és mobil) és műsorszórás,DK1A03,A szolgáltatónál kezdeményezett hívások darabszáma és időtartama - Vezetékes távközlési szolgáltatás
+CCBA,Távközlés (vezetékes és mobil) és műsorszórás,DK1A04,A szolgáltatónál kezdeményezett hívások darabszáma és időtartama - Vezetékes távközlési szolgáltatás
+CCBA,Távközlés (vezetékes és mobil) és műsorszórás,DK1B02,A szolgáltatónál kezdeményezett hívások darabszáma és időtartama - Mobilszolgáltatás
+CCBC,Internetszolgáltatás,DH1A01,Internet-előfizetések
+CCBD,Információtechnológiai szolgáltatás (IT),DD1B01,Számítógép-állomány
+CCBD,Információtechnológiai szolgáltatás (IT),DD1B02,Alkalmazásban állók állománya
+CCBD,Információtechnológiai szolgáltatás (IT),DD1B03,Termékek és szolgáltatások értékesítéséből származó nettó árbevétel
+CCBE,"Információs és kommunikációs eszközök felhasználása, elektronikus kereskedelem",DDCC01,Vállalkozások IKT használata  nemzetgazdasági ág szerint
+CCBE,"Információs és kommunikációs eszközök felhasználása, elektronikus kereskedelem",DDCC02,Vállalkozások IKT használata a foglalkoztatottak száma szerint
+CCBE,"Információs és kommunikációs eszközök felhasználása, elektronikus kereskedelem",DDCC03,Vállalkozások IKT használata területi elhelyezkedés szerint
+CCBE,"Információs és kommunikációs eszközök felhasználása, elektronikus kereskedelem",DF001,A  háztartások és az egyének IKT eszköz használatának mutatói  régiók szerint
+CCBE,"Információs és kommunikációs eszközök felhasználása, elektronikus kereskedelem",DF002,Az egyéni IKT eszköz használat mutatói életkor szerint
+CCBE,"Információs és kommunikációs eszközök felhasználása, elektronikus kereskedelem",DF003,Az egyéni IKT eszköz használat mutatói a legmagasabb iskolai végzettség szerint
+CCBE,"Információs és kommunikációs eszközök felhasználása, elektronikus kereskedelem",DPAB01,"Az információs és kommunikációs technológiák használata, az internetkapcsolat típusa és az internethasználat célja a közigazgatásban"
+CCBE,"Információs és kommunikációs eszközök felhasználása, elektronikus kereskedelem",DPAB02,Honlappal rendelkező közigazgatási intézmények aránya; A közigazgatási intézmények honlapján elérhető szolgáltatások aránya; Elektronikus közigazgatással kapcsolatos szolgáltatások aránya
+CCBE,"Információs és kommunikációs eszközök felhasználása, elektronikus kereskedelem",DPAB03,A közigazgatási intézmények közösségi média használatának aránya és igénybevételének célja
+CCBE,"Információs és kommunikációs eszközök felhasználása, elektronikus kereskedelem",DPAB04,"A közigazgatási intézmények által igénybevett felhőalapú számítástechnikai szolgáltatások, és a biztonságtechnikai eszközök és eljárások használatának aránya; Alkalmazottak informatikai továbbképzése; Közigazgatási integrált irányítási/ügyviteli rendszer használata"

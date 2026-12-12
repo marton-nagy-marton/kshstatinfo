@@ -1,0 +1,381 @@
+"""Low-level Statinfo scraping flow.
+
+This is the verified flow from ``ksh_statinfo.py`` (2026-12-09, live site),
+repackaged with an injectable session so tests can run it against
+captured pages:
+
+1. ``GET QueryServlet?ha=<code>`` -> haDetails.jsp, submit ``tab.show.button``
+2. ``POST haViewer.jsp`` with ``toolbar01.loadButton.x/y = 30``
+3. Upload the built ``.ssq`` via the form with file input ``loadQueryName``
+4. Check the result page (Statinfo error cell / rendered-cell count)
+5. ``GET Print?cube=01&type=0`` (CSV on the live site) or ``type=2`` (.xlsx)
+
+Fixes carried over from the verification (see ``notes/verification_fix.md``
+in the workspace):
+- FIX 6: no ``id="renderedCells"`` exists live; the cell count is the
+  "Megjelenített cellák száma:" label's sibling cell ("N / 40000").
+- FIX 7: ``Print?type=0`` returns CSV (``text/plain; charset=windows-1250``,
+  ``;``-separated, cp1250), not .xls; auto-detected by Content-Type or
+  by sniffing.
+- Form lookup by submit-button *name*, upload form by the file input
+  named ``loadQueryName``, error cell matched by class *containing*
+  ``errorMessage``, and bytes parsed with BeautifulSoup so the page's
+  own charset is honoured.
+"""
+import re
+import time
+from datetime import datetime
+from io import BytesIO
+
+import pandas as pd
+import requests
+from bs4 import BeautifulSoup
+from urllib.parse import urljoin
+
+from .errors import ScrapingError
+
+BASE = "https://statinfo.ksh.hu/Statinfo"
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; KSHStatinfoScraper-py/0.1)"}
+CELL_LIMIT = 40_000
+
+
+def _parse_axis(sel):
+    """Port of R rowcolparser(). sel: str | list[list[str]]"""
+    if isinstance(sel, str):
+        sel = [[sel]]
+    n = len(sel)
+    if n == 1:
+        return ",".join("{" + ",".join(x) + "}" for x in sel)
+    if n == 2:
+        return f"CrossJoin({{{', '.join(sel[0])}}}, {{{', '.join(sel[1])}}})"
+    prefix = ", ".join(f"CrossJoin({{{', '.join(x)}}}" for x in sel[:-2])
+    return (
+        f"{prefix}, CrossJoin({{{', '.join(sel[-2])}}}, {{{', '.join(sel[-1])}}})"
+        + ")" * (n - 2)
+    )
+
+
+def _collect_form_data(form):
+    data = {}
+    for inp in form.find_all("input"):
+        name = inp.get("name")
+        if not name:
+            continue
+        typ = (inp.get("type") or "text").lower()
+        if typ in ("submit", "button", "image", "file"):
+            continue
+        if typ in ("checkbox", "radio") and not inp.has_attr("checked"):
+            continue
+        data[name] = inp.get("value", "")
+    for sel in form.find_all("select"):
+        name = sel.get("name")
+        if not name:
+            continue
+        opt = sel.find("option", selected=True) or sel.find("option")
+        if opt is not None:
+            data[name] = opt.get("value", opt.text)
+    for ta in form.find_all("textarea"):
+        if ta.get("name"):
+            data[ta.get("name")] = ta.text
+    return data
+
+
+def _request_with_retry(session, method, url, timeout, retries=2, **kw):
+    """One request with up to ``retries`` retries on timeout/connection
+    errors and 5xx (backoff 10 s, 20 s, ...). 429/403 raise immediately
+    and are never retried."""
+    for attempt in range(1, retries + 2):
+        try:
+            resp = session.request(method, url, timeout=timeout, **kw)
+            if resp.status_code >= 500 and attempt <= retries:
+                time.sleep(10 * attempt)
+                continue
+            resp.raise_for_status()
+            return resp
+        except requests.exceptions.RequestException as exc:
+            if isinstance(exc, requests.exceptions.HTTPError):
+                raise
+            if attempt <= retries:
+                time.sleep(10 * attempt)
+                continue
+            raise
+    raise ScrapingError(f"request failed: {method} {url}")
+
+
+def _soup(content):
+    # The site's pages are UTF-8, but some templates (notably the
+    # error.jsp page) declare a legacy charset in <meta>, and letting
+    # BeautifulSoup honour it mojibakes Hungarian text
+    # ("Nem sikerÃ¼lt..."), which breaks message classification.
+    # Decode as UTF-8 when the bytes are valid UTF-8; genuine
+    # ISO-8859-2/cp1250 Hungarian bytes are not valid UTF-8 and fall
+    # through to BeautifulSoup's charset handling.
+    if isinstance(content, (bytes, bytearray)):
+        try:
+            content = bytes(content).decode("utf-8")
+        except UnicodeDecodeError:
+            pass
+    return BeautifulSoup(content, "html.parser")
+
+
+def _submit_by_button(session, soup, url, submit_name, timeout=120, retries=2):
+    for form in soup.find_all("form"):
+        submit = form.find(
+            lambda t: t.name in ("input", "button") and t.get("name") == submit_name
+        )
+        if submit is None:
+            continue
+        action = urljoin(url, form.get("action") or url)
+        data = _collect_form_data(form)
+        if submit.get("name"):
+            data[submit.get("name")] = submit.get("value", "")
+        method = (form.get("method") or "get").lower()
+        if method == "post":
+            resp = _request_with_retry(
+                session, "post", action, timeout, retries, data=data
+            )
+        else:
+            resp = _request_with_retry(
+                session, "get", action, timeout, retries, params=data
+            )
+        return resp
+    raise ScrapingError(f"Form with submit button {submit_name!r} not found")
+
+
+def _check_error_page(resp, code):
+    """Raise with the server's message on an error/denial page.
+
+    Without this, a cube whose detail page is an error page (e.g.
+    RD1A01's database failure) surfaces as a misleading
+    "form with submit button 'tab.show.button' not found".
+    """
+    text = re.sub(r"\s+", " ",
+                  _soup(resp.content).get_text(" ", strip=True)).strip()
+    if ("error.jsp" in getattr(resp, "url", "")
+            or "nincs engedélyezve" in text
+            or "Nem sikerült csatlakozni az adatbázishoz" in text
+            or "Adatbázis hiba" in text):
+        raise ScrapingError(
+            f"Statinfo error page for {code} ({resp.url}): "
+            f"{text[:200]!r}. Server-side failure; retry later or "
+            "check the cube with cube_reachable().")
+
+
+def _check_result_page(html_content):
+    """Raise on Statinfo error / no-data. Returns None on success."""
+    soup = _soup(html_content)
+    if "nincs engedélyezve" in soup.get_text(" ", strip=True):
+        raise ScrapingError(
+            "Statinfo error: Az adatkör nincs engedélyezve!")
+    err = soup.find(class_=lambda c: c and "errorMessage" in c)
+    if err is not None:
+        raise ScrapingError(f"Statinfo error: {err.get_text(strip=True)}")
+    # FIX 6 (live site, 2026-12-09): no id="renderedCells" exists. The
+    # count is plain text: a <td> "Megjelenített cellák száma:" followed
+    # by a sibling <td> "N / 40000" (N rendered cells of a 40,000 max).
+    label = None
+    for td in soup.find_all(["td", "th"]):
+        # Leaf cell only: an ancestor <td> contains the whole page.
+        if td.find(["td", "th"]) is None and "Megjelen" in td.get_text() and "sz" in td.get_text():
+            label = td
+            break
+    if label is not None:
+        sibling = label.find_next_sibling(["td", "th"])
+        text = sibling.get_text() if sibling is not None else ""
+        m = re.search(r"(\d+)\s*/", text)
+        if m:
+            if int(m.group(1)) == 0:
+                raise ScrapingError(
+                    f"No data returned (rendered cells = 0): {text.strip()!r}"
+                )
+            return None
+        raise ScrapingError(
+            f"Cell count label found but no count parsed: {text.strip()!r}"
+        )
+    # Legacy fallback: the id the R code expected (never seen live).
+    cell = soup.find("td", id="renderedCells")
+    if cell is None:
+        return None
+    text = cell.get_text()
+    m = re.search(r"sz[áa]ma\D*(\d+)", text, flags=re.IGNORECASE)
+    if m:
+        if int(m.group(1)) == 0:
+            raise ScrapingError(
+                f"No data returned (rendered cells = 0): {text.strip()!r}"
+            )
+        return None
+    if re.search(r"sz[áa]ma", text, flags=re.IGNORECASE):
+        raise ScrapingError(f"No cell count found, assuming no data: {text.strip()!r}")
+    return None
+
+
+def _read_print_impl(content, content_type=None):
+    """Auto-detect the Print export format and parse it to a DataFrame.
+
+    OLE .xls -> xlrd, ZIP .xlsx -> openpyxl, CSV (live ``type=0``) ->
+    ``read_csv(sep=';', cp1250, skiprows=6)``, HTML -> ``read_html``.
+    """
+    if content[:4] == b"\xD0\xCF\x11\xE0":
+        return pd.read_excel(BytesIO(content), sheet_name=0, skiprows=6, engine="xlrd")
+    if content[:2] == b"PK":
+        return pd.read_excel(
+            BytesIO(content), sheet_name=0, skiprows=6, engine="openpyxl"
+        )
+    # FIX 7: CSV export (type=0 on the live site). Detect by Content-Type
+    # text/plain, or by sniffing: decodable cp1250 text whose first lines
+    # are ';'-separated.
+    ctype = (content_type or "").split(";")[0].strip().lower()
+    if ctype == "text/html" or content.lstrip()[:1] == b"<":
+        raise ScrapingError(
+            "Print endpoint returned HTML, not a spreadsheet. "
+            f"First 500 bytes: {content[:500]!r}")
+    if ctype.startswith("text/"):
+        return pd.read_csv(
+            BytesIO(content), sep=";", encoding="cp1250", skiprows=6, header=0
+        )
+    stripped = content.lstrip()[:200].lower()
+    if stripped.startswith(b"<html") or stripped.startswith(b"<table") or b"<html" in content[:2000].lower():
+        try:
+            tables = pd.read_html(BytesIO(content), header=6)
+            if tables:
+                return tables[0]
+        except Exception:
+            pass
+        raise ScrapingError(
+            "Print endpoint returned HTML, not a spreadsheet. "
+            f"First 500 bytes: {content[:500]!r}"
+        )
+    try:
+        sample = content.decode("cp1250")
+        first_lines = [ln for ln in sample.splitlines() if ln.strip()][:10]
+        # Title/subtitle lines carry no ';'; the header line (row 7) does.
+        if first_lines and sum(";" in ln for ln in first_lines) >= 2:
+            return pd.read_csv(
+                BytesIO(content), sep=";", encoding="cp1250", skiprows=6, header=0
+            )
+    except UnicodeDecodeError:
+        pass
+    raise ScrapingError(
+        f"Unknown Print format, magic={content[:8]!r}. First 200 bytes: {content[:200]!r}"
+    )
+
+
+def _read_print(content, content_type=None):
+    """_read_print_impl with parser failures wrapped as ScrapingError."""
+    try:
+        return _read_print_impl(content, content_type)
+    except ScrapingError:
+        raise
+    except Exception as exc:
+        raise ScrapingError(
+            f"Could not parse Print export ({type(exc).__name__}: "
+            f"{exc}). First 200 bytes: {content[:200]!r}") from exc
+
+
+def clean_result(df):
+    """Drop artefacts of the export format from a parsed Print table.
+
+    The CSV export ends every line with a trailing ``;``, which pandas
+    reads as an all-NaN column (``Unnamed: N``). Drop all-NaN columns
+    and all-NaN rows; they carry no data.
+    """
+    df = df.dropna(axis=1, how="all").dropna(axis=0, how="all")
+    df = df.reset_index(drop=True)
+    return df
+
+
+def build_ssq(code, column, row):
+    column_parsed = _parse_axis(column)
+    row_parsed = _parse_axis(row)
+    return (
+        "## Statinfo Saved Query ##\n"
+        f"Cube: {code}\n"
+        f"MDX: SELECT {column_parsed} ON COLUMNS, {row_parsed} ON ROWS \n"
+        f"Date: {datetime.now().strftime('%Y.%m.%d. %H:%M')}\n"
+        "Language: hu\n"
+        "CustomItemOrder: 0;;0\n\n"
+    )
+
+
+def scrape(code, column, row, base=BASE, timeout=120, session=None,
+           print_type=0, retries=2):
+    """Run the full Statinfo query flow and return the parsed DataFrame.
+
+    ``column`` / ``row`` are already-resolved MDX axis specs (str or
+    list-of-lists of bracketed member codes, e.g. ``"[NTAC001]"`` or
+    ``[["[2015]", "[2016]"], ["[N101_1]", "[N101_2]"]]``).
+    ``print_type``: 0 = CSV export (live default), 2 = .xlsx export
+    (appends methodology footnote rows — they are dropped only if
+    all-NaN; real footnote text rows survive and must be handled by
+    the caller).
+    """
+    ssq = build_ssq(code, column, row)
+    own_session = session is None
+    if own_session:
+        session = requests.Session()
+        session.headers.update(HEADERS)
+
+    try:
+        # 1. Open cube, submit tab.show.button
+        resp = _request_with_retry(
+            session, "get", f"{base}/QueryServlet?ha={code}", timeout, retries
+        )
+        _check_error_page(resp, code)
+        _submit_by_button(
+            session, _soup(resp.content), resp.url, "tab.show.button",
+            timeout=timeout, retries=retries,
+        )
+
+        # 2. The R code posts only these two fields to haViewer.jsp
+        resp3 = _request_with_retry(
+            session, "post", f"{base}/haViewer.jsp", timeout, retries,
+            data={"toolbar01.loadButton.x": "30",
+                  "toolbar01.loadButton.y": "30"},
+        )
+
+        # 3. Upload the .ssq — find the form by file input loadQueryName
+        soup3 = _soup(resp3.content)
+        uploaded = None
+        for form in soup3.find_all("form"):
+            file_input = form.find("input", {"type": "file", "name": "loadQueryName"})
+            if file_input is None:
+                continue
+            submit = form.find(
+                lambda t: t.name in ("input", "button") and t.get("name") == "loadbutton"
+            )
+            if submit is None:
+                continue
+            action = urljoin(resp3.url, form.get("action") or resp3.url)
+            data = _collect_form_data(form)
+            data[submit.get("name")] = submit.get("value", "")
+            files = {
+                file_input.get("name"): (
+                    "query.ssq",
+                    ssq.encode("utf-8"),
+                    "application/octet-stream",
+                )
+            }
+            uploaded = _request_with_retry(
+                session, "post", action, timeout, retries,
+                data=data, files=files,
+            )
+            break
+        if uploaded is None:
+            raise ScrapingError(
+                "Upload form with file input loadQueryName + loadbutton not found"
+            )
+
+        # 4. Error / no-data checks
+        _check_result_page(uploaded.content)
+
+        # 5. Download Print export
+        resp_print = _request_with_retry(
+            session, "get", f"{base}/Print?cube=01&type={print_type}",
+            timeout, retries,
+        )
+        return clean_result(
+            _read_print(resp_print.content, resp_print.headers.get("Content-Type"))
+        )
+    finally:
+        if own_session:
+            session.close()

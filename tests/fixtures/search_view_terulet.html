@@ -1,0 +1,1055 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	
+	<meta http-equiv="cache-control" content="no-cache"/>
+	<meta http-equiv="Expires" content="-1"/>
+	<meta http-equiv="Pragma" content="no-cache"/>
+	<link rel="stylesheet" type="text/css" href="css/ksh.css" />
+
+	<!-- javascript functions -->
+    <script type="text/javascript" src="jquery/jquery-assembled_131126.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<script type="text/javascript">
+		var contextPath = "/Statinfo";
+		var language = "hu";
+	</script>
+	<link rel="stylesheet" href="includes/modalbox.css" type="text/css" media="screen" />
+
+	<title>KSH Statinfo v42</title>
+</head>
+
+<body onload="fixPanel(true); jumpHaDetails();" onunload="storeHaDetailsScrollPos();" onclick="hideDiv(event);">
+
+
+
+<div class="tooltip" id="tooltip"></div>
+
+	
+	
+
+	<!-- define help form -->
+	
+
+	
+	
+
+	<!-- HEADER -->
+	<table width="100%" class="headertable">
+	<tr>
+		<td style="text-align: left">
+			<table cellpadding="0" cellspacing="0">
+			<tr>
+
+
+				<td style="padding-left: 225px; color:rgb(102, 102, 102)">
+				<div id="crumbs">
+
+			
+
+			</div>
+				</td>
+			</tr>
+			</table>
+		</td>
+		<!-- logout -->
+		<td>
+			<table style="float: right"><tr>
+			<!-- user -->
+			
+			
+			<!-- help -->
+		<td  class="logout nowrap">
+			<a class="nolink logout" href=""
+					onclick="window.open('help/KSH_Statinfo_Felhasznaloi_Kezikonyv.pdf')">
+			     Súgó
+			  </a>
+		</td>
+		<!-- calendar -->
+		<td  class="logout nowrap">
+			| <a class="nolink logout" target="_blank" href="https://www.ksh.hu/tajekoztatasi-adatbazis-naptar"
+					>
+			     Naptár
+			  </a>
+		</td>
+		<!-- metainformation -->
+		<td  class="logout nowrap">
+			 | <a class="nolink logout" target="_blank"
+				 href="http://www.ksh.hu/apps/meta.objektum?p_lang=HU&p_menu_id=120&p_ot_id=100&p_obj_id=AAAB">
+					Módszertan</a>
+		</td>
+				<!-- language -->
+		
+
+			<td  class="logout nowrap">
+				| <a class="nolink logout" href="haDetails.jsp?lang=en">
+					English
+				</a>
+			</td>
+			
+			<!-- number of users -->
+
+	   	    
+			<!-- logout -->
+			<td class="logout">
+				| <a class="nolink logout" href="LogoutServlet">Kezdőlap</a>
+			</td>
+			
+			
+			</tr></table>
+		</td>
+		<td style="width: 9px"></td>
+	</tr>
+
+	<!-- USER NOTIFICATION BAR -->
+	<tr>
+		<td colspan="4">
+		
+		</td>
+	</tr>
+
+	</table>
+
+	<!-- CONTENT -->
+	<table class="maintable" id="maintable" cellpadding="0" cellspacing="0" style="width: 100%">
+	<tr>
+		<td class="left-panel">
+			<form action="haDetails.jsp" method="post" style="height: 100%">
+				
+
+
+
+
+
+
+
+
+
+<table cellpadding="0" cellspacing="0" style="height: 100%" id="navigator_table">
+<tr>
+<td style="vertical-align: top;">
+
+<!-- NAVIGATOR PANEL -->
+	<table class="navigator_panel" id="navigator_panel" cellspacing="0" cellpadding="0" style="height: 100%">
+	<tr style="width: 100%;">
+		<td class="nav_shadow"></td>
+		<td style="vertical-align: top;">
+			<!-- NAVIGATOR -->
+			<table class="navigator" cellpadding="0" cellspacing="0">
+			<!-- header -->
+		  	<tr class="nav_header">
+		  		<td class="nav_header_left"></td>
+		  		<td class="nav_header" style="font-weight:bold;">Mutatók, dimenziók és dimenzió elemek kiválasztása</td>
+				<td class="nav_header">
+<!-- 					onmouseover="this.style.cursor='pointer'; this.src='images/navigator/helpButtonMO.png'" onmouseout="this.style.cursor='default'; this.src='images/navigator/helpButton.png'" -->
+
+					<img style="padding-right: 5px; padding-left: 6px; display:inline-block;" 
+					onmouseover="showATooltip('Mutatók, dimenziók és dimenzióelemek kiválasztása: itt választható ki mely dimenziók kerüljenek a táblázat sorába vagy oszlopába, milyen sorrendben, ill. mely dimenzió elemek és mutatók legyenek láthatóak. ',event)" 
+					onmouseout="hideTooltip()" alt="" src="images/table/definitions.png">
+					
+					
+				</td>
+				<td class="nav_header_right"></td>
+			</tr>
+		    
+			<tr>
+				<td class="nav_left" style="vertical-align: top;"></td>
+				<td colspan="2" style="vertical-align: top;">
+					<!-- navigator -->
+					
+					<table cellpadding="0" id="navi01">
+<tr>
+<td class="tabbuttonpanel">
+<div class="left">
+<table cellpadding="0">
+<tr>
+<td class="notselectedtab_left">
+<img src="images/notselectedtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="elements" value="Elemek" title="Elemek felsorolása" class="tab navigatortab notselectedtab" onmouseover="this.style.cursor='pointer'"/>
+</td>
+<td class="notselectedtab_right">
+<img src="images/notselectedtab_right.png" alt=""/>
+</td>
+<td class="selectedtab_left">
+<img src="images/selectedtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="search" value="Keres" title="Elemek kiválasztása keresési feltételek alapján" class="tab navigatortab selectedtab" onmouseover="this.style.cursor='pointer'"/>
+</td>
+<td class="selectedtab_right">
+<img src="images/selectedtab_right.png" alt=""/>
+</td>
+<td class="disabledtab_left">
+<img src="images/disabledtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="levels" value="Szintek" title="Elemek kiválasztása hierarchia szintek szerint" class="tab navigatortab disabledtab" disabled="disabled"/>
+</td>
+<td class="disabledtab_right">
+<img src="images/disabledtab_right.png" alt=""/>
+</td>
+<td class="disabledtab_left">
+<img src="images/disabledtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="family" value="Család" title="Elemek kiválasztása egy elem családján belül" class="tab navigatortab disabledtab" disabled="disabled"/>
+</td>
+<td class="disabledtab_right">
+<img src="images/disabledtab_right.png" alt=""/>
+</td>
+<td class="disabledtab_left">
+<img src="images/disabledtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="attribute" value="Ismérvek" title="Elemek kiválasztása csoportosító ismérvek alapján" class="tab navigatortab disabledtab" disabled="disabled"/>
+</td>
+<td class="disabledtab_right">
+<img src="images/disabledtab_right.png" alt=""/>
+</td>
+</tr>
+</table>
+</div>
+</td>
+</tr>
+<tr>
+<th class="dimension-title">
+Terület</th>
+</tr>
+<tr>
+<td class="slicerinfo">
+Több elem együttes kiválasztásához helyezze át a dimenziót a <a href="?wcf15c35a00">
+sorba</a>
+ vagy az <a href="?wcf1df3a2c0">
+oszlopba</a>!</td>
+</tr>
+<tr>
+<td class="memberpanel">
+<script type="text/javascript">
+jQuery(function() {jQuery("#searchselect").sexyCombo();});</script>
+<table cellpadding="0">
+<tr>
+<td colspan="2">
+<div class="tab_text">
+Válassza ki a keresett elemet a listából, majd kattintson a "OK" gombra:</div>
+</td>
+</tr>
+<tr>
+<td>
+<select id="searchselect" name="searchselect">
+<option value="[TERU_T150B_TOTAL]">
+Mindösszesen Terület</option>
+<option value="[064_01]">
+Közép-Magyarország (Budapest, Pest megye)</option>
+<option value="[T03_01]">
+Budapest</option>
+<option value="[T150_001#T03_01]">
+Budapest 01. kerület</option>
+<option value="[T150_002#T03_01]">
+Budapest 02. kerület</option>
+<option value="[T150_003#T03_01]">
+Budapest 03. kerület</option>
+<option value="[T150_004#T03_01]">
+Budapest 04. kerület</option>
+<option value="[T150_005#T03_01]">
+Budapest 05. kerület</option>
+<option value="[T150_006#T03_01]">
+Budapest 06. kerület</option>
+<option value="[T150_007#T03_01]">
+Budapest 07. kerület</option>
+<option value="[T150_008#T03_01]">
+Budapest 08. kerület</option>
+<option value="[T150_009#T03_01]">
+Budapest 09. kerület</option>
+<option value="[T150_010#T03_01]">
+Budapest 10. kerület</option>
+<option value="[T150_011#T03_01]">
+Budapest 11. kerület</option>
+<option value="[T150_012#T03_01]">
+Budapest 12. kerület</option>
+<option value="[T150_013#T03_01]">
+Budapest 13. kerület</option>
+<option value="[T150_014#T03_01]">
+Budapest 14. kerület</option>
+<option value="[T150_015#T03_01]">
+Budapest 15. kerület</option>
+<option value="[T150_016#T03_01]">
+Budapest 16. kerület</option>
+<option value="[T150_017#T03_01]">
+Budapest 17. kerület</option>
+<option value="[T150_018#T03_01]">
+Budapest 18. kerület</option>
+<option value="[T150_019#T03_01]">
+Budapest 19. kerület</option>
+<option value="[T150_020#T03_01]">
+Budapest 20. kerület</option>
+<option value="[T150_021#T03_01]">
+Budapest 21. kerület</option>
+<option value="[T150_022#T03_01]">
+Budapest 22. kerület</option>
+<option value="[T150_023#T03_01]">
+Budapest 23. kerület</option>
+<option value="[T150_999#T03_01]">
+Fiktív területi egység</option>
+<option value="[T03_13]">
+Pest megye</option>
+<option value="[T150_122#T03_13]">
+Aszódi járás</option>
+<option value="[T150_123#T03_13]">
+Budakeszi járás</option>
+<option value="[T150_124#T03_13]">
+Ceglédi járás</option>
+<option value="[T150_125#T03_13]">
+Dabasi járás</option>
+<option value="[T150_126#T03_13]">
+Dunakeszi járás</option>
+<option value="[T150_127#T03_13]">
+Érdi járás</option>
+<option value="[T150_128#T03_13]">
+Gödöllői járás</option>
+<option value="[T150_129#T03_13]">
+Gyáli járás</option>
+<option value="[T150_130#T03_13]">
+Monori járás</option>
+<option value="[T150_131#T03_13]">
+Nagykátai járás</option>
+<option value="[T150_132#T03_13]">
+Nagykőrösi járás</option>
+<option value="[T150_133#T03_13]">
+Pilisvörösvári járás</option>
+<option value="[T150_134#T03_13]">
+Ráckevei járás</option>
+<option value="[T150_135#T03_13]">
+Szentendrei járás</option>
+<option value="[T150_136#T03_13]">
+Szigetszentmiklósi járás</option>
+<option value="[T150_137#T03_13]">
+Szobi járás</option>
+<option value="[T150_138#T03_13]">
+Váci járás</option>
+<option value="[T150_139#T03_13]">
+Vecsési járás</option>
+<option value="[T150_999#T03_13]">
+Fiktív területi egység</option>
+<option value="[064_02]">
+Közép-Dunántúl (Fejér, Komárom-Esztergom, Veszprém megye)</option>
+<option value="[T03_07]">
+Fejér megye</option>
+<option value="[T150_077#T03_07]">
+Bicskei járás</option>
+<option value="[T150_078#T03_07]">
+Dunaújvárosi járás</option>
+<option value="[T150_079#T03_07]">
+Enyingi járás</option>
+<option value="[T150_080#T03_07]">
+Gárdonyi járás</option>
+<option value="[T150_081#T03_07]">
+Martonvásári járás</option>
+<option value="[T150_082#T03_07]">
+Móri járás</option>
+<option value="[T150_084#T03_07]">
+Sárbogárdi járás</option>
+<option value="[T150_085#T03_07]">
+Székesfehérvári járás</option>
+<option value="[T150_999#T03_07]">
+Fiktív területi egység</option>
+<option value="[T03_11]">
+Komárom-Esztergom megye</option>
+<option value="[T150_110#T03_11]">
+Esztergomi járás</option>
+<option value="[T150_111#T03_11]">
+Kisbéri járás</option>
+<option value="[T150_112#T03_11]">
+Komáromi járás</option>
+<option value="[T150_113#T03_11]">
+Oroszlányi járás</option>
+<option value="[T150_114#T03_11]">
+Tatai járás</option>
+<option value="[T150_115#T03_11]">
+Tatabányai járás</option>
+<option value="[T150_999#T03_11]">
+Fiktív területi egység</option>
+<option value="[T03_19]">
+Veszprém megye</option>
+<option value="[T150_183#T03_19]">
+Ajkai járás</option>
+<option value="[T150_184#T03_19]">
+Balatonalmádi járás</option>
+<option value="[T150_185#T03_19]">
+Balatonfüredi járás</option>
+<option value="[T150_186#T03_19]">
+Devecseri járás</option>
+<option value="[T150_187#T03_19]">
+Pápai járás</option>
+<option value="[T150_188#T03_19]">
+Sümegi járás</option>
+<option value="[T150_189#T03_19]">
+Tapolcai járás</option>
+<option value="[T150_190#T03_19]">
+Várpalotai járás</option>
+<option value="[T150_191#T03_19]">
+Veszprémi járás</option>
+<option value="[T150_192#T03_19]">
+Zirci járás</option>
+<option value="[T150_999#T03_19]">
+Fiktív területi egység</option>
+<option value="[064_03]">
+Nyugat-Dunántúl (Győr-Moson-Sopron, Vas, Zala megye)</option>
+<option value="[T03_08]">
+Győr-Moson-Sopron megye</option>
+<option value="[T150_086#T03_08]">
+Csornai járás</option>
+<option value="[T150_087#T03_08]">
+Győri járás</option>
+<option value="[T150_088#T03_08]">
+Kapuvári járás</option>
+<option value="[T150_089#T03_08]">
+Mosonmagyaróvári járás</option>
+<option value="[T150_090#T03_08]">
+Pannonhalmi járás</option>
+<option value="[T150_091#T03_08]">
+Soproni járás</option>
+<option value="[T150_092#T03_08]">
+Téti járás</option>
+<option value="[T150_999#T03_08]">
+Fiktív területi egység</option>
+<option value="[T03_18]">
+Vas megye</option>
+<option value="[T150_176#T03_18]">
+Celldömölki járás</option>
+<option value="[T150_177#T03_18]">
+Körmendi járás</option>
+<option value="[T150_178#T03_18]">
+Kőszegi járás</option>
+<option value="[T150_179#T03_18]">
+Sárvári járás</option>
+<option value="[T150_180#T03_18]">
+Szentgotthárdi járás</option>
+<option value="[T150_181#T03_18]">
+Szombathelyi járás</option>
+<option value="[T150_182#T03_18]">
+Vasvári járás</option>
+<option value="[T150_999#T03_18]">
+Fiktív területi egység</option>
+<option value="[T03_20]">
+Zala megye</option>
+<option value="[T150_193#T03_20]">
+Keszthelyi járás</option>
+<option value="[T150_194#T03_20]">
+Lenti járás</option>
+<option value="[T150_195#T03_20]">
+Letenyei járás</option>
+<option value="[T150_196#T03_20]">
+Nagykanizsai járás</option>
+<option value="[T150_197#T03_20]">
+Zalaegerszegi járás</option>
+<option value="[T150_198#T03_20]">
+Zalaszentgróti járás</option>
+<option value="[T150_999#T03_20]">
+Fiktív területi egység</option>
+<option value="[064_04]">
+Dél-Dunántúl (Baranya, Somogy, Tolna megye)</option>
+<option value="[T03_02]">
+Baranya megye</option>
+<option value="[T150_024#T03_02]">
+Bólyi járás</option>
+<option value="[T150_025#T03_02]">
+Hegyháti járás</option>
+<option value="[T150_026#T03_02]">
+Komlói járás</option>
+<option value="[T150_027#T03_02]">
+Mohácsi járás</option>
+<option value="[T150_028#T03_02]">
+Pécsi járás</option>
+<option value="[T150_029#T03_02]">
+Pécsváradi járás</option>
+<option value="[T150_030#T03_02]">
+Sellyei járás</option>
+<option value="[T150_031#T03_02]">
+Siklósi járás</option>
+<option value="[T150_032#T03_02]">
+Szentlőrinci járás</option>
+<option value="[T150_033#T03_02]">
+Szigetvári járás</option>
+<option value="[T150_999#T03_02]">
+Fiktív területi egység</option>
+<option value="[T03_14]">
+Somogy megye</option>
+<option value="[T150_140#T03_14]">
+Barcsi járás</option>
+<option value="[T150_141#T03_14]">
+Csurgói járás</option>
+<option value="[T150_142#T03_14]">
+Fonyódi járás</option>
+<option value="[T150_143#T03_14]">
+Kaposvári járás</option>
+<option value="[T150_144#T03_14]">
+Marcali járás</option>
+<option value="[T150_145#T03_14]">
+Nagyatádi járás</option>
+<option value="[T150_146#T03_14]">
+Siófoki járás</option>
+<option value="[T150_147#T03_14]">
+Tabi járás</option>
+<option value="[T150_999#T03_14]">
+Fiktív területi egység</option>
+<option value="[T03_17]">
+Tolna megye</option>
+<option value="[T150_170#T03_17]">
+Bonyhádi járás</option>
+<option value="[T150_171#T03_17]">
+Dombóvári járás</option>
+<option value="[T150_172#T03_17]">
+Paksi járás</option>
+<option value="[T150_173#T03_17]">
+Szekszárdi járás</option>
+<option value="[T150_174#T03_17]">
+Tamási járás</option>
+<option value="[T150_175#T03_17]">
+Tolnai járás</option>
+<option value="[T150_999#T03_17]">
+Fiktív területi egység</option>
+<option value="[064_05]">
+Észak-Magyarország (Borsod-Abaúj-Zemplén, Heves, Nógrád megye)</option>
+<option value="[T03_05]">
+Borsod-Abaúj-Zemplén megye</option>
+<option value="[T150_054#T03_05]">
+Cigándi járás</option>
+<option value="[T150_055#T03_05]">
+Edelényi járás</option>
+<option value="[T150_056#T03_05]">
+Encsi járás</option>
+<option value="[T150_057#T03_05]">
+Gönci járás</option>
+<option value="[T150_058#T03_05]">
+Kazincbarcikai járás</option>
+<option value="[T150_059#T03_05]">
+Mezőcsáti járás</option>
+<option value="[T150_060#T03_05]">
+Mezőkövesdi járás</option>
+<option value="[T150_061#T03_05]">
+Miskolci járás</option>
+<option value="[T150_062#T03_05]">
+Ózdi járás</option>
+<option value="[T150_063#T03_05]">
+Putnoki járás</option>
+<option value="[T150_064#T03_05]">
+Sárospataki járás</option>
+<option value="[T150_065#T03_05]">
+Sátoraljaújhelyi járás</option>
+<option value="[T150_066#T03_05]">
+Szerencsi járás</option>
+<option value="[T150_067#T03_05]">
+Szikszói járás</option>
+<option value="[T150_068#T03_05]">
+Tiszaújvárosi járás</option>
+<option value="[T150_069#T03_05]">
+Tokaji járás</option>
+<option value="[T150_999#T03_05]">
+Fiktív területi egység</option>
+<option value="[T03_10]">
+Heves megye</option>
+<option value="[T150_103#T03_10]">
+Bélapátfalvai járás</option>
+<option value="[T150_104#T03_10]">
+Egri járás</option>
+<option value="[T150_105#T03_10]">
+Füzesabonyi járás</option>
+<option value="[T150_106#T03_10]">
+Gyöngyösi járás</option>
+<option value="[T150_107#T03_10]">
+Hatvani járás</option>
+<option value="[T150_108#T03_10]">
+Hevesi járás</option>
+<option value="[T150_109#T03_10]">
+Pétervásárai járás</option>
+<option value="[T150_999#T03_10]">
+Fiktív területi egység</option>
+<option value="[T03_12]">
+Nógrád megye</option>
+<option value="[T150_116#T03_12]">
+Balassagyarmati járás</option>
+<option value="[T150_117#T03_12]">
+Bátonyterenyei járás</option>
+<option value="[T150_118#T03_12]">
+Pásztói járás</option>
+<option value="[T150_119#T03_12]">
+Rétsági járás</option>
+<option value="[T150_120#T03_12]">
+Salgótarjáni járás</option>
+<option value="[T150_121#T03_12]">
+Szécsényi járás</option>
+<option value="[T150_999#T03_12]">
+Fiktív területi egység</option>
+<option value="[064_06]">
+Észak-Alföld (Hajdú-Bihar, Jász-Nagykun-Szolnok, Szabolcs-Szatmár-Bereg megye)</option>
+<option value="[T03_09]">
+Hajdú-Bihar megye</option>
+<option value="[T150_093#T03_09]">
+Balmazújvárosi járás</option>
+<option value="[T150_094#T03_09]">
+Berettyóújfalui járás</option>
+<option value="[T150_095#T03_09]">
+Debreceni járás</option>
+<option value="[T150_096#T03_09]">
+Derecskei járás</option>
+<option value="[T150_097#T03_09]">
+Hajdúböszörményi járás</option>
+<option value="[T150_098#T03_09]">
+Hajdúhadházi járás</option>
+<option value="[T150_099#T03_09]">
+Hajdúnánási járás</option>
+<option value="[T150_100#T03_09]">
+Hajdúszoboszlói járás</option>
+<option value="[T150_101#T03_09]">
+Nyíradonyi járás</option>
+<option value="[T150_102#T03_09]">
+Püspökladányi járás</option>
+<option value="[T150_999#T03_09]">
+Fiktív területi egység</option>
+<option value="[T03_16]">
+Jász-Nagykun-Szolnok megye</option>
+<option value="[T150_161#T03_16]">
+Jászapáti járás</option>
+<option value="[T150_162#T03_16]">
+Jászberényi járás</option>
+<option value="[T150_163#T03_16]">
+Karcagi járás</option>
+<option value="[T150_164#T03_16]">
+Kunhegyesi járás</option>
+<option value="[T150_165#T03_16]">
+Kunszentmártoni járás</option>
+<option value="[T150_166#T03_16]">
+Mezőtúri járás</option>
+<option value="[T150_167#T03_16]">
+Szolnoki járás</option>
+<option value="[T150_168#T03_16]">
+Tiszafüredi járás</option>
+<option value="[T150_169#T03_16]">
+Törökszentmiklósi járás</option>
+<option value="[T150_999#T03_16]">
+Fiktív területi egység</option>
+<option value="[T03_15]">
+Szabolcs-Szatmár-Bereg megye</option>
+<option value="[T150_148#T03_15]">
+Baktalórántházai járás</option>
+<option value="[T150_149#T03_15]">
+Csengeri járás</option>
+<option value="[T150_150#T03_15]">
+Fehérgyarmati járás</option>
+<option value="[T150_151#T03_15]">
+Ibrányi járás</option>
+<option value="[T150_152#T03_15]">
+Kemecsei járás</option>
+<option value="[T150_153#T03_15]">
+Kisvárdai járás</option>
+<option value="[T150_154#T03_15]">
+Mátészalkai járás</option>
+<option value="[T150_155#T03_15]">
+Nagykállói járás</option>
+<option value="[T150_156#T03_15]">
+Nyírbátori járás</option>
+<option value="[T150_157#T03_15]">
+Nyíregyházai járás</option>
+<option value="[T150_158#T03_15]">
+Tiszavasvári járás</option>
+<option value="[T150_159#T03_15]">
+Vásárosnaményi járás</option>
+<option value="[T150_160#T03_15]">
+Záhonyi járás</option>
+<option value="[T150_999#T03_15]">
+Fiktív területi egység</option>
+<option value="[064_07]">
+Dél-Alföld (Bács-Kiskun, Békés, Csongrád megye)</option>
+<option value="[T03_03]">
+Bács-Kiskun megye</option>
+<option value="[T150_034#T03_03]">
+Bácsalmási járás</option>
+<option value="[T150_035#T03_03]">
+Bajai járás</option>
+<option value="[T150_036#T03_03]">
+Jánoshalmai járás</option>
+<option value="[T150_037#T03_03]">
+Kalocsai járás</option>
+<option value="[T150_038#T03_03]">
+Kecskeméti járás</option>
+<option value="[T150_039#T03_03]">
+Kiskőrösi járás</option>
+<option value="[T150_040#T03_03]">
+Kiskunfélegyházi járás</option>
+<option value="[T150_041#T03_03]">
+Kiskunhalasi járás</option>
+<option value="[T150_042#T03_03]">
+Kiskunmajsai járás</option>
+<option value="[T150_043#T03_03]">
+Kunszentmiklósi járás</option>
+<option value="[T150_044#T03_03]">
+Tiszakécskei járás</option>
+<option value="[T150_999#T03_03]">
+Fiktív területi egység</option>
+<option value="[T03_04]">
+Békés megye</option>
+<option value="[T150_045#T03_04]">
+Békési járás</option>
+<option value="[T150_046#T03_04]">
+Békéscsabai járás</option>
+<option value="[T150_047#T03_04]">
+Gyomaendrődi járás</option>
+<option value="[T150_048#T03_04]">
+Gyulai járás</option>
+<option value="[T150_049#T03_04]">
+Mezőkovácsházai járás</option>
+<option value="[T150_050#T03_04]">
+Orosházi járás</option>
+<option value="[T150_051#T03_04]">
+Sarkadi járás</option>
+<option value="[T150_052#T03_04]">
+Szarvasi járás</option>
+<option value="[T150_053#T03_04]">
+Szeghalmi járás</option>
+<option value="[T150_999#T03_04]">
+Fiktív területi egység</option>
+<option value="[T03_06]">
+Csongrád megye</option>
+<option value="[T150_070#T03_06]">
+Csongrádi járás</option>
+<option value="[T150_071#T03_06]">
+Hódmezővásárhelyi járás</option>
+<option value="[T150_072#T03_06]">
+Kisteleki járás</option>
+<option value="[T150_073#T03_06]">
+Makói járás</option>
+<option value="[T150_074#T03_06]">
+Mórahalmi járás</option>
+<option value="[T150_075#T03_06]">
+Szegedi járás</option>
+<option value="[T150_076#T03_06]">
+Szentesi járás</option>
+<option value="[T150_999#T03_06]">
+Fiktív területi egység</option>
+<option value="[064_08]">
+Az ország területre nem bontható adatai</option>
+<option value="[T03_22]">
+Az ország területre nem bontható adatai</option>
+<option value="[T150_999#T03_22]">
+Fiktív területi egység</option>
+<option value="[064_09]">
+Országhatáron kívüli</option>
+<option value="[T03_21]">
+Országhatáron kívüli tevékenység</option>
+<option value="[T150_999#T03_21]">
+Fiktív területi egység</option>
+</select>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<div id="searchlist" class="searchlist">
+</div>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td align="left" class="memberpanel separator">
+</td>
+</tr>
+<tr>
+<td class="memberpanel nowrap">
+<table>
+<tr>
+<td class="memberpanel nowrap">
+ <input type="submit" name="navi01.membernav.tabok" value="OK" class="button"/>
+  <input type="submit" name="navi01.membernav.tabcancel" value="Mégse" class="button"/>
+ </td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+				</td>
+				<td class="nav_right" style="vertical-align: top;"></td>
+			</tr>
+			<tr>
+				<td class="nav_bottomleft"></td>
+				<td colspan="2" class="nav_bottom"></td>
+				<td class="nav_bottomright"></td>
+			</tr>
+			</table>
+		</td>
+	</tr>
+	</table>
+
+</td>
+
+<!-- show / hide -->
+<td style="vertical-align: top; width: 10px;">
+	<table cellpadding="0" cellspacing="0">
+	<tr>
+		<td class="toolbar_shadow"></td>
+	</tr>
+	<tr>
+		<td style="text-align: center;">
+			<div type="image" id="hideNavButton" style="width: 9px; height: 166px; background-image: url('images/navigator/hideNav.png'); cursor: w-resize"
+				title="Szűrő átméretezése" alt="hide" style="margin: 0px 1px 0px 1px;"/>
+		</td>
+	</tr>
+	</table>
+</td>
+</tr></table>
+
+			</form>
+		</td>
+		
+		
+		
+		
+
+		<!-- TABLE PANEL -->
+		<td class="tablepanel">
+			<table class="tablepanel" cellspacing="0" cellpadding="0">
+				<tr>
+					<!-- HEADER -->
+					<td class="toolbar_left"><img src="images/toolbar/toolbar_left.png" alt=""/></td>
+					<td class="toolbar" style="text-align: left">
+						<table cellspacing="0">
+							<tr>
+								<td class="tabletitle">A továbbszámított népesség száma járások szerint 2015-től
+								</td>
+							</tr>
+							<tr>
+								<td class="vonkortitle">Magyarország lakónépessége
+								</td>
+							</tr>
+						</table>
+					</td>
+					<td class="toolbar_right"><img src="images/toolbar/toolbar_right.png" alt=""/></td>
+				</tr>
+				<tr style="height: 100%;">
+					<td colspan="4" class="table_column table_border">
+						<div style="height: 100%; text-align: center">
+							<table class="table_place" cellpadding="0" cellspacing="0"
+								   style="height: 100%; width: 95%; margin: 0px auto">
+								<tr>
+									<td></td>
+									<td>
+										<form action="haDetails.jsp" method="post" style="height: 100%">
+										<!-- tab form -->
+										<table cellpadding="0" cellspacing="0" class="tabpanel">
+											<tr>
+												
+												<td>
+													<table cellpadding="0" cellspacing="0"
+														   style="margin: 0px 1px 0px 0px;">
+														<tr>
+															<td class="selectedtab_left"></td>
+															<td><input name="tab.tab0" type="submit"
+																	   class="tab selectedtab"
+																	   value="Megjegyzés"
+																	   onmouseover="this.style.cursor='pointer';"
+																	   onmouseout="this.style.cursor='default';"/></td>
+															<td class="selectedtab_right"></td>
+														</tr>
+													</table>
+												</td>
+												
+												<td>
+													<table cellpadding="0" cellspacing="0"
+														   style="margin: 0px 1px 0px 0px;">
+														<tr>
+															<td class="notselectedtab_left"></td>
+															<td><input name="tab.tab1" type="submit"
+																	   class="tab notselectedtab"
+																	   value="Mutatók"
+																	   onmouseover="this.style.cursor='pointer';"
+																	   onmouseout="this.style.cursor='default';"/></td>
+															<td class="notselectedtab_right"></td>
+														</tr>
+													</table>
+												</td>
+												<td>
+													<table cellpadding="0" cellspacing="0"
+														   style="margin: 0px 1px 0px 0px;">
+														<tr>
+															<td class="notselectedtab_left"></td>
+															<td><input name="tab.tab2" type="submit"
+																	   class="tab notselectedtab"
+																	   value="Mutató definíciók"
+																	   onmouseover="this.style.cursor='pointer';"
+																	   onmouseout="this.style.cursor='default';"/></td>
+															<td class="notselectedtab_right"></td>
+														</tr>
+													</table>
+												</td>
+												
+											</tr>
+										</table>
+										</form>
+									</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td class="table_shadow" style="width: 7px; vertical-align: top;">
+										<img src="images/table/table_shadow.png" alt=""/>
+									</td>
+									<td style="height: 100%; width: 100%">
+										<table cellpadding="0" cellspacing="0" class="tabletable">
+											<tr>
+												
+												
+												<td class="details details_description">
+													<table style="width: 100%; height: 100%">
+														<tr>
+															<td style="width: 100%; height: 100%"
+																style="text-align: left; padding-left: 10px">
+																<div id="detail_panel" class="detail_panel"
+																	 style="height: 90%;">
+																	<div style="padding: 10px;">
+																		Az adatok 2015?2017 között a 2011. október 1-jei népszámlálás bázisán számított és a 2022. október 1-jei népszámlálás alapján revideált adatok.
+																	</div>
+																	<div align="center">
+																		<form action="haDetails.jsp" method="post" style="height: 100%">
+
+																			<input type="submit"
+																				   value="Tovább a mutatók kiválasztásához"
+																				   name="tab.tab1" class="button"/>
+																		</form>
+																	</div>
+																</div>
+															</td>
+														</tr>
+													</table>
+												</td>
+												
+												
+												
+												
+											</tr>
+										</table>
+									</td>
+									<td class="table_right_details" style="width: 6px"><img
+											src="images/table/table_right_details.png" alt=""/></td>
+								</tr>
+								
+
+								<tr id="errorMessageTr" style='display: none;'>
+									<td colspan="3" class="buttonpanel">
+										<div class="errorMessage" id="errorMessage"
+											 style="font-size: 11pt; background-color: rgb(242,240,227);">
+											
+										</div>
+									</td>
+								</tr>
+								<tr>
+									<td colspan="3" class="buttonpanel">
+										<table cellpadding="0" cellspacing="0" width="100%">
+											<tr>
+												<td style="width: 33%; text-align: left" class="tech_id">
+													Technikai azonosító
+													: NT5C01
+												</td>
+												<td style="width: 33%; text-align: center">
+													<form action="haDetails.jsp" method="post" style="height: 100%">
+														<input type="submit" class="button"
+															   value="Megjelenít"
+															   name="tab.show.button"
+															   onmouseover="this.style.cursor='pointer';"
+															   onmouseout="this.style.cursor='default';"/>
+														<input type="submit" class="button"
+															   value="Vissza"
+															   name="tab.cancel.button"
+															   onmouseover="this.style.cursor='pointer';"
+															   onmouseout="this.style.cursor='default';"/>
+													</form>
+												</td>
+												<td style="width: 33%"></td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+							</table>
+						</div>
+					</td>
+				</tr>
+				<tr>
+					<td class="table_bottom_left"><img src="images/table/table_bottom_left.png" alt=""/></td>
+					<td class="table_bottom" style="width: 100%"></td>
+					<td class="table_bottom_right"><img src="images/table/table_bottom_right.png" alt=""/></td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+	<!-- FOOTER -->
+	<tr>
+		
+		<td colspan="2" style="padding: 8px 0 0 0; text-align: center;" class="logout nowrap">
+			
+			<a class="nolink logout"
+			   href="https://www.ksh.hu/copyright"
+			   target="_blank">
+				© 2026 KSH
+			</a>
+			
+		</td>
+	</tr>
+	</table>
+	<!-- Javascripts at the bottom of the page -->
+	<script type="text/javascript" src="includes/lib/prototype.js"></script>
+	<script type="text/javascript" src="includes/lib/scriptaculous.js?load=effects"></script>
+	<script type="text/javascript" src="includes/modalbox.js"></script>
+	<script type="text/javascript" src="js/kshFunctions.js"></script>
+</body>
+</html>
+

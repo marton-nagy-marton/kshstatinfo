@@ -1,0 +1,57 @@
+{
+ "age": [
+  "Korcsoport",
+  "Korcsoportok",
+  "Összevont korcsoportok",
+  "Korév",
+  "Korév, korcsoport",
+  "Életkor"
+ ],
+ "country": [
+  "Ország"
+ ],
+ "geo": [
+  "Terület",
+  "Terület kistérséggel'08",
+  "Szolgáltatás helye"
+ ],
+ "indicator": [
+  "Mutatók"
+ ],
+ "sex": [
+  "Nem",
+  "Nemek"
+ ],
+ "teaor": [
+  "Felhasználás tábla, oszlop (XUSE) - TEÁOR 08",
+  "Felhasználás tábla, sor (YUSE) - TEÁOR 08",
+  "Forrás tábla, oszlop (XSUPPLY) - TEÁOR 08",
+  "Forrás tábla, sor (YSUPPLY) - TEÁOR 08",
+  "Nemzetgazdasági ágak TEÁOR 08",
+  "Nemzetgazdasági ágak TEÁOR'08",
+  "Nemzetgazdasági ágak, alágak TEÁOR 08 (NG== Nemzetgazdaság összesen)",
+  "Nemzetgazdasági ágak, ágcsoportok - nemzeti számlák",
+  "Nemzetgazdasági ágazatok (UAE - Légszennyezés)",
+  "Nemzetgazdasági ágazatok, ágak, képzett összesenek",
+  "Nemzetgazdasági ágazatok, ágak, képzett összesenek (A64)",
+  "Nemzetgazdasági ágazatok, ágak, képzett összesenek (A64) (NG== Nemzetgazdaság összesen)",
+  "Szimmetrikus ÁKM (szervezet x szervezet) tábla, oszlop (XISIOT) - TEÁOR 08",
+  "TEÁOR'03",
+  "TEÁOR'03 - C- I ,K, M-O (al)ágazatok",
+  "TEÁOR'08 (4-3-2-jegy, alág, ág, ipar összesen) 01-63;68-82;85-96",
+  "TEÁOR'08 (csak betűs / ág bontás)",
+  "TEÁOR'08 és összevont szakágazatok",
+  "TEÁOR'08 és összevont ágazatok és ágazatcsoportok",
+  "TEÁOR'25 és összevont szakágazatok",
+  "TEÁOR'98 ('03) és összevont szakágazatok",
+  "TEÁOR'98 ('03) és összevont ágazatok",
+  "TEÁOR'98 - C-I, K, M-O ágazatok",
+  "TEÁOR'98 - C-K, M-O ágazatok",
+  "TEÁOR'98,('03) alapján képzett nemzetgazdasági ágak",
+  "TEÁOR08",
+  "TEÁOR25"
+ ],
+ "time": [
+  "Időszak"
+ ]
+}

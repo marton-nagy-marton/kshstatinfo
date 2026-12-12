@@ -1,0 +1,1458 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	
+	<meta http-equiv="cache-control" content="no-cache"/>
+	<meta http-equiv="Expires" content="-1"/>
+	<meta http-equiv="Pragma" content="no-cache"/>
+	<link rel="stylesheet" type="text/css" href="css/ksh.css" />
+
+	<!-- javascript functions -->
+    <script type="text/javascript" src="jquery/jquery-assembled_131126.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<script type="text/javascript">
+		var contextPath = "/Statinfo";
+		var language = "hu";
+	</script>
+	<link rel="stylesheet" href="includes/modalbox.css" type="text/css" media="screen" />
+
+	<title>KSH Statinfo v42</title>
+</head>
+
+<body onload="fixPanel(true); jumpHaDetails();" onunload="storeHaDetailsScrollPos();" onclick="hideDiv(event);">
+
+
+
+<div class="tooltip" id="tooltip"></div>
+
+	
+	
+
+	<!-- define help form -->
+	
+
+	
+	
+
+	<!-- HEADER -->
+	<table width="100%" class="headertable">
+	<tr>
+		<td style="text-align: left">
+			<table cellpadding="0" cellspacing="0">
+			<tr>
+
+
+				<td style="padding-left: 225px; color:rgb(102, 102, 102)">
+				<div id="crumbs">
+
+			
+
+			</div>
+				</td>
+			</tr>
+			</table>
+		</td>
+		<!-- logout -->
+		<td>
+			<table style="float: right"><tr>
+			<!-- user -->
+			
+			
+			<!-- help -->
+		<td  class="logout nowrap">
+			<a class="nolink logout" href=""
+					onclick="window.open('help/KSH_Statinfo_Felhasznaloi_Kezikonyv.pdf')">
+			     Súgó
+			  </a>
+		</td>
+		<!-- calendar -->
+		<td  class="logout nowrap">
+			| <a class="nolink logout" target="_blank" href="https://www.ksh.hu/tajekoztatasi-adatbazis-naptar"
+					>
+			     Naptár
+			  </a>
+		</td>
+		<!-- metainformation -->
+		<td  class="logout nowrap">
+			 | <a class="nolink logout" target="_blank"
+				 href="http://www.ksh.hu/apps/meta.objektum?p_lang=HU&p_menu_id=120&p_ot_id=100&p_obj_id=BFAA">
+					Módszertan</a>
+		</td>
+				<!-- language -->
+		
+
+			<td  class="logout nowrap">
+				| <a class="nolink logout" href="haDetails.jsp?lang=en">
+					English
+				</a>
+			</td>
+			
+			<!-- number of users -->
+
+	   	    
+			<!-- logout -->
+			<td class="logout">
+				| <a class="nolink logout" href="LogoutServlet">Kezdőlap</a>
+			</td>
+			
+			
+			</tr></table>
+		</td>
+		<td style="width: 9px"></td>
+	</tr>
+
+	<!-- USER NOTIFICATION BAR -->
+	<tr>
+		<td colspan="4">
+		
+		</td>
+	</tr>
+
+	</table>
+
+	<!-- CONTENT -->
+	<table class="maintable" id="maintable" cellpadding="0" cellspacing="0" style="width: 100%">
+	<tr>
+		<td class="left-panel">
+			<form action="haDetails.jsp" method="post" style="height: 100%">
+				
+
+
+
+
+
+
+
+
+
+<table cellpadding="0" cellspacing="0" style="height: 100%" id="navigator_table">
+<tr>
+<td style="vertical-align: top;">
+
+<!-- NAVIGATOR PANEL -->
+	<table class="navigator_panel" id="navigator_panel" cellspacing="0" cellpadding="0" style="height: 100%">
+	<tr style="width: 100%;">
+		<td class="nav_shadow"></td>
+		<td style="vertical-align: top;">
+			<!-- NAVIGATOR -->
+			<table class="navigator" cellpadding="0" cellspacing="0">
+			<!-- header -->
+		  	<tr class="nav_header">
+		  		<td class="nav_header_left"></td>
+		  		<td class="nav_header" style="font-weight:bold;">Mutatók, dimenziók és dimenzió elemek kiválasztása</td>
+				<td class="nav_header">
+<!-- 					onmouseover="this.style.cursor='pointer'; this.src='images/navigator/helpButtonMO.png'" onmouseout="this.style.cursor='default'; this.src='images/navigator/helpButton.png'" -->
+
+					<img style="padding-right: 5px; padding-left: 6px; display:inline-block;" 
+					onmouseover="showATooltip('Mutatók, dimenziók és dimenzióelemek kiválasztása: itt választható ki mely dimenziók kerüljenek a táblázat sorába vagy oszlopába, milyen sorrendben, ill. mely dimenzió elemek és mutatók legyenek láthatóak. ',event)" 
+					onmouseout="hideTooltip()" alt="" src="images/table/definitions.png">
+					
+					
+				</td>
+				<td class="nav_header_right"></td>
+			</tr>
+		    
+			<tr>
+				<td class="nav_left" style="vertical-align: top;"></td>
+				<td colspan="2" style="vertical-align: top;">
+					<!-- navigator -->
+					
+					<table cellpadding="0" id="navi01">
+<tr>
+<td class="tabbuttonpanel">
+<div class="left">
+<table cellpadding="0">
+<tr>
+<td class="selectedtab_left">
+<img src="images/selectedtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="elements" value="Elemek" title="Elemek felsorolása" class="tab navigatortab selectedtab" onmouseover="this.style.cursor='pointer'"/>
+</td>
+<td class="selectedtab_right">
+<img src="images/selectedtab_right.png" alt=""/>
+</td>
+<td class="notselectedtab_left">
+<img src="images/notselectedtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="search" value="Keres" title="Elemek kiválasztása keresési feltételek alapján" class="tab navigatortab notselectedtab" onmouseover="this.style.cursor='pointer'"/>
+</td>
+<td class="notselectedtab_right">
+<img src="images/notselectedtab_right.png" alt=""/>
+</td>
+<td class="notselectedtab_left">
+<img src="images/notselectedtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="levels" value="Szintek" title="Elemek kiválasztása hierarchia szintek szerint" class="tab navigatortab notselectedtab" onmouseover="this.style.cursor='pointer'"/>
+</td>
+<td class="notselectedtab_right">
+<img src="images/notselectedtab_right.png" alt=""/>
+</td>
+<td class="notselectedtab_left">
+<img src="images/notselectedtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="family" value="Család" title="Elemek kiválasztása egy elem családján belül" class="tab navigatortab notselectedtab" onmouseover="this.style.cursor='pointer'"/>
+</td>
+<td class="notselectedtab_right">
+<img src="images/notselectedtab_right.png" alt=""/>
+</td>
+<td class="disabledtab_left">
+<img src="images/disabledtab_left.png" alt=""/>
+</td>
+<td>
+<input type="submit" name="attribute" value="Ismérvek" title="Elemek kiválasztása csoportosító ismérvek alapján" class="tab navigatortab disabledtab" disabled="disabled"/>
+</td>
+<td class="disabledtab_right">
+<img src="images/disabledtab_right.png" alt=""/>
+</td>
+</tr>
+</table>
+</div>
+</td>
+</tr>
+<tr>
+<th class="dimension-title">
+Időszak</th>
+</tr>
+<tr>
+<td class="memberpanel nowrap">
+<table>
+<tr>
+<td class="memberpanel nowrap">
+ <input type="submit" name="dimItemOrder" value="Sorrend" class="button"/>
+ </td>
+<td class="memberpanel" style="width: 100%; text-align: right">
+<div class="nowrap">
+ <input type="submit" name="navi01.membernav.ok" value="OK" class="button"/>
+  <input type="submit" name="navi01.membernav.cancel" value="Mégse" class="button"/>
+  <input type="submit" name="navi01.membernav.selectNone" value="Törlés" class="button"/>
+ </div>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 1em">
+<input type="checkbox" name="wcfe3959926" id="box-1999" checked="checked"/>
+<input type="hidden" name="wcfe3959926.valid" value="x" id="wcfe3959926.valid"/>
+<input type="image" id="wcf9be86da1.collapse" name="wcf9be86da1.collapse" src="images/table/collapse.png"/>
+1999. év</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfbf144d6f" id="box-1999-F1" checked="checked"/>
+<input type="hidden" name="wcfbf144d6f.valid" value="x" id="wcfbf144d6f.valid"/>
+<input type="image" id="wcfae1dff49.expand" name="wcfae1dff49.expand" src="images/table/expand.png"/>
+1999. év 1. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf28903228" id="box-1999-F2" checked="checked"/>
+<input type="hidden" name="wcf28903228.valid" value="x" id="wcf28903228.valid"/>
+<input type="image" id="wcf1df9a066.expand" name="wcf1df9a066.expand" src="images/table/expand.png"/>
+1999. év 2. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf7ec93ea9" id="box-1999-0102"/>
+<input type="hidden" name="wcf7ec93ea9.valid" value="x" id="wcf7ec93ea9.valid"/>
+1999. január - február</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf3d6a0c68" id="box-1999-0103"/>
+<input type="hidden" name="wcf3d6a0c68.valid" value="x" id="wcf3d6a0c68.valid"/>
+1999. január - március</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf4976505a" id="box-1999-0104"/>
+<input type="hidden" name="wcf4976505a.valid" value="x" id="wcf4976505a.valid"/>
+1999. január - április</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf87648e47" id="box-1999-0105"/>
+<input type="hidden" name="wcf87648e47.valid" value="x" id="wcf87648e47.valid"/>
+1999. január - május</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfb595d04e" id="box-1999-0106"/>
+<input type="hidden" name="wcfb595d04e.valid" value="x" id="wcfb595d04e.valid"/>
+1999. január - június</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfd5672a2b" id="box-1999-0107"/>
+<input type="hidden" name="wcfd5672a2b.valid" value="x" id="wcfd5672a2b.valid"/>
+1999. január - július</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf5e2d2efc" id="box-1999-0108"/>
+<input type="hidden" name="wcf5e2d2efc.valid" value="x" id="wcf5e2d2efc.valid"/>
+1999. január - augusztus</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfda7d1196" id="box-1999-0109"/>
+<input type="hidden" name="wcfda7d1196.valid" value="x" id="wcfda7d1196.valid"/>
+1999. január - szeptember</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf40da3ab2" id="box-1999-0110"/>
+<input type="hidden" name="wcf40da3ab2.valid" value="x" id="wcf40da3ab2.valid"/>
+1999. január - október</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf9128573" id="box-1999-0111"/>
+<input type="hidden" name="wcf9128573.valid" value="x" id="wcf9128573.valid"/>
+1999. január - november</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf3e9c5a12" id="box-1999-0112"/>
+<input type="hidden" name="wcf3e9c5a12.valid" value="x" id="wcf3e9c5a12.valid"/>
+1999. január - december</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 1em">
+<input type="checkbox" name="wcfbd4657b3" id="box-2000" checked="checked"/>
+<input type="hidden" name="wcfbd4657b3.valid" value="x" id="wcfbd4657b3.valid"/>
+<input type="image" id="wcf6528fddc.collapse" name="wcf6528fddc.collapse" src="images/table/collapse.png"/>
+2000. év</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf4dd279bc" id="box-2000-F1" checked="checked"/>
+<input type="hidden" name="wcf4dd279bc.valid" value="x" id="wcf4dd279bc.valid"/>
+<input type="image" id="wcffa0175be.expand" name="wcffa0175be.expand" src="images/table/expand.png"/>
+2000. év 1. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf5cd97218" id="box-2000-F2" checked="checked"/>
+<input type="hidden" name="wcf5cd97218.valid" value="x" id="wcf5cd97218.valid"/>
+<input type="image" id="wcfe835cea7.expand" name="wcfe835cea7.expand" src="images/table/expand.png"/>
+2000. év 2. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf8e3da14c" id="box-2000-0102"/>
+<input type="hidden" name="wcf8e3da14c.valid" value="x" id="wcf8e3da14c.valid"/>
+2000. január - február</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf118f7650" id="box-2000-0103"/>
+<input type="hidden" name="wcf118f7650.valid" value="x" id="wcf118f7650.valid"/>
+2000. január - március</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf98636386" id="box-2000-0104"/>
+<input type="hidden" name="wcf98636386.valid" value="x" id="wcf98636386.valid"/>
+2000. január - április</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfd470cb45" id="box-2000-0105"/>
+<input type="hidden" name="wcfd470cb45.valid" value="x" id="wcfd470cb45.valid"/>
+2000. január - május</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfbfaa9dd0" id="box-2000-0106"/>
+<input type="hidden" name="wcfbfaa9dd0.valid" value="x" id="wcfbfaa9dd0.valid"/>
+2000. január - június</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf68fabb3" id="box-2000-0107"/>
+<input type="hidden" name="wcf68fabb3.valid" value="x" id="wcf68fabb3.valid"/>
+2000. január - július</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcff5403ae0" id="box-2000-0108"/>
+<input type="hidden" name="wcff5403ae0.valid" value="x" id="wcff5403ae0.valid"/>
+2000. január - augusztus</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf3f709fa" id="box-2000-0109"/>
+<input type="hidden" name="wcf3f709fa.valid" value="x" id="wcf3f709fa.valid"/>
+2000. január - szeptember</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfe078ecb5" id="box-2000-0110"/>
+<input type="hidden" name="wcfe078ecb5.valid" value="x" id="wcfe078ecb5.valid"/>
+2000. január - október</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf40835d35" id="box-2000-0111"/>
+<input type="hidden" name="wcf40835d35.valid" value="x" id="wcf40835d35.valid"/>
+2000. január - november</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf234011ca" id="box-2000-0112"/>
+<input type="hidden" name="wcf234011ca.valid" value="x" id="wcf234011ca.valid"/>
+2000. január - december</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 1em">
+<input type="checkbox" name="wcf31d2ab8a" id="box-2001" checked="checked"/>
+<input type="hidden" name="wcf31d2ab8a.valid" value="x" id="wcf31d2ab8a.valid"/>
+<input type="image" id="wcf5fe6c50.collapse" name="wcf5fe6c50.collapse" src="images/table/collapse.png"/>
+2001. év</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf9d733989" id="box-2001-F1" checked="checked"/>
+<input type="hidden" name="wcf9d733989.valid" value="x" id="wcf9d733989.valid"/>
+<input type="image" id="wcfd05e6537.expand" name="wcfd05e6537.expand" src="images/table/expand.png"/>
+2001. év 1. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfbe7a65c3" id="box-2001-F2" checked="checked"/>
+<input type="hidden" name="wcfbe7a65c3.valid" value="x" id="wcfbe7a65c3.valid"/>
+<input type="image" id="wcf78149fa3.expand" name="wcf78149fa3.expand" src="images/table/expand.png"/>
+2001. év 2. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf8c0cfbfd" id="box-2001-0102"/>
+<input type="hidden" name="wcf8c0cfbfd.valid" value="x" id="wcf8c0cfbfd.valid"/>
+2001. január - február</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf2686e81d" id="box-2001-0103"/>
+<input type="hidden" name="wcf2686e81d.valid" value="x" id="wcf2686e81d.valid"/>
+2001. január - március</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf3ff918cc" id="box-2001-0104"/>
+<input type="hidden" name="wcf3ff918cc.valid" value="x" id="wcf3ff918cc.valid"/>
+2001. január - április</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf7531b460" id="box-2001-0105"/>
+<input type="hidden" name="wcf7531b460.valid" value="x" id="wcf7531b460.valid"/>
+2001. január - május</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfb7971163" id="box-2001-0106"/>
+<input type="hidden" name="wcfb7971163.valid" value="x" id="wcfb7971163.valid"/>
+2001. január - június</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcff4f8b92f" id="box-2001-0107"/>
+<input type="hidden" name="wcff4f8b92f.valid" value="x" id="wcff4f8b92f.valid"/>
+2001. január - július</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcff48fb272" id="box-2001-0108"/>
+<input type="hidden" name="wcff48fb272.valid" value="x" id="wcff48fb272.valid"/>
+2001. január - augusztus</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfd7123aa1" id="box-2001-0109"/>
+<input type="hidden" name="wcfd7123aa1.valid" value="x" id="wcfd7123aa1.valid"/>
+2001. január - szeptember</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf78f5409b" id="box-2001-0110"/>
+<input type="hidden" name="wcf78f5409b.valid" value="x" id="wcf78f5409b.valid"/>
+2001. január - október</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf1ade300f" id="box-2001-0111"/>
+<input type="hidden" name="wcf1ade300f.valid" value="x" id="wcf1ade300f.valid"/>
+2001. január - november</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfe1ed3c65" id="box-2001-0112"/>
+<input type="hidden" name="wcfe1ed3c65.valid" value="x" id="wcfe1ed3c65.valid"/>
+2001. január - december</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 1em">
+<input type="checkbox" name="wcfaaaf2b2f" id="box-2002" checked="checked"/>
+<input type="hidden" name="wcfaaaf2b2f.valid" value="x" id="wcfaaaf2b2f.valid"/>
+<input type="image" id="wcfa46a81fe.collapse" name="wcfa46a81fe.collapse" src="images/table/collapse.png"/>
+2002. év</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf469df176" id="box-2002-F1" checked="checked"/>
+<input type="hidden" name="wcf469df176.valid" value="x" id="wcf469df176.valid"/>
+<input type="image" id="wcf81e4ca40.expand" name="wcf81e4ca40.expand" src="images/table/expand.png"/>
+2002. év 1. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfd6521c61" id="box-2002-F2" checked="checked"/>
+<input type="hidden" name="wcfd6521c61.valid" value="x" id="wcfd6521c61.valid"/>
+<input type="image" id="wcfc180a5d2.expand" name="wcfc180a5d2.expand" src="images/table/expand.png"/>
+2002. év 2. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf77094501" id="box-2002-0102"/>
+<input type="hidden" name="wcf77094501.valid" value="x" id="wcf77094501.valid"/>
+2002. január - február</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfa25d8849" id="box-2002-0103"/>
+<input type="hidden" name="wcfa25d8849.valid" value="x" id="wcfa25d8849.valid"/>
+2002. január - március</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfc321777d" id="box-2002-0104"/>
+<input type="hidden" name="wcfc321777d.valid" value="x" id="wcfc321777d.valid"/>
+2002. január - április</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf72c6029d" id="box-2002-0105"/>
+<input type="hidden" name="wcf72c6029d.valid" value="x" id="wcf72c6029d.valid"/>
+2002. január - május</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfddfbcd97" id="box-2002-0106"/>
+<input type="hidden" name="wcfddfbcd97.valid" value="x" id="wcfddfbcd97.valid"/>
+2002. január - június</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf20bf023f" id="box-2002-0107"/>
+<input type="hidden" name="wcf20bf023f.valid" value="x" id="wcf20bf023f.valid"/>
+2002. január - július</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf36d05468" id="box-2002-0108"/>
+<input type="hidden" name="wcf36d05468.valid" value="x" id="wcf36d05468.valid"/>
+2002. január - augusztus</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf9ccc628e" id="box-2002-0109"/>
+<input type="hidden" name="wcf9ccc628e.valid" value="x" id="wcf9ccc628e.valid"/>
+2002. január - szeptember</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfb0b534ea" id="box-2002-0110"/>
+<input type="hidden" name="wcfb0b534ea.valid" value="x" id="wcfb0b534ea.valid"/>
+2002. január - október</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf775a25f8" id="box-2002-0111"/>
+<input type="hidden" name="wcf775a25f8.valid" value="x" id="wcf775a25f8.valid"/>
+2002. január - november</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf9df74aa8" id="box-2002-0112"/>
+<input type="hidden" name="wcf9df74aa8.valid" value="x" id="wcf9df74aa8.valid"/>
+2002. január - december</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 1em">
+<input type="checkbox" name="wcf81754dd3" id="box-2003" checked="checked"/>
+<input type="hidden" name="wcf81754dd3.valid" value="x" id="wcf81754dd3.valid"/>
+<input type="image" id="wcf6535592c.collapse" name="wcf6535592c.collapse" src="images/table/collapse.png"/>
+2003. év</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfe3d8f1b4" id="box-2003-F1" checked="checked"/>
+<input type="hidden" name="wcfe3d8f1b4.valid" value="x" id="wcfe3d8f1b4.valid"/>
+<input type="image" id="wcf1460a0e5.expand" name="wcf1460a0e5.expand" src="images/table/expand.png"/>
+2003. év 1. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfb599db6d" id="box-2003-F2" checked="checked"/>
+<input type="hidden" name="wcfb599db6d.valid" value="x" id="wcfb599db6d.valid"/>
+<input type="image" id="wcfad332cf2.expand" name="wcfad332cf2.expand" src="images/table/expand.png"/>
+2003. év 2. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcffa9b3fde" id="box-2003-0102"/>
+<input type="hidden" name="wcffa9b3fde.valid" value="x" id="wcffa9b3fde.valid"/>
+2003. január - február</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf9b374e61" id="box-2003-0103"/>
+<input type="hidden" name="wcf9b374e61.valid" value="x" id="wcf9b374e61.valid"/>
+2003. január - március</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf5b451d22" id="box-2003-0104"/>
+<input type="hidden" name="wcf5b451d22.valid" value="x" id="wcf5b451d22.valid"/>
+2003. január - április</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfcfce342c" id="box-2003-0105"/>
+<input type="hidden" name="wcfcfce342c.valid" value="x" id="wcfcfce342c.valid"/>
+2003. január - május</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfcbdeef61" id="box-2003-0106"/>
+<input type="hidden" name="wcfcbdeef61.valid" value="x" id="wcfcbdeef61.valid"/>
+2003. január - június</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf939e9cff" id="box-2003-0107"/>
+<input type="hidden" name="wcf939e9cff.valid" value="x" id="wcf939e9cff.valid"/>
+2003. január - július</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfc310cd54" id="box-2003-0108"/>
+<input type="hidden" name="wcfc310cd54.valid" value="x" id="wcfc310cd54.valid"/>
+2003. január - augusztus</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf7f0889d5" id="box-2003-0109"/>
+<input type="hidden" name="wcf7f0889d5.valid" value="x" id="wcf7f0889d5.valid"/>
+2003. január - szeptember</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfe87c6cbd" id="box-2003-0110"/>
+<input type="hidden" name="wcfe87c6cbd.valid" value="x" id="wcfe87c6cbd.valid"/>
+2003. január - október</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf8e3ca7c8" id="box-2003-0111"/>
+<input type="hidden" name="wcf8e3ca7c8.valid" value="x" id="wcf8e3ca7c8.valid"/>
+2003. január - november</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf170b3fde" id="box-2003-0112"/>
+<input type="hidden" name="wcf170b3fde.valid" value="x" id="wcf170b3fde.valid"/>
+2003. január - december</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 1em">
+<input type="checkbox" name="wcfbbececa0" id="box-2004" checked="checked"/>
+<input type="hidden" name="wcfbbececa0.valid" value="x" id="wcfbbececa0.valid"/>
+<input type="image" id="wcf2033b2bf.collapse" name="wcf2033b2bf.collapse" src="images/table/collapse.png"/>
+2004. év</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf7cfc762f" id="box-2004-F1" checked="checked"/>
+<input type="hidden" name="wcf7cfc762f.valid" value="x" id="wcf7cfc762f.valid"/>
+<input type="image" id="wcfa5687f6a.expand" name="wcfa5687f6a.expand" src="images/table/expand.png"/>
+2004. év 1. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf8691e8ad" id="box-2004-F2" checked="checked"/>
+<input type="hidden" name="wcf8691e8ad.valid" value="x" id="wcf8691e8ad.valid"/>
+<input type="image" id="wcf9add0927.expand" name="wcf9add0927.expand" src="images/table/expand.png"/>
+2004. év 2. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfba05d44a" id="box-2004-0102"/>
+<input type="hidden" name="wcfba05d44a.valid" value="x" id="wcfba05d44a.valid"/>
+2004. január - február</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf1fd2e1d6" id="box-2004-0103"/>
+<input type="hidden" name="wcf1fd2e1d6.valid" value="x" id="wcf1fd2e1d6.valid"/>
+2004. január - március</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf9995972a" id="box-2004-0104"/>
+<input type="hidden" name="wcf9995972a.valid" value="x" id="wcf9995972a.valid"/>
+2004. január - április</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf27ec0bf1" id="box-2004-0105"/>
+<input type="hidden" name="wcf27ec0bf1.valid" value="x" id="wcf27ec0bf1.valid"/>
+2004. január - május</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf1d72d694" id="box-2004-0106"/>
+<input type="hidden" name="wcf1d72d694.valid" value="x" id="wcf1d72d694.valid"/>
+2004. január - június</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfc8cf7254" id="box-2004-0107"/>
+<input type="hidden" name="wcfc8cf7254.valid" value="x" id="wcfc8cf7254.valid"/>
+2004. január - július</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf8edd1ad4" id="box-2004-0108"/>
+<input type="hidden" name="wcf8edd1ad4.valid" value="x" id="wcf8edd1ad4.valid"/>
+2004. január - augusztus</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfab7266ab" id="box-2004-0109"/>
+<input type="hidden" name="wcfab7266ab.valid" value="x" id="wcfab7266ab.valid"/>
+2004. január - szeptember</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfc12319ac" id="box-2004-0110"/>
+<input type="hidden" name="wcfc12319ac.valid" value="x" id="wcfc12319ac.valid"/>
+2004. január - október</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf9682890b" id="box-2004-0111"/>
+<input type="hidden" name="wcf9682890b.valid" value="x" id="wcf9682890b.valid"/>
+2004. január - november</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf53b3ce89" id="box-2004-0112"/>
+<input type="hidden" name="wcf53b3ce89.valid" value="x" id="wcf53b3ce89.valid"/>
+2004. január - december</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 1em">
+<input type="checkbox" name="wcfd5dabd47" id="box-2005" checked="checked"/>
+<input type="hidden" name="wcfd5dabd47.valid" value="x" id="wcfd5dabd47.valid"/>
+<input type="image" id="wcf305aebd9.collapse" name="wcf305aebd9.collapse" src="images/table/collapse.png"/>
+2005. év</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfc22c61f8" id="box-2005-F1" checked="checked"/>
+<input type="hidden" name="wcfc22c61f8.valid" value="x" id="wcfc22c61f8.valid"/>
+<input type="image" id="wcf54a56b4a.expand" name="wcf54a56b4a.expand" src="images/table/expand.png"/>
+2005. év 1. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfb6c1a182" id="box-2005-F2" checked="checked"/>
+<input type="hidden" name="wcfb6c1a182.valid" value="x" id="wcfb6c1a182.valid"/>
+<input type="image" id="wcf556eca54.expand" name="wcf556eca54.expand" src="images/table/expand.png"/>
+2005. év 2. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf52189457" id="box-2005-0102"/>
+<input type="hidden" name="wcf52189457.valid" value="x" id="wcf52189457.valid"/>
+2005. január - február</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf23805a05" id="box-2005-0103"/>
+<input type="hidden" name="wcf23805a05.valid" value="x" id="wcf23805a05.valid"/>
+2005. január - március</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf47429fcf" id="box-2005-0104"/>
+<input type="hidden" name="wcf47429fcf.valid" value="x" id="wcf47429fcf.valid"/>
+2005. január - április</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf8279c652" id="box-2005-0105"/>
+<input type="hidden" name="wcf8279c652.valid" value="x" id="wcf8279c652.valid"/>
+2005. január - május</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf43cac581" id="box-2005-0106"/>
+<input type="hidden" name="wcf43cac581.valid" value="x" id="wcf43cac581.valid"/>
+2005. január - június</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf8ed77379" id="box-2005-0107"/>
+<input type="hidden" name="wcf8ed77379.valid" value="x" id="wcf8ed77379.valid"/>
+2005. január - július</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfd80df9ff" id="box-2005-0108"/>
+<input type="hidden" name="wcfd80df9ff.valid" value="x" id="wcfd80df9ff.valid"/>
+2005. január - augusztus</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf9c62dfa9" id="box-2005-0109"/>
+<input type="hidden" name="wcf9c62dfa9.valid" value="x" id="wcf9c62dfa9.valid"/>
+2005. január - szeptember</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf3ae664fd" id="box-2005-0110"/>
+<input type="hidden" name="wcf3ae664fd.valid" value="x" id="wcf3ae664fd.valid"/>
+2005. január - október</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf2276e309" id="box-2005-0111"/>
+<input type="hidden" name="wcf2276e309.valid" value="x" id="wcf2276e309.valid"/>
+2005. január - november</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf1447a847" id="box-2005-0112"/>
+<input type="hidden" name="wcf1447a847.valid" value="x" id="wcf1447a847.valid"/>
+2005. január - december</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 1em">
+<input type="checkbox" name="wcf1c5e51c8" id="box-2006" checked="checked"/>
+<input type="hidden" name="wcf1c5e51c8.valid" value="x" id="wcf1c5e51c8.valid"/>
+<input type="image" id="wcf86a82fb4.collapse" name="wcf86a82fb4.collapse" src="images/table/collapse.png"/>
+2006. év</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf8de421f6" id="box-2006-F1" checked="checked"/>
+<input type="hidden" name="wcf8de421f6.valid" value="x" id="wcf8de421f6.valid"/>
+<input type="image" id="wcf6f18e473.expand" name="wcf6f18e473.expand" src="images/table/expand.png"/>
+2006. év 1. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfb5322b72" id="box-2006-F2" checked="checked"/>
+<input type="hidden" name="wcfb5322b72.valid" value="x" id="wcfb5322b72.valid"/>
+<input type="image" id="wcff5c3afb9.expand" name="wcff5c3afb9.expand" src="images/table/expand.png"/>
+2006. év 2. félév</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf4ea79dde" id="box-2006-0102"/>
+<input type="hidden" name="wcf4ea79dde.valid" value="x" id="wcf4ea79dde.valid"/>
+2006. január - február</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf539aeb85" id="box-2006-0103"/>
+<input type="hidden" name="wcf539aeb85.valid" value="x" id="wcf539aeb85.valid"/>
+2006. január - március</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf21a72a4a" id="box-2006-0104"/>
+<input type="hidden" name="wcf21a72a4a.valid" value="x" id="wcf21a72a4a.valid"/>
+2006. január - április</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcfc3fdcf44" id="box-2006-0105"/>
+<input type="hidden" name="wcfc3fdcf44.valid" value="x" id="wcfc3fdcf44.valid"/>
+2006. január - május</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf46ed03eb" id="box-2006-0106"/>
+<input type="hidden" name="wcf46ed03eb.valid" value="x" id="wcf46ed03eb.valid"/>
+2006. január - június</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf5ed824ca" id="box-2006-0107"/>
+<input type="hidden" name="wcf5ed824ca.valid" value="x" id="wcf5ed824ca.valid"/>
+2006. január - július</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf7782cd0c" id="box-2006-0108"/>
+<input type="hidden" name="wcf7782cd0c.valid" value="x" id="wcf7782cd0c.valid"/>
+2006. január - augusztus</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf5a97f761" id="box-2006-0109"/>
+<input type="hidden" name="wcf5a97f761.valid" value="x" id="wcf5a97f761.valid"/>
+2006. január - szeptember</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf9d8b840a" id="box-2006-0110"/>
+<input type="hidden" name="wcf9d8b840a.valid" value="x" id="wcf9d8b840a.valid"/>
+2006. január - október</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcf4d62ad14" id="box-2006-0111"/>
+<input type="hidden" name="wcf4d62ad14.valid" value="x" id="wcf4d62ad14.valid"/>
+2006. január - november</div>
+</td>
+</tr>
+<tr>
+<td class="dimension-member">
+<div style="margin-left: 2em">
+<input type="checkbox" name="wcff861ed03" id="box-2006-0112"/>
+<input type="hidden" name="wcff861ed03.valid" value="x" id="wcff861ed03.valid"/>
+2006. január - december</div>
+</td>
+</tr>
+<tr>
+<td class="memberpanel nowrap">
+<table>
+<tr>
+<td class="memberpanel nowrap">
+ <input type="submit" name="dimItemOrder" value="Sorrend" class="button"/>
+ </td>
+<td class="memberpanel" style="width: 100%; text-align: right">
+<div class="nowrap">
+ <input type="submit" name="navi01.membernav.ok" value="OK" class="button"/>
+  <input type="submit" name="navi01.membernav.cancel" value="Mégse" class="button"/>
+  <input type="submit" name="navi01.membernav.selectNone" value="Törlés" class="button"/>
+ </div>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+				</td>
+				<td class="nav_right" style="vertical-align: top;"></td>
+			</tr>
+			<tr>
+				<td class="nav_bottomleft"></td>
+				<td colspan="2" class="nav_bottom"></td>
+				<td class="nav_bottomright"></td>
+			</tr>
+			</table>
+		</td>
+	</tr>
+	</table>
+
+</td>
+
+<!-- show / hide -->
+<td style="vertical-align: top; width: 10px;">
+	<table cellpadding="0" cellspacing="0">
+	<tr>
+		<td class="toolbar_shadow"></td>
+	</tr>
+	<tr>
+		<td style="text-align: center;">
+			<div type="image" id="hideNavButton" style="width: 9px; height: 166px; background-image: url('images/navigator/hideNav.png'); cursor: w-resize"
+				title="Szűrő átméretezése" alt="hide" style="margin: 0px 1px 0px 1px;"/>
+		</td>
+	</tr>
+	</table>
+</td>
+</tr></table>
+
+			</form>
+		</td>
+		
+		
+		
+		
+
+		<!-- TABLE PANEL -->
+		<td class="tablepanel">
+			<table class="tablepanel" cellspacing="0" cellpadding="0">
+				<tr>
+					<!-- HEADER -->
+					<td class="toolbar_left"><img src="images/toolbar/toolbar_left.png" alt=""/></td>
+					<td class="toolbar" style="text-align: left">
+						<table cellspacing="0">
+							<tr>
+								<td class="tabletitle">Feladó/rendeltetési országonkénti termékadatok SITC szerint
+								</td>
+							</tr>
+							<tr>
+								<td class="vonkortitle">Termékek külkereskedelmi forgalma
+								</td>
+							</tr>
+						</table>
+					</td>
+					<td class="toolbar_right"><img src="images/toolbar/toolbar_right.png" alt=""/></td>
+				</tr>
+				<tr style="height: 100%;">
+					<td colspan="4" class="table_column table_border">
+						<div style="height: 100%; text-align: center">
+							<table class="table_place" cellpadding="0" cellspacing="0"
+								   style="height: 100%; width: 95%; margin: 0px auto">
+								<tr>
+									<td></td>
+									<td>
+										<form action="haDetails.jsp" method="post" style="height: 100%">
+										<!-- tab form -->
+										<table cellpadding="0" cellspacing="0" class="tabpanel">
+											<tr>
+												
+												<td>
+													<table cellpadding="0" cellspacing="0"
+														   style="margin: 0px 1px 0px 0px;">
+														<tr>
+															<td class="selectedtab_left"></td>
+															<td><input name="tab.tab0" type="submit"
+																	   class="tab selectedtab"
+																	   value="Megjegyzés"
+																	   onmouseover="this.style.cursor='pointer';"
+																	   onmouseout="this.style.cursor='default';"/></td>
+															<td class="selectedtab_right"></td>
+														</tr>
+													</table>
+												</td>
+												
+												<td>
+													<table cellpadding="0" cellspacing="0"
+														   style="margin: 0px 1px 0px 0px;">
+														<tr>
+															<td class="notselectedtab_left"></td>
+															<td><input name="tab.tab1" type="submit"
+																	   class="tab notselectedtab"
+																	   value="Mutatók"
+																	   onmouseover="this.style.cursor='pointer';"
+																	   onmouseout="this.style.cursor='default';"/></td>
+															<td class="notselectedtab_right"></td>
+														</tr>
+													</table>
+												</td>
+												<td>
+													<table cellpadding="0" cellspacing="0"
+														   style="margin: 0px 1px 0px 0px;">
+														<tr>
+															<td class="notselectedtab_left"></td>
+															<td><input name="tab.tab2" type="submit"
+																	   class="tab notselectedtab"
+																	   value="Mutató definíciók"
+																	   onmouseover="this.style.cursor='pointer';"
+																	   onmouseout="this.style.cursor='default';"/></td>
+															<td class="notselectedtab_right"></td>
+														</tr>
+													</table>
+												</td>
+												
+											</tr>
+										</table>
+										</form>
+									</td>
+									<td></td>
+								</tr>
+								<tr>
+									<td class="table_shadow" style="width: 7px; vertical-align: top;">
+										<img src="images/table/table_shadow.png" alt=""/>
+									</td>
+									<td style="height: 100%; width: 100%">
+										<table cellpadding="0" cellspacing="0" class="tabletable">
+											<tr>
+												
+												
+												<td class="details details_description">
+													<table style="width: 100%; height: 100%">
+														<tr>
+															<td style="width: 100%; height: 100%"
+																style="text-align: left; padding-left: 10px">
+																<div id="detail_panel" class="detail_panel"
+																	 style="height: 90%;">
+																	<div style="padding: 10px;">
+																		Az adatállományokban az import forgalom országos és országcsoportos adatai az 1999 és 2002 közötti években származási országok, míg 2003 és 2006 között feladó országok szerint szerepelnek.
+																	</div>
+																	<div align="center">
+																		<form action="haDetails.jsp" method="post" style="height: 100%">
+
+																			<input type="submit"
+																				   value="Tovább a mutatók kiválasztásához"
+																				   name="tab.tab1" class="button"/>
+																		</form>
+																	</div>
+																</div>
+															</td>
+														</tr>
+													</table>
+												</td>
+												
+												
+												
+												
+											</tr>
+										</table>
+									</td>
+									<td class="table_right_details" style="width: 6px"><img
+											src="images/table/table_right_details.png" alt=""/></td>
+								</tr>
+								
+
+								<tr id="errorMessageTr" style='display: none;'>
+									<td colspan="3" class="buttonpanel">
+										<div class="errorMessage" id="errorMessage"
+											 style="font-size: 11pt; background-color: rgb(242,240,227);">
+											
+										</div>
+									</td>
+								</tr>
+								<tr>
+									<td colspan="3" class="buttonpanel">
+										<table cellpadding="0" cellspacing="0" width="100%">
+											<tr>
+												<td style="width: 33%; text-align: left" class="tech_id">
+													Technikai azonosító
+													: KA0010
+												</td>
+												<td style="width: 33%; text-align: center">
+													<form action="haDetails.jsp" method="post" style="height: 100%">
+														<input type="submit" class="button"
+															   value="Megjelenít"
+															   name="tab.show.button"
+															   onmouseover="this.style.cursor='pointer';"
+															   onmouseout="this.style.cursor='default';"/>
+														<input type="submit" class="button"
+															   value="Vissza"
+															   name="tab.cancel.button"
+															   onmouseover="this.style.cursor='pointer';"
+															   onmouseout="this.style.cursor='default';"/>
+													</form>
+												</td>
+												<td style="width: 33%"></td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+							</table>
+						</div>
+					</td>
+				</tr>
+				<tr>
+					<td class="table_bottom_left"><img src="images/table/table_bottom_left.png" alt=""/></td>
+					<td class="table_bottom" style="width: 100%"></td>
+					<td class="table_bottom_right"><img src="images/table/table_bottom_right.png" alt=""/></td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+	<!-- FOOTER -->
+	<tr>
+		
+		<td colspan="2" style="padding: 8px 0 0 0; text-align: center;" class="logout nowrap">
+			
+			<a class="nolink logout"
+			   href="https://www.ksh.hu/copyright"
+			   target="_blank">
+				© 2026 KSH
+			</a>
+			
+		</td>
+	</tr>
+	</table>
+	<!-- Javascripts at the bottom of the page -->
+	<script type="text/javascript" src="includes/lib/prototype.js"></script>
+	<script type="text/javascript" src="includes/lib/scriptaculous.js?load=effects"></script>
+	<script type="text/javascript" src="includes/modalbox.js"></script>
+	<script type="text/javascript" src="js/kshFunctions.js"></script>
+</body>
+</html>
+

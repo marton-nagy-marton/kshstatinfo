@@ -1,0 +1,82 @@
+{
+ "generated_at": "2026-12-11T21:51:02+00:00",
+ "sources": {
+  "members_all": 71229,
+  "members_expanded": 572545,
+  "members_bundled": 643774
+ },
+ "cubes_covered": 1052,
+ "countries": {
+  "countries": 279,
+  "auto_matched": 237,
+  "overrides_used": 42,
+  "unmatched_no_override": [],
+  "no_iso": [
+   "H54_061",
+   "H54_118",
+   "H54_166",
+   "H54_194",
+   "H54_237",
+   "H54_269",
+   "H54_275",
+   "H54_999"
+  ],
+  "duplicate_iso": {
+   "CS": [
+    "H54_051",
+    "H54_231"
+   ],
+   "TF": [
+    "H54_079",
+    "H54_080"
+   ],
+   "GE": [
+    "H54_089",
+    "H54_093"
+   ],
+   "DE": [
+    "H54_178",
+    "H54_186"
+   ],
+   "SK": [
+    "H54_220",
+    "H54_234"
+   ]
+  }
+ },
+ "teaor": {
+  "teaor_rows": 56088,
+  "cubes": 149,
+  "dimensions": 27,
+  "versions": {
+   "08": 37926,
+   "25": 10655,
+   "98": 7507
+  },
+  "no_number": 13083,
+  "no_version": 0
+ },
+ "registry_verification": {
+  "missing_registry_names": [],
+  "unregistered_teaor_like": [
+   "0581 építőipar alágazat, ágazat",
+   "Ipar - szakágazatok (TEAOR'08)",
+   "Ipari szakágazatok rendeltetés szerinti csoportosítása",
+   "Ipari ágak",
+   "Ipari ágazatok (TEÁOR'08) (Szénbányászat)",
+   "Nemzetgazdasági ág (TEÁOR'08)",
+   "Nemzetgazdasági ág (TEÁOR'25)",
+   "Nemzetgazdasági ágak, ágazatok, alágazatok (A-S ágazat, kivéve K és O) ( Mindösszesen Nemzetgazdasági ágak, ágazatok, alágazatok (A-S ágazat, kivéve ... )",
+   "Nemzetgazdasági ágazatok, háztartások",
+   "Szolgáltatási tevékenységek",
+   "TEAOR'08 (1-2 számjegy)",
+   "TEÁOR'08",
+   "TEÁOR'08 (3-2-jegy, alág, ipar összesen, ág) 01-63;68-82;85-96",
+   "TEÁOR'08 alapján képzett ipari szakágazatok",
+   "TEÁOR'08 alapján képzett kijelölt feldolgozóipari ágazatok, alágak, ágak ( Mindösszesen TEÁOR'08 alapján képzett kijelölt feldolgozóipari ágazatok, alá... )",
+   "TEÁOR'98 - C-I, K, M-O (al)ágazatok",
+   "Építőipari ágazatok (TEÁOR'08)"
+  ]
+ },
+ "note": "Full coverage: built from the completed 1,052-cube sweep (2026-12-11); see cubes_covered."
+}

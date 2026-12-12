@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kshstatinfo"
+version = "0.8.1"
+description = "Scraper package for KSH Statinfo (statinfo.ksh.hu): cube/member inventories and MDX query downloads as pandas DataFrames"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Marton Nagy" }]  # TODO: your name (add email = "..." if you want it public)
+keywords = ["ksh", "statinfo", "hungary", "statistics", "scraper", "pandas"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Typing :: Typed",
+]
+dependencies = [
+  "pandas>=2.0",
+  "requests>=2.28",
+  "beautifulsoup4>=4.11",
+  "xlrd>=2.0",
+  "openpyxl>=3.1",
+]
+
+[project.urls]
+# TODO: replace YOUR_GITHUB_USERNAME with your GitHub account/org.
+Homepage = "https://github.com/marton-nagy-marton/kshstatinfo"
+Repository = "https://github.com/marton-nagy-marton/kshstatinfo"
+Issues = "https://github.com/marton-nagy-marton/kshstatinfo/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.hatch.build]
+# src layout is auto-detected by hatchling; package data files inside
+# src/kshstatinfo/data/ (the inventory CSVs, themes.json) are included
+# in the wheel and sdist by default. Verified via `unzip -l` on the
+# built wheel — see the build notes in the report.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# The default run is the offline suite. Live tests hit the real site and
+# run only when explicitly selected with `-m live` (which replaces this).
+addopts = "-m 'not live'"
+markers = [
+  "live: tests that hit the real statinfo.ksh.hu site (run explicitly with -m live)",
+]

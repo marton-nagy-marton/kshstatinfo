@@ -1,0 +1,1322 @@
+{
+ "AC": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Ascension-sziget"
+ },
+ "AD": {
+  "alpha3": "AND",
+  "en": "Andorra",
+  "hu": "Andorra"
+ },
+ "AE": {
+  "alpha3": "ARE",
+  "en": "United Arab Emirates",
+  "hu": "Egyesült Arab Emírségek"
+ },
+ "AF": {
+  "alpha3": "AFG",
+  "en": "Afghanistan",
+  "hu": "Afganisztán"
+ },
+ "AG": {
+  "alpha3": "ATG",
+  "en": "Antigua and Barbuda",
+  "hu": "Antigua és Barbuda"
+ },
+ "AI": {
+  "alpha3": "AIA",
+  "en": "Anguilla",
+  "hu": "Anguilla"
+ },
+ "AL": {
+  "alpha3": "ALB",
+  "en": "Albania",
+  "hu": "Albánia"
+ },
+ "AM": {
+  "alpha3": "ARM",
+  "en": "Armenia",
+  "hu": "Örményország"
+ },
+ "AO": {
+  "alpha3": "AGO",
+  "en": "Angola",
+  "hu": "Angola"
+ },
+ "AQ": {
+  "alpha3": "ATA",
+  "en": "Antarctica",
+  "hu": "Antarktisz"
+ },
+ "AR": {
+  "alpha3": "ARG",
+  "en": "Argentina",
+  "hu": "Argentína"
+ },
+ "AS": {
+  "alpha3": "ASM",
+  "en": "American Samoa",
+  "hu": "Amerikai Szamoa"
+ },
+ "AT": {
+  "alpha3": "AUT",
+  "en": "Austria",
+  "hu": "Ausztria"
+ },
+ "AU": {
+  "alpha3": "AUS",
+  "en": "Australia",
+  "hu": "Ausztrália"
+ },
+ "AW": {
+  "alpha3": "ABW",
+  "en": "Aruba",
+  "hu": "Aruba"
+ },
+ "AX": {
+  "alpha3": "ALA",
+  "en": "Åland Islands",
+  "hu": "Åland-szigetek"
+ },
+ "AZ": {
+  "alpha3": "AZE",
+  "en": "Azerbaijan",
+  "hu": "Azerbajdzsán"
+ },
+ "BA": {
+  "alpha3": "BIH",
+  "en": "Bosnia and Herzegovina",
+  "hu": "Bosznia-Hercegovina"
+ },
+ "BB": {
+  "alpha3": "BRB",
+  "en": "Barbados",
+  "hu": "Barbados"
+ },
+ "BD": {
+  "alpha3": "BGD",
+  "en": "Bangladesh",
+  "hu": "Banglades"
+ },
+ "BE": {
+  "alpha3": "BEL",
+  "en": "Belgium",
+  "hu": "Belgium"
+ },
+ "BF": {
+  "alpha3": "BFA",
+  "en": "Burkina Faso",
+  "hu": "Burkina Faso"
+ },
+ "BG": {
+  "alpha3": "BGR",
+  "en": "Bulgaria",
+  "hu": "Bulgária"
+ },
+ "BH": {
+  "alpha3": "BHR",
+  "en": "Bahrain",
+  "hu": "Bahrein"
+ },
+ "BI": {
+  "alpha3": "BDI",
+  "en": "Burundi",
+  "hu": "Burundi"
+ },
+ "BJ": {
+  "alpha3": "BEN",
+  "en": "Benin",
+  "hu": "Benin"
+ },
+ "BL": {
+  "alpha3": "BLM",
+  "en": "Saint Barthélemy",
+  "hu": "Saint-Barthélemy"
+ },
+ "BM": {
+  "alpha3": "BMU",
+  "en": "Bermuda",
+  "hu": "Bermuda"
+ },
+ "BN": {
+  "alpha3": "BRN",
+  "en": "Brunei Darussalam",
+  "hu": "Brunei"
+ },
+ "BO": {
+  "alpha3": "BOL",
+  "en": "Bolivia, Plurinational State of",
+  "hu": "Bolívia"
+ },
+ "BQ": {
+  "alpha3": "BES",
+  "en": "Bonaire, Sint Eustatius and Saba",
+  "hu": "Holland Karib-térség"
+ },
+ "BR": {
+  "alpha3": "BRA",
+  "en": "Brazil",
+  "hu": "Brazília"
+ },
+ "BS": {
+  "alpha3": "BHS",
+  "en": "Bahamas",
+  "hu": "Bahama-szigetek"
+ },
+ "BT": {
+  "alpha3": "BTN",
+  "en": "Bhutan",
+  "hu": "Bhután"
+ },
+ "BV": {
+  "alpha3": "BVT",
+  "en": "Bouvet Island",
+  "hu": "Bouvet-sziget"
+ },
+ "BW": {
+  "alpha3": "BWA",
+  "en": "Botswana",
+  "hu": "Botswana"
+ },
+ "BY": {
+  "alpha3": "BLR",
+  "en": "Belarus",
+  "hu": "Belarusz"
+ },
+ "BZ": {
+  "alpha3": "BLZ",
+  "en": "Belize",
+  "hu": "Belize"
+ },
+ "CA": {
+  "alpha3": "CAN",
+  "en": "Canada",
+  "hu": "Kanada"
+ },
+ "CC": {
+  "alpha3": "CCK",
+  "en": "Cocos (Keeling) Islands",
+  "hu": "Kókusz (Keeling)-szigetek"
+ },
+ "CD": {
+  "alpha3": "COD",
+  "en": "Congo, The Democratic Republic of the",
+  "hu": "Kongó – Kinshasa"
+ },
+ "CF": {
+  "alpha3": "CAF",
+  "en": "Central African Republic",
+  "hu": "Közép-afrikai Köztársaság"
+ },
+ "CG": {
+  "alpha3": "COG",
+  "en": "Congo",
+  "hu": "Kongó – Brazzaville"
+ },
+ "CH": {
+  "alpha3": "CHE",
+  "en": "Switzerland",
+  "hu": "Svájc"
+ },
+ "CI": {
+  "alpha3": "CIV",
+  "en": "Côte d'Ivoire",
+  "hu": "Elefántcsontpart"
+ },
+ "CK": {
+  "alpha3": "COK",
+  "en": "Cook Islands",
+  "hu": "Cook-szigetek"
+ },
+ "CL": {
+  "alpha3": "CHL",
+  "en": "Chile",
+  "hu": "Chile"
+ },
+ "CM": {
+  "alpha3": "CMR",
+  "en": "Cameroon",
+  "hu": "Kamerun"
+ },
+ "CN": {
+  "alpha3": "CHN",
+  "en": "China",
+  "hu": "Kína"
+ },
+ "CO": {
+  "alpha3": "COL",
+  "en": "Colombia",
+  "hu": "Kolumbia"
+ },
+ "CP": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Clipperton-sziget"
+ },
+ "CQ": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Sark"
+ },
+ "CR": {
+  "alpha3": "CRI",
+  "en": "Costa Rica",
+  "hu": "Costa Rica"
+ },
+ "CU": {
+  "alpha3": "CUB",
+  "en": "Cuba",
+  "hu": "Kuba"
+ },
+ "CV": {
+  "alpha3": "CPV",
+  "en": "Cabo Verde",
+  "hu": "Zöld-foki Köztársaság"
+ },
+ "CW": {
+  "alpha3": "CUW",
+  "en": "Curaçao",
+  "hu": "Curaçao"
+ },
+ "CX": {
+  "alpha3": "CXR",
+  "en": "Christmas Island",
+  "hu": "Karácsony-sziget"
+ },
+ "CY": {
+  "alpha3": "CYP",
+  "en": "Cyprus",
+  "hu": "Ciprus"
+ },
+ "CZ": {
+  "alpha3": "CZE",
+  "en": "Czechia",
+  "hu": "Csehország"
+ },
+ "DE": {
+  "alpha3": "DEU",
+  "en": "Germany",
+  "hu": "Németország"
+ },
+ "DG": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Diego Garcia"
+ },
+ "DJ": {
+  "alpha3": "DJI",
+  "en": "Djibouti",
+  "hu": "Dzsibuti"
+ },
+ "DK": {
+  "alpha3": "DNK",
+  "en": "Denmark",
+  "hu": "Dánia"
+ },
+ "DM": {
+  "alpha3": "DMA",
+  "en": "Dominica",
+  "hu": "Dominika"
+ },
+ "DO": {
+  "alpha3": "DOM",
+  "en": "Dominican Republic",
+  "hu": "Dominikai Köztársaság"
+ },
+ "DZ": {
+  "alpha3": "DZA",
+  "en": "Algeria",
+  "hu": "Algéria"
+ },
+ "EA": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Ceuta és Melilla"
+ },
+ "EC": {
+  "alpha3": "ECU",
+  "en": "Ecuador",
+  "hu": "Ecuador"
+ },
+ "EE": {
+  "alpha3": "EST",
+  "en": "Estonia",
+  "hu": "Észtország"
+ },
+ "EG": {
+  "alpha3": "EGY",
+  "en": "Egypt",
+  "hu": "Egyiptom"
+ },
+ "EH": {
+  "alpha3": "ESH",
+  "en": "Western Sahara",
+  "hu": "Nyugat-Szahara"
+ },
+ "ER": {
+  "alpha3": "ERI",
+  "en": "Eritrea",
+  "hu": "Eritrea"
+ },
+ "ES": {
+  "alpha3": "ESP",
+  "en": "Spain",
+  "hu": "Spanyolország"
+ },
+ "ET": {
+  "alpha3": "ETH",
+  "en": "Ethiopia",
+  "hu": "Etiópia"
+ },
+ "EU": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Európai Unió"
+ },
+ "EZ": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Eurózóna"
+ },
+ "FI": {
+  "alpha3": "FIN",
+  "en": "Finland",
+  "hu": "Finnország"
+ },
+ "FJ": {
+  "alpha3": "FJI",
+  "en": "Fiji",
+  "hu": "Fidzsi"
+ },
+ "FK": {
+  "alpha3": "FLK",
+  "en": "Falkland Islands (Malvinas)",
+  "hu": "Falkland-szigetek"
+ },
+ "FM": {
+  "alpha3": "FSM",
+  "en": "Micronesia, Federated States of",
+  "hu": "Mikronézia"
+ },
+ "FO": {
+  "alpha3": "FRO",
+  "en": "Faroe Islands",
+  "hu": "Feröer szigetek"
+ },
+ "FR": {
+  "alpha3": "FRA",
+  "en": "France",
+  "hu": "Franciaország"
+ },
+ "GA": {
+  "alpha3": "GAB",
+  "en": "Gabon",
+  "hu": "Gabon"
+ },
+ "GB": {
+  "alpha3": "GBR",
+  "en": "United Kingdom",
+  "hu": "Egyesült Királyság"
+ },
+ "GD": {
+  "alpha3": "GRD",
+  "en": "Grenada",
+  "hu": "Grenada"
+ },
+ "GE": {
+  "alpha3": "GEO",
+  "en": "Georgia",
+  "hu": "Grúzia"
+ },
+ "GF": {
+  "alpha3": "GUF",
+  "en": "French Guiana",
+  "hu": "Francia Guyana"
+ },
+ "GG": {
+  "alpha3": "GGY",
+  "en": "Guernsey",
+  "hu": "Guernsey"
+ },
+ "GH": {
+  "alpha3": "GHA",
+  "en": "Ghana",
+  "hu": "Ghána"
+ },
+ "GI": {
+  "alpha3": "GIB",
+  "en": "Gibraltar",
+  "hu": "Gibraltár"
+ },
+ "GL": {
+  "alpha3": "GRL",
+  "en": "Greenland",
+  "hu": "Grönland"
+ },
+ "GM": {
+  "alpha3": "GMB",
+  "en": "Gambia",
+  "hu": "Gambia"
+ },
+ "GN": {
+  "alpha3": "GIN",
+  "en": "Guinea",
+  "hu": "Guinea"
+ },
+ "GP": {
+  "alpha3": "GLP",
+  "en": "Guadeloupe",
+  "hu": "Guadeloupe"
+ },
+ "GQ": {
+  "alpha3": "GNQ",
+  "en": "Equatorial Guinea",
+  "hu": "Egyenlítői-Guinea"
+ },
+ "GR": {
+  "alpha3": "GRC",
+  "en": "Greece",
+  "hu": "Görögország"
+ },
+ "GS": {
+  "alpha3": "SGS",
+  "en": "South Georgia and the South Sandwich Islands",
+  "hu": "Déli-Georgia és Déli-Sandwich-szigetek"
+ },
+ "GT": {
+  "alpha3": "GTM",
+  "en": "Guatemala",
+  "hu": "Guatemala"
+ },
+ "GU": {
+  "alpha3": "GUM",
+  "en": "Guam",
+  "hu": "Guam"
+ },
+ "GW": {
+  "alpha3": "GNB",
+  "en": "Guinea-Bissau",
+  "hu": "Bissau-Guinea"
+ },
+ "GY": {
+  "alpha3": "GUY",
+  "en": "Guyana",
+  "hu": "Guyana"
+ },
+ "HK": {
+  "alpha3": "HKG",
+  "en": "Hong Kong",
+  "hu": "Hongkong KKT"
+ },
+ "HM": {
+  "alpha3": "HMD",
+  "en": "Heard Island and McDonald Islands",
+  "hu": "Heard-sziget és McDonald-szigetek"
+ },
+ "HN": {
+  "alpha3": "HND",
+  "en": "Honduras",
+  "hu": "Honduras"
+ },
+ "HR": {
+  "alpha3": "HRV",
+  "en": "Croatia",
+  "hu": "Horvátország"
+ },
+ "HT": {
+  "alpha3": "HTI",
+  "en": "Haiti",
+  "hu": "Haiti"
+ },
+ "HU": {
+  "alpha3": "HUN",
+  "en": "Hungary",
+  "hu": "Magyarország"
+ },
+ "IC": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Kanári-szigetek"
+ },
+ "ID": {
+  "alpha3": "IDN",
+  "en": "Indonesia",
+  "hu": "Indonézia"
+ },
+ "IE": {
+  "alpha3": "IRL",
+  "en": "Ireland",
+  "hu": "Írország"
+ },
+ "IL": {
+  "alpha3": "ISR",
+  "en": "Israel",
+  "hu": "Izrael"
+ },
+ "IM": {
+  "alpha3": "IMN",
+  "en": "Isle of Man",
+  "hu": "Man-sziget"
+ },
+ "IN": {
+  "alpha3": "IND",
+  "en": "India",
+  "hu": "India"
+ },
+ "IO": {
+  "alpha3": "IOT",
+  "en": "British Indian Ocean Territory",
+  "hu": "Brit Indiai-óceáni Terület"
+ },
+ "IQ": {
+  "alpha3": "IRQ",
+  "en": "Iraq",
+  "hu": "Irak"
+ },
+ "IR": {
+  "alpha3": "IRN",
+  "en": "Iran, Islamic Republic of",
+  "hu": "Irán"
+ },
+ "IS": {
+  "alpha3": "ISL",
+  "en": "Iceland",
+  "hu": "Izland"
+ },
+ "IT": {
+  "alpha3": "ITA",
+  "en": "Italy",
+  "hu": "Olaszország"
+ },
+ "JE": {
+  "alpha3": "JEY",
+  "en": "Jersey",
+  "hu": "Jersey"
+ },
+ "JM": {
+  "alpha3": "JAM",
+  "en": "Jamaica",
+  "hu": "Jamaica"
+ },
+ "JO": {
+  "alpha3": "JOR",
+  "en": "Jordan",
+  "hu": "Jordánia"
+ },
+ "JP": {
+  "alpha3": "JPN",
+  "en": "Japan",
+  "hu": "Japán"
+ },
+ "KE": {
+  "alpha3": "KEN",
+  "en": "Kenya",
+  "hu": "Kenya"
+ },
+ "KG": {
+  "alpha3": "KGZ",
+  "en": "Kyrgyzstan",
+  "hu": "Kirgizisztán"
+ },
+ "KH": {
+  "alpha3": "KHM",
+  "en": "Cambodia",
+  "hu": "Kambodzsa"
+ },
+ "KI": {
+  "alpha3": "KIR",
+  "en": "Kiribati",
+  "hu": "Kiribati"
+ },
+ "KM": {
+  "alpha3": "COM",
+  "en": "Comoros",
+  "hu": "Comore-szigetek"
+ },
+ "KN": {
+  "alpha3": "KNA",
+  "en": "Saint Kitts and Nevis",
+  "hu": "Saint Kitts és Nevis"
+ },
+ "KP": {
+  "alpha3": "PRK",
+  "en": "Korea, Democratic People's Republic of",
+  "hu": "Észak-Korea"
+ },
+ "KR": {
+  "alpha3": "KOR",
+  "en": "Korea, Republic of",
+  "hu": "Dél-Korea"
+ },
+ "KW": {
+  "alpha3": "KWT",
+  "en": "Kuwait",
+  "hu": "Kuvait"
+ },
+ "KY": {
+  "alpha3": "CYM",
+  "en": "Cayman Islands",
+  "hu": "Kajmán-szigetek"
+ },
+ "KZ": {
+  "alpha3": "KAZ",
+  "en": "Kazakhstan",
+  "hu": "Kazahsztán"
+ },
+ "LA": {
+  "alpha3": "LAO",
+  "en": "Lao People's Democratic Republic",
+  "hu": "Laosz"
+ },
+ "LB": {
+  "alpha3": "LBN",
+  "en": "Lebanon",
+  "hu": "Libanon"
+ },
+ "LC": {
+  "alpha3": "LCA",
+  "en": "Saint Lucia",
+  "hu": "Saint Lucia"
+ },
+ "LI": {
+  "alpha3": "LIE",
+  "en": "Liechtenstein",
+  "hu": "Liechtenstein"
+ },
+ "LK": {
+  "alpha3": "LKA",
+  "en": "Sri Lanka",
+  "hu": "Srí Lanka"
+ },
+ "LR": {
+  "alpha3": "LBR",
+  "en": "Liberia",
+  "hu": "Libéria"
+ },
+ "LS": {
+  "alpha3": "LSO",
+  "en": "Lesotho",
+  "hu": "Lesotho"
+ },
+ "LT": {
+  "alpha3": "LTU",
+  "en": "Lithuania",
+  "hu": "Litvánia"
+ },
+ "LU": {
+  "alpha3": "LUX",
+  "en": "Luxembourg",
+  "hu": "Luxemburg"
+ },
+ "LV": {
+  "alpha3": "LVA",
+  "en": "Latvia",
+  "hu": "Lettország"
+ },
+ "LY": {
+  "alpha3": "LBY",
+  "en": "Libya",
+  "hu": "Líbia"
+ },
+ "MA": {
+  "alpha3": "MAR",
+  "en": "Morocco",
+  "hu": "Marokkó"
+ },
+ "MC": {
+  "alpha3": "MCO",
+  "en": "Monaco",
+  "hu": "Monaco"
+ },
+ "MD": {
+  "alpha3": "MDA",
+  "en": "Moldova, Republic of",
+  "hu": "Moldova"
+ },
+ "ME": {
+  "alpha3": "MNE",
+  "en": "Montenegro",
+  "hu": "Montenegró"
+ },
+ "MF": {
+  "alpha3": "MAF",
+  "en": "Saint Martin (French part)",
+  "hu": "Saint Martin"
+ },
+ "MG": {
+  "alpha3": "MDG",
+  "en": "Madagascar",
+  "hu": "Madagaszkár"
+ },
+ "MH": {
+  "alpha3": "MHL",
+  "en": "Marshall Islands",
+  "hu": "Marshall-szigetek"
+ },
+ "MK": {
+  "alpha3": "MKD",
+  "en": "North Macedonia",
+  "hu": "Észak-Macedónia"
+ },
+ "ML": {
+  "alpha3": "MLI",
+  "en": "Mali",
+  "hu": "Mali"
+ },
+ "MM": {
+  "alpha3": "MMR",
+  "en": "Myanmar",
+  "hu": "Mianmar"
+ },
+ "MN": {
+  "alpha3": "MNG",
+  "en": "Mongolia",
+  "hu": "Mongólia"
+ },
+ "MO": {
+  "alpha3": "MAC",
+  "en": "Macao",
+  "hu": "Makaó KKT"
+ },
+ "MP": {
+  "alpha3": "MNP",
+  "en": "Northern Mariana Islands",
+  "hu": "Északi Mariana-szigetek"
+ },
+ "MQ": {
+  "alpha3": "MTQ",
+  "en": "Martinique",
+  "hu": "Martinique"
+ },
+ "MR": {
+  "alpha3": "MRT",
+  "en": "Mauritania",
+  "hu": "Mauritánia"
+ },
+ "MS": {
+  "alpha3": "MSR",
+  "en": "Montserrat",
+  "hu": "Montserrat"
+ },
+ "MT": {
+  "alpha3": "MLT",
+  "en": "Malta",
+  "hu": "Málta"
+ },
+ "MU": {
+  "alpha3": "MUS",
+  "en": "Mauritius",
+  "hu": "Mauritius"
+ },
+ "MV": {
+  "alpha3": "MDV",
+  "en": "Maldives",
+  "hu": "Maldív-szigetek"
+ },
+ "MW": {
+  "alpha3": "MWI",
+  "en": "Malawi",
+  "hu": "Malawi"
+ },
+ "MX": {
+  "alpha3": "MEX",
+  "en": "Mexico",
+  "hu": "Mexikó"
+ },
+ "MY": {
+  "alpha3": "MYS",
+  "en": "Malaysia",
+  "hu": "Malajzia"
+ },
+ "MZ": {
+  "alpha3": "MOZ",
+  "en": "Mozambique",
+  "hu": "Mozambik"
+ },
+ "NA": {
+  "alpha3": "NAM",
+  "en": "Namibia",
+  "hu": "Namíbia"
+ },
+ "NC": {
+  "alpha3": "NCL",
+  "en": "New Caledonia",
+  "hu": "Új-Kaledónia"
+ },
+ "NE": {
+  "alpha3": "NER",
+  "en": "Niger",
+  "hu": "Niger"
+ },
+ "NF": {
+  "alpha3": "NFK",
+  "en": "Norfolk Island",
+  "hu": "Norfolk-sziget"
+ },
+ "NG": {
+  "alpha3": "NGA",
+  "en": "Nigeria",
+  "hu": "Nigéria"
+ },
+ "NI": {
+  "alpha3": "NIC",
+  "en": "Nicaragua",
+  "hu": "Nicaragua"
+ },
+ "NL": {
+  "alpha3": "NLD",
+  "en": "Netherlands",
+  "hu": "Hollandia"
+ },
+ "NO": {
+  "alpha3": "NOR",
+  "en": "Norway",
+  "hu": "Norvégia"
+ },
+ "NP": {
+  "alpha3": "NPL",
+  "en": "Nepal",
+  "hu": "Nepál"
+ },
+ "NR": {
+  "alpha3": "NRU",
+  "en": "Nauru",
+  "hu": "Nauru"
+ },
+ "NU": {
+  "alpha3": "NIU",
+  "en": "Niue",
+  "hu": "Niue"
+ },
+ "NZ": {
+  "alpha3": "NZL",
+  "en": "New Zealand",
+  "hu": "Új-Zéland"
+ },
+ "OM": {
+  "alpha3": "OMN",
+  "en": "Oman",
+  "hu": "Omán"
+ },
+ "PA": {
+  "alpha3": "PAN",
+  "en": "Panama",
+  "hu": "Panama"
+ },
+ "PE": {
+  "alpha3": "PER",
+  "en": "Peru",
+  "hu": "Peru"
+ },
+ "PF": {
+  "alpha3": "PYF",
+  "en": "French Polynesia",
+  "hu": "Francia Polinézia"
+ },
+ "PG": {
+  "alpha3": "PNG",
+  "en": "Papua New Guinea",
+  "hu": "Pápua Új-Guinea"
+ },
+ "PH": {
+  "alpha3": "PHL",
+  "en": "Philippines",
+  "hu": "Fülöp-szigetek"
+ },
+ "PK": {
+  "alpha3": "PAK",
+  "en": "Pakistan",
+  "hu": "Pakisztán"
+ },
+ "PL": {
+  "alpha3": "POL",
+  "en": "Poland",
+  "hu": "Lengyelország"
+ },
+ "PM": {
+  "alpha3": "SPM",
+  "en": "Saint Pierre and Miquelon",
+  "hu": "Saint-Pierre és Miquelon"
+ },
+ "PN": {
+  "alpha3": "PCN",
+  "en": "Pitcairn",
+  "hu": "Pitcairn-szigetek"
+ },
+ "PR": {
+  "alpha3": "PRI",
+  "en": "Puerto Rico",
+  "hu": "Puerto Rico"
+ },
+ "PS": {
+  "alpha3": "PSE",
+  "en": "Palestine, State of",
+  "hu": "Palesztin Autonómia"
+ },
+ "PT": {
+  "alpha3": "PRT",
+  "en": "Portugal",
+  "hu": "Portugália"
+ },
+ "PW": {
+  "alpha3": "PLW",
+  "en": "Palau",
+  "hu": "Palau"
+ },
+ "PY": {
+  "alpha3": "PRY",
+  "en": "Paraguay",
+  "hu": "Paraguay"
+ },
+ "QA": {
+  "alpha3": "QAT",
+  "en": "Qatar",
+  "hu": "Katar"
+ },
+ "QO": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Külső-Óceánia"
+ },
+ "RE": {
+  "alpha3": "REU",
+  "en": "Réunion",
+  "hu": "Réunion"
+ },
+ "RO": {
+  "alpha3": "ROU",
+  "en": "Romania",
+  "hu": "Románia"
+ },
+ "RS": {
+  "alpha3": "SRB",
+  "en": "Serbia",
+  "hu": "Szerbia"
+ },
+ "RU": {
+  "alpha3": "RUS",
+  "en": "Russian Federation",
+  "hu": "Oroszország"
+ },
+ "RW": {
+  "alpha3": "RWA",
+  "en": "Rwanda",
+  "hu": "Ruanda"
+ },
+ "SA": {
+  "alpha3": "SAU",
+  "en": "Saudi Arabia",
+  "hu": "Szaúd-Arábia"
+ },
+ "SB": {
+  "alpha3": "SLB",
+  "en": "Solomon Islands",
+  "hu": "Salamon-szigetek"
+ },
+ "SC": {
+  "alpha3": "SYC",
+  "en": "Seychelles",
+  "hu": "Seychelle-szigetek"
+ },
+ "SD": {
+  "alpha3": "SDN",
+  "en": "Sudan",
+  "hu": "Szudán"
+ },
+ "SE": {
+  "alpha3": "SWE",
+  "en": "Sweden",
+  "hu": "Svédország"
+ },
+ "SG": {
+  "alpha3": "SGP",
+  "en": "Singapore",
+  "hu": "Szingapúr"
+ },
+ "SH": {
+  "alpha3": "SHN",
+  "en": "Saint Helena, Ascension and Tristan da Cunha",
+  "hu": "Szent Ilona"
+ },
+ "SI": {
+  "alpha3": "SVN",
+  "en": "Slovenia",
+  "hu": "Szlovénia"
+ },
+ "SJ": {
+  "alpha3": "SJM",
+  "en": "Svalbard and Jan Mayen",
+  "hu": "Svalbard és Jan Mayen"
+ },
+ "SK": {
+  "alpha3": "SVK",
+  "en": "Slovakia",
+  "hu": "Szlovákia"
+ },
+ "SL": {
+  "alpha3": "SLE",
+  "en": "Sierra Leone",
+  "hu": "Sierra Leone"
+ },
+ "SM": {
+  "alpha3": "SMR",
+  "en": "San Marino",
+  "hu": "San Marino"
+ },
+ "SN": {
+  "alpha3": "SEN",
+  "en": "Senegal",
+  "hu": "Szenegál"
+ },
+ "SO": {
+  "alpha3": "SOM",
+  "en": "Somalia",
+  "hu": "Szomália"
+ },
+ "SR": {
+  "alpha3": "SUR",
+  "en": "Suriname",
+  "hu": "Suriname"
+ },
+ "SS": {
+  "alpha3": "SSD",
+  "en": "South Sudan",
+  "hu": "Dél-Szudán"
+ },
+ "ST": {
+  "alpha3": "STP",
+  "en": "Sao Tome and Principe",
+  "hu": "São Tomé és Príncipe"
+ },
+ "SV": {
+  "alpha3": "SLV",
+  "en": "El Salvador",
+  "hu": "Salvador"
+ },
+ "SX": {
+  "alpha3": "SXM",
+  "en": "Sint Maarten (Dutch part)",
+  "hu": "Sint Maarten"
+ },
+ "SY": {
+  "alpha3": "SYR",
+  "en": "Syrian Arab Republic",
+  "hu": "Szíria"
+ },
+ "SZ": {
+  "alpha3": "SWZ",
+  "en": "Eswatini",
+  "hu": "Szváziföld"
+ },
+ "TA": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Tristan da Cunha"
+ },
+ "TC": {
+  "alpha3": "TCA",
+  "en": "Turks and Caicos Islands",
+  "hu": "Turks- és Caicos-szigetek"
+ },
+ "TD": {
+  "alpha3": "TCD",
+  "en": "Chad",
+  "hu": "Csád"
+ },
+ "TF": {
+  "alpha3": "ATF",
+  "en": "French Southern Territories",
+  "hu": "Francia Déli Területek"
+ },
+ "TG": {
+  "alpha3": "TGO",
+  "en": "Togo",
+  "hu": "Togo"
+ },
+ "TH": {
+  "alpha3": "THA",
+  "en": "Thailand",
+  "hu": "Thaiföld"
+ },
+ "TJ": {
+  "alpha3": "TJK",
+  "en": "Tajikistan",
+  "hu": "Tádzsikisztán"
+ },
+ "TK": {
+  "alpha3": "TKL",
+  "en": "Tokelau",
+  "hu": "Tokelau"
+ },
+ "TL": {
+  "alpha3": "TLS",
+  "en": "Timor-Leste",
+  "hu": "Kelet-Timor"
+ },
+ "TM": {
+  "alpha3": "TKM",
+  "en": "Turkmenistan",
+  "hu": "Türkmenisztán"
+ },
+ "TN": {
+  "alpha3": "TUN",
+  "en": "Tunisia",
+  "hu": "Tunézia"
+ },
+ "TO": {
+  "alpha3": "TON",
+  "en": "Tonga",
+  "hu": "Tonga"
+ },
+ "TR": {
+  "alpha3": "TUR",
+  "en": "Türkiye",
+  "hu": "Törökország"
+ },
+ "TT": {
+  "alpha3": "TTO",
+  "en": "Trinidad and Tobago",
+  "hu": "Trinidad és Tobago"
+ },
+ "TV": {
+  "alpha3": "TUV",
+  "en": "Tuvalu",
+  "hu": "Tuvalu"
+ },
+ "TW": {
+  "alpha3": "TWN",
+  "en": "Taiwan, Province of China",
+  "hu": "Tajvan"
+ },
+ "TZ": {
+  "alpha3": "TZA",
+  "en": "Tanzania, United Republic of",
+  "hu": "Tanzánia"
+ },
+ "UA": {
+  "alpha3": "UKR",
+  "en": "Ukraine",
+  "hu": "Ukrajna"
+ },
+ "UG": {
+  "alpha3": "UGA",
+  "en": "Uganda",
+  "hu": "Uganda"
+ },
+ "UM": {
+  "alpha3": "UMI",
+  "en": "United States Minor Outlying Islands",
+  "hu": "Az USA lakatlan külbirtokai"
+ },
+ "UN": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Egyesült Nemzetek Szervezete"
+ },
+ "US": {
+  "alpha3": "USA",
+  "en": "United States",
+  "hu": "Egyesült Államok"
+ },
+ "UY": {
+  "alpha3": "URY",
+  "en": "Uruguay",
+  "hu": "Uruguay"
+ },
+ "UZ": {
+  "alpha3": "UZB",
+  "en": "Uzbekistan",
+  "hu": "Üzbegisztán"
+ },
+ "VA": {
+  "alpha3": "VAT",
+  "en": "Holy See (Vatican City State)",
+  "hu": "Vatikán"
+ },
+ "VC": {
+  "alpha3": "VCT",
+  "en": "Saint Vincent and the Grenadines",
+  "hu": "Saint Vincent és a Grenadine-szigetek"
+ },
+ "VE": {
+  "alpha3": "VEN",
+  "en": "Venezuela, Bolivarian Republic of",
+  "hu": "Venezuela"
+ },
+ "VG": {
+  "alpha3": "VGB",
+  "en": "Virgin Islands, British",
+  "hu": "Brit Virgin-szigetek"
+ },
+ "VI": {
+  "alpha3": "VIR",
+  "en": "Virgin Islands, U.S.",
+  "hu": "Amerikai Virgin-szigetek"
+ },
+ "VN": {
+  "alpha3": "VNM",
+  "en": "Viet Nam",
+  "hu": "Vietnám"
+ },
+ "VU": {
+  "alpha3": "VUT",
+  "en": "Vanuatu",
+  "hu": "Vanuatu"
+ },
+ "WF": {
+  "alpha3": "WLF",
+  "en": "Wallis and Futuna",
+  "hu": "Wallis és Futuna"
+ },
+ "WS": {
+  "alpha3": "WSM",
+  "en": "Samoa",
+  "hu": "Szamoa"
+ },
+ "XA": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Pszeudo-nyelvjárások"
+ },
+ "XB": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Pszeudo-kétirányú"
+ },
+ "XK": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Koszovó"
+ },
+ "YE": {
+  "alpha3": "YEM",
+  "en": "Yemen",
+  "hu": "Jemen"
+ },
+ "YT": {
+  "alpha3": "MYT",
+  "en": "Mayotte",
+  "hu": "Mayotte"
+ },
+ "ZA": {
+  "alpha3": "ZAF",
+  "en": "South Africa",
+  "hu": "Dél-afrikai Köztársaság"
+ },
+ "ZM": {
+  "alpha3": "ZMB",
+  "en": "Zambia",
+  "hu": "Zambia"
+ },
+ "ZW": {
+  "alpha3": "ZWE",
+  "en": "Zimbabwe",
+  "hu": "Zimbabwe"
+ },
+ "ZZ": {
+  "alpha3": null,
+  "en": null,
+  "hu": "Ismeretlen körzet"
+ }
+}
