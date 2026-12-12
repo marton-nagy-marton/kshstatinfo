@@ -24,32 +24,17 @@ write inventory files). Offline examples were verified against the bundled
 ## Installation
 
 Requires Python ≥ 3.10. [uv](https://docs.astral.sh/uv/) is the convenient
-route for the source zip; the wheel/sdist install with plain `pip` too.
+route. Use from a fork of the repository or:
 
 ```bash
-# From the shipped zip (or a checkout of this directory):
-unzip kshstatinfo.zip
-cd kshstatinfo
-uv sync            # creates .venv and installs the package (editable)
-uv run python      # or: source .venv/bin/activate
-```
-
-The zip contains the full source tree (`pyproject.toml`, `uv.lock`,
-`README.md`, `src/kshstatinfo/`, `tests/`, `scripts/`) plus the built wheel
-and sdist under `dist/`. Or install the wheel/sdist from `dist/` into any
-environment:
-
-```bash
-uv pip install dist/kshstatinfo-py3-none-any.whl
-# or
-pip install dist/kshstatinfo.tar.gz
+uv add kshstatinfo
 ```
 
 **Offline** — check what you imported:
 
 ```python
 from kshstatinfo import __version__
-__version__          # '0.8.1'
+__version__
 ```
 
 ## Quickstart
@@ -1718,7 +1703,7 @@ script, never by a guessed code.
 - **`print_type=2`** (.xlsx) appends methodology footnote rows;
   `print_type=0` (CSV, default) does not.
 
-## Changelog
+## Changelog (versions prior to 0.8.1 are not released to pypi)
 
 ### 0.8.1 (2026-12-12)
 
