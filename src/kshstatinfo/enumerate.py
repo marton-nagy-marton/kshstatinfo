@@ -1325,6 +1325,31 @@ def _cross_family_parent(code, index, ordered, member_set, tops):
     chain), districts (T46_...CC under county T03_CC).
     """
     total = _total_code(tops)
+    # KN (CN) product tree (KA0100/KA0110/KA0120/KA0130 'Termék
+    # (KN 1-8. poz. szerint)', live search view 2026-12-12: 20,128
+    # options): K132_ sections are top-level beside the TOTAL;
+    # K921_ chapters (2 digits) nest under the preceding section,
+    # 4/6-digit headings under their digit prefix, and 8-digit CN8
+    # codes — which carry a supplementary-unit suffix (PCE, KGM,
+    # MTK, ...) — under their 6-digit parent. Without this rule
+    # reconstruction failed and the expansion walk silently
+    # returned only the 23 top-level sections.
+    if re.fullmatch(r"K921_\d{2}", code):
+        return _nearest_preceding(
+            index, ordered,
+            lambda c, _n: bool(re.fullmatch(r"K132_\d{2}", c)))
+    m = re.fullmatch(r"K921_(\d{2})\d{2}", code)
+    if m:
+        parent = f"K921_{m.group(1)}"
+        return parent if parent in member_set else None
+    m = re.fullmatch(r"K921_(\d{4})\d{2}", code)
+    if m:
+        parent = f"K921_{m.group(1)}"
+        return parent if parent in member_set else None
+    m = re.fullmatch(r"K921_(\d{6})\d{2}[A-Z]{3}", code)
+    if m:
+        parent = f"K921_{m.group(1)}"
+        return parent if parent in member_set else None
     m = re.fullmatch(r"K43_\d", code)
     if m:
         return total

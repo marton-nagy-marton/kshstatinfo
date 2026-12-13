@@ -11,8 +11,8 @@ running a saved query (`.ssq` file) in the background. This package keeps the
 site's cube and member codes in bundled inventories, resolves your query by
 code **or** by name, validates it **before** any request, and downloads the
 result. The bundled inventories cover the full catalog as swept and repaired
-on 2026-12-11: **1,052 cubes** across 99 themes and **643,774 member rows**
-(71,229 top-level + 572,545 expanded). 117 cube codes carry an underscore
+on 2026-12-11: **1,052 cubes** across 99 themes and **721,463 member rows**
+(71,229 top-level + 650,234 expanded). 117 cube codes carry an underscore
 suffix (`_W`, `_G`, `_T`, e.g. `FE0A01_W`); the bare truncated code is a
 different, non-public cube that returns the "nincs engedélyezve" denial page.
 
@@ -502,7 +502,7 @@ contain codes no longer in the cube inventory.
 from kshstatinfo import inventory_status
 
 status = inventory_status()
-status["cubes"], status["members"], status["themes"]   # (1052, 643774, 99)
+status["cubes"], status["members"], status["themes"]   # (1052, 721463, 99)
 len(status["never_checked"]), status["failing"]        # (1052, [])
 ```
 
@@ -1589,8 +1589,8 @@ Bundled under `src/kshstatinfo/data/` and loaded via `importlib.resources`
 
 - `cubes.csv` — full catalog: 1,052 cubes, 99 themes
   (`theme_code`, `theme_name`, `cube_code`, `cube_title`).
-- `members.csv` — full repaired member inventory: 643,774 rows
-  (71,229 top-level + 572,545 expanded) across all 1,052 cubes
+- `members.csv` — full repaired member inventory: 721,463 rows
+  (71,229 top-level + 650,234 expanded) across all 1,052 cubes
   (`cube_code`, `dimension_name`, `dimension_code`, `member_code`,
   `member_name`, `parent_code`, `depth`; `dimension_code` is blank — the
   site exposes no dimension codes). Files written before the
@@ -1704,6 +1704,23 @@ script, never by a guessed code.
   `print_type=0` (CSV, default) does not.
 
 ## Changelog (versions prior to 0.8.1 are not released to pypi)
+
+### 0.8.2 (2026-12-12)
+
+- **KN (CN) product tree enumerated:** the search-view rulebook now
+  reconstructs the `K132_` section / `K921_` chapter-heading-CN8 tree
+  of the foreign-trade cubes KA0100/KA0110/KA0120/KA0130
+  (`Termék (KN 1-8. poz. szerint)`). Previously reconstruction failed
+  and the expansion walk silently returned only the 23 top-level
+  sections, so the bundled inventory missed the entire KN2–KN8
+  breakdown. Bundled `members.csv` now carries the full trees
+  (KA0130/KA0120: 20,128 members each; KA0110: 18,016; KA0100:
+  19,509; inventory total 721,463 rows).
+- **Print-export parse fix:** multi-level column queries (e.g. flow x
+  indicator) carry extra column-header rows in the export; the parser
+  now detects the header row instead of assuming a fixed offset,
+  which previously died with a pandas `ParserError`
+  ("Expected 3 fields in line 9, saw 5").
 
 ### 0.8.1 (2026-12-12)
 

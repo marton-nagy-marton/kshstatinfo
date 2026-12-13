@@ -22,6 +22,8 @@ in the workspace):
   ``errorMessage``, and bytes parsed with BeautifulSoup so the page's
   own charset is honoured.
 """
+import csv
+import io
 import re
 import time
 from datetime import datetime
@@ -209,18 +211,123 @@ def _check_result_page(html_content):
     return None
 
 
+def _frame_from_export_rows(rows):
+    """Build a DataFrame from raw Print-export rows.
+
+    Export layout: title, subtitle, blank, ``(fixed dimensions)``,
+    blank, then one header row per column level, then the
+    row-dimension/value header row, then data. The number of
+    column-header rows grows with the number of column levels, so
+    a fixed ``skiprows=6`` misreads multi-level column queries
+    (live KA0130 flow x indicator export, 2026-12-12: pandas
+    "Expected 3 fields in line 9, saw 5"). Detect the header row
+    instead: the first row at/after the metadata block with the
+    export's full width and a non-empty first field (column-level
+    header rows leave the row-dimension fields blank).
+    """
+    rows = [list(r) for r in rows]
+    width = max((len(r) for r in rows), default=0)
+    if width == 0:
+        raise ScrapingError("Print export contains no rows")
+
+    def _text(v):
+        if v is None:
+            return ""
+        s = str(v)
+        return "" if s == "nan" else s
+
+    header_at = None
+    for start in (5, 0):
+        for i in range(start, len(rows)):
+            if len(rows[i]) == width and _text(rows[i][0]).strip():
+                header_at = i
+                break
+        if header_at is not None:
+            break
+    if header_at is None:
+        raise ScrapingError(
+            "Print export header row not found "
+            f"(width={width}, rows={len(rows)})")
+    columns = [
+        _text(v) if _text(v).strip() else f"Unnamed: {j}"
+        for j, v in enumerate(rows[header_at])
+    ]
+    # Mangle duplicate header names like read_csv did (name,
+    # name.1, ...): exports repeat names when two column-level
+    # combinations share a label (live KDA32_W, 2026-12-12).
+    seen = {}
+    mangled = []
+    for col in columns:
+        n = seen.get(col, 0)
+        seen[col] = n + 1
+        mangled.append(col if n == 0 else f"{col}.{n}")
+    data = []
+    for r in rows[header_at + 1:]:
+        padded = [_text(v) for v in r] + [""] * (width - len(r))
+        data.append(padded[:width])
+    df = pd.DataFrame(data, columns=mangled)
+    # Mimic read_csv type inference for value columns: convert a
+    # column to numeric when every non-empty cell parses. Iterate
+    # by position — duplicate names are mangled above, but
+    # positional access stays correct regardless.
+    for j in range(df.shape[1]):
+        series = df.iloc[:, j]
+        numeric = _numeric_column(series)
+        if numeric is not None:
+            df.isetitem(j, numeric)
+        else:
+            df.isetitem(j, series.where(series != "",
+                                        other=float("nan")))
+    return df
+
+
+def _numeric_column(series):
+    """Numeric version of an export column, or None if not numeric.
+
+    Hungarian exports write decimals with a comma (``108,5``) and may
+    group thousands with spaces or dots (``1 234 567,89`` /
+    ``1.234.567,89``); plain ``pd.to_numeric`` leaves those as strings
+    (live KE1013 price indices, 2026-12-12). A column converts only
+    when every non-empty cell matches the numeric pattern, so member
+    names containing commas are never mangled.
+    """
+    non_empty = series[series != ""]
+    if not len(non_empty):
+        return None
+    pattern = r"-?\d[\d \u00a0.]*(,\d+)?|-?\d+(\.\d+)?"
+    if not non_empty.str.fullmatch(pattern).all():
+        return None
+    cleaned = (series.str.replace("[ \u00a0]", "", regex=True)
+               .str.replace(r"\.(?=\d{3}(,|$))", "", regex=True)
+               .str.replace(",", ".", regex=False))
+    numeric = pd.to_numeric(cleaned.where(series != ""), errors="coerce")
+    if numeric[series != ""].isna().any():
+        return None
+    return numeric
+
+
+def _read_print_csv(content):
+    text = content.decode("cp1250")
+    rows = list(csv.reader(io.StringIO(text), delimiter=";"))
+    return _frame_from_export_rows(rows)
+
+
 def _read_print_impl(content, content_type=None):
     """Auto-detect the Print export format and parse it to a DataFrame.
 
-    OLE .xls -> xlrd, ZIP .xlsx -> openpyxl, CSV (live ``type=0``) ->
-    ``read_csv(sep=';', cp1250, skiprows=6)``, HTML -> ``read_html``.
+    OLE .xls -> xlrd, ZIP .xlsx -> openpyxl, CSV (live ``type=0``,
+    ``;``-separated cp1250), HTML -> ``read_html``. The header row
+    is detected, not assumed at a fixed offset (see
+    :func:`_frame_from_export_rows`).
     """
     if content[:4] == b"\xD0\xCF\x11\xE0":
-        return pd.read_excel(BytesIO(content), sheet_name=0, skiprows=6, engine="xlrd")
+        raw = pd.read_excel(BytesIO(content), sheet_name=0, header=None,
+                            engine="xlrd")
+        return _frame_from_export_rows(raw.values.tolist())
     if content[:2] == b"PK":
-        return pd.read_excel(
-            BytesIO(content), sheet_name=0, skiprows=6, engine="openpyxl"
-        )
+        raw = pd.read_excel(BytesIO(content), sheet_name=0, header=None,
+                            engine="openpyxl")
+        return _frame_from_export_rows(raw.values.tolist())
     # FIX 7: CSV export (type=0 on the live site). Detect by Content-Type
     # text/plain, or by sniffing: decodable cp1250 text whose first lines
     # are ';'-separated.
@@ -230,15 +337,13 @@ def _read_print_impl(content, content_type=None):
             "Print endpoint returned HTML, not a spreadsheet. "
             f"First 500 bytes: {content[:500]!r}")
     if ctype.startswith("text/"):
-        return pd.read_csv(
-            BytesIO(content), sep=";", encoding="cp1250", skiprows=6, header=0
-        )
+        return _read_print_csv(content)
     stripped = content.lstrip()[:200].lower()
     if stripped.startswith(b"<html") or stripped.startswith(b"<table") or b"<html" in content[:2000].lower():
         try:
-            tables = pd.read_html(BytesIO(content), header=6)
+            tables = pd.read_html(BytesIO(content), header=None)
             if tables:
-                return tables[0]
+                return _frame_from_export_rows(tables[0].values.tolist())
         except Exception:
             pass
         raise ScrapingError(
@@ -250,9 +355,7 @@ def _read_print_impl(content, content_type=None):
         first_lines = [ln for ln in sample.splitlines() if ln.strip()][:10]
         # Title/subtitle lines carry no ';'; the header line (row 7) does.
         if first_lines and sum(";" in ln for ln in first_lines) >= 2:
-            return pd.read_csv(
-                BytesIO(content), sep=";", encoding="cp1250", skiprows=6, header=0
-            )
+            return _read_print_csv(content)
     except UnicodeDecodeError:
         pass
     raise ScrapingError(
@@ -299,6 +402,28 @@ def build_ssq(code, column, row):
 
 def scrape(code, column, row, base=BASE, timeout=120, session=None,
            print_type=0, retries=2):
+    """scrape with bounded whole-flow retry (see _scrape_once).
+
+    The haViewer step intermittently returns a page without the
+    upload form (session state lost upstream; observed repeatedly
+    live 2026-12-12) — every individual request succeeds, so
+    per-request retries cannot recover. Retry the whole flow up
+    to ``retries`` times on that specific failure.
+    """
+    for attempt in range(retries + 1):
+        try:
+            return _scrape_once(code, column, row, base=base,
+                                timeout=timeout, session=session,
+                                print_type=print_type, retries=retries)
+        except ScrapingError as exc:
+            if ("Upload form" not in str(exc)
+                    or attempt >= retries):
+                raise
+            time.sleep(10 * (attempt + 1))
+
+
+def _scrape_once(code, column, row, base=BASE, timeout=120, session=None,
+                 print_type=0, retries=2):
     """Run the full Statinfo query flow and return the parsed DataFrame.
 
     ``column`` / ``row`` are already-resolved MDX axis specs (str or

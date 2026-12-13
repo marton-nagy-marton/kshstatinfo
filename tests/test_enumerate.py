@@ -853,6 +853,34 @@ def test_reconstruct_cross_family_rules():
     assert parents["0583_01=="] == "0693_A"
 
 
+def test_reconstruct_kn_product_tree():
+    # KN (CN) product dimension (KA0130 'Termék (KN 1-8. poz.
+    # szerint)'): TOTAL + K132_ sections are top-level; K921_
+    # chapters nest under the preceding section, then 4/6-digit
+    # headings by prefix, then 8-digit CN8 codes carrying a
+    # supplementary-unit suffix (PCE/KGM/...) under their 6-digit
+    # parent. Live search view 2026-12-12: 20,128 options.
+    rows = reconstruct_tree(
+        [("K921A01_TOTAL", "Mindösszesen Termék (KN 1-8. poz. szerint)"),
+         ("K132_01", "I. Élő állatok, állati termékek (01-05)"),
+         ("K921_01", "01 Élő állatok"),
+         ("K921_0101", "0101 Ló, szamár"),
+         ("K921_010110", "010110 Fajtiszta tenyészló és szamár"),
+         ("K921_01011010PCE", "01011010 (PCE) Fajtatiszta tenyészló"),
+         ("K921_02", "02 Hús"),
+         ("K132_02", "II. Növényi termékek (06-14)"),
+         ("K921_06", "06 Élő fa")],
+        ["K921A01_TOTAL", "K132_01", "K132_02"],
+        "Termék (KN 1-8. poz. szerint)")
+    parents = _parents(rows)
+    assert parents["K921_01"] == ("K132_01", "1")
+    assert parents["K921_0101"] == ("K921_01", "2")
+    assert parents["K921_010110"] == ("K921_0101", "3")
+    assert parents["K921_01011010PCE"] == ("K921_010110", "4")
+    assert parents["K921_02"] == ("K132_01", "1")
+    assert parents["K921_06"] == ("K132_02", "1")
+
+
 def test_reconstruct_tree_malformed_input():
     from kshstatinfo import reconstruct_tree
     from kshstatinfo.errors import ReconstructionError

@@ -279,7 +279,7 @@ def test_update_member_inventory_expand_false_leaves_children_out(tmp_data_dir):
 def test_bundled_members_have_parent_code_and_depth():
     df = load_member_inventory()
     assert list(df.columns) == MEMBER_COLUMNS
-    assert len(df) == 643774
+    assert len(df) == 721463
     kids = df[(df["cube_code"] == "NT5C01")
               & df["member_code"].isin(["N101_1", "N101_2"])]
     assert len(kids) == 2

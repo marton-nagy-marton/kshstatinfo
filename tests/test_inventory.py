@@ -58,7 +58,7 @@ def test_parse_cubes_keeps_underscore_suffixes():
 
 def test_bundled_member_inventory_is_full():
     df = load_member_inventory()
-    assert len(df) == 643774
+    assert len(df) == 721463
     assert df["cube_code"].nunique() == 1052
     assert "FE0A01_W" in set(df["cube_code"])
     assert not df.duplicated(

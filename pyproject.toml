@@ -4,13 +4,13 @@ build-backend = "hatchling.build"
 
 [project]
 name = "kshstatinfo"
-version = "0.8.1"
+version = "0.8.2"
 description = "Scraper package for KSH Statinfo (statinfo.ksh.hu): cube/member inventories and MDX query downloads as pandas DataFrames"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Marton Nagy" }]  # TODO: your name (add email = "..." if you want it public)
+authors = [{ name = "Marton Nagy" }]
 keywords = ["ksh", "statinfo", "hungary", "statistics", "scraper", "pandas"]
 classifiers = [
   "Development Status :: 4 - Beta",
@@ -32,7 +32,6 @@ dependencies = [
 ]
 
 [project.urls]
-# TODO: replace YOUR_GITHUB_USERNAME with your GitHub account/org.
 Homepage = "https://github.com/marton-nagy-marton/kshstatinfo"
 Repository = "https://github.com/marton-nagy-marton/kshstatinfo"
 Issues = "https://github.com/marton-nagy-marton/kshstatinfo/issues"

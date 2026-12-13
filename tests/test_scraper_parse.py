@@ -32,6 +32,42 @@ def test_clean_result_drops_trailing_all_nan_column():
     assert list(cleaned.iloc[:, 2]) == [4687436, 5128422, 4678478, 5101174]
 
 
+def test_read_print_csv_multilevel_columns():
+    # Captured live KA0130 export (2026-12-12) with TWO column
+    # levels (flow x indicator): the export carries extra
+    # column-header rows above the row-dimension header, so a
+    # fixed skiprows=6 misreads the header and pandas dies with
+    # "Expected 3 fields in line 9, saw 5".
+    df = _read_print(
+        fixture_bytes("print_type0_multilevel.raw"),
+        "text/plain; charset=windows-1250")
+    cleaned = clean_result(df)
+    assert cleaned.shape == (4, 4)
+    assert list(cleaned.columns) == [
+        "Időszak", "Feladó/rendeltetési ország",
+        "Termék (KN 1-8. poz. szerint)",
+        "Határparitásos érték euróban (euro)"]
+    assert list(cleaned.iloc[:, 3]) == [
+        8134861, 864590203, 4398079, 116348837]
+
+
+def test_read_print_csv_duplicate_column_names():
+    # Live KDA32_W annual cross-tab (2026-12-12): the export header
+    # repeats a column name; read_csv used to mangle duplicates
+    # (name, name.1) — the header-detecting parser must too, and
+    # must not die in numeric conversion on df[col] returning a
+    # DataFrame.
+    raw = (
+        '"Cím"\n"Alcím"\n\n"(Export; 2025)"\n\n'
+        '" ";"A forgalom iránya";\n"";"Export";\n"";"Mutatók";\n'
+        '"Időszak";"Ország";"Érték";"Érték";\n'
+        '"2025";"Németország";"1";"2";\n'
+    ).encode("cp1250")
+    df = clean_result(_read_print(raw, "text/plain"))
+    assert list(df.columns) == ["Időszak", "Ország", "Érték", "Érték.1"]
+    assert list(df.iloc[0, 2:]) == [1, 2]
+
+
 # --- _read_print: .xlsx (live type=2) ----------------------------------
 
 def test_read_print_xlsx():
@@ -92,3 +128,23 @@ def test_check_result_page_error_cell_raises():
 def test_check_result_page_no_label_passes():
     # Pages without the cell-count label (e.g. intermediate pages) pass.
     assert _check_result_page(b"<html><body><p>hello</p></body></html>") is None
+
+
+def test_read_print_csv_decimal_comma_values():
+    # Hungarian decimal comma + thousand grouping must parse as floats,
+    # not stay strings (live KE1013 price indices, 2026-12-12).
+    from kshstatinfo.scraper import _read_print_csv
+
+    rows = [
+        ["Title"], ["Subtitle"], [""], ["(fixed)"], [""],
+        ["", "2025. január", "2025. február"],
+        ["Csoport", "2025. január", "2025. február"],
+        ["Mindösszesen", "108,5", "1 234 567,89"],
+        ["Másik sor", "99,9", ""],
+    ]
+    content = "\n".join(";".join(row) + ";" for row in rows).encode("cp1250")
+    df = _read_print_csv(content)
+    values = df.iloc[:, 1:].values.tolist()
+    assert values[0][0] == 108.5
+    assert values[0][1] == 1234567.89
+    assert values[1][0] == 99.9

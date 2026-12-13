@@ -63,3 +63,31 @@ def test_scrape_error_page_names_server_message():
     with pytest.raises(ScrapingError, match="Nem sikerült csatlakozni"):
         scrape("RD1A01", "[RDAA001]", "[2017]", session=session)
     assert len(session.calls) == 1
+
+
+def test_scrape_retries_whole_flow_on_missing_upload_form(monkeypatch):
+    # Live 2026-12-12: the haViewer step intermittently returns a
+    # page without the upload form (session state lost upstream);
+    # per-request retries cannot recover because each request
+    # itself succeeds. scrape() retries the whole flow, bounded
+    # by the retries parameter.
+    import pandas as pd
+
+    import kshstatinfo.scraper as scraper
+    from kshstatinfo.errors import ScrapingError
+
+    calls = []
+
+    def flaky(*args, **kwargs):
+        calls.append(1)
+        if len(calls) < 3:
+            raise ScrapingError(
+                "Upload form with file input loadQueryName + "
+                "loadbutton not found")
+        return pd.DataFrame({"v": [1]})
+
+    monkeypatch.setattr(scraper, "_scrape_once", flaky)
+    monkeypatch.setattr(scraper.time, "sleep", lambda s: None)
+    df = scrape("KA0130", "[KAAC115]", "[2026-10]", retries=2)
+    assert len(calls) == 3
+    assert df.iloc[0, 0] == 1
