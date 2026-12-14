@@ -1730,7 +1730,7 @@ script, never by a guessed code.
 
 ## Changelog (versions prior to 0.8.1 are not released to pypi)
 
-### 0.8.3 (unreleased)
+### 0.8.3 (2026-12-14)
 
 - **`raw_export`:** `get_data` and `get_data_many` accept
   `raw_export=<directory or filename>`; the raw Statinfo export file
