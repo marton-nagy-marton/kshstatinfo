@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "kshstatinfo"
-version = "0.8.2"
+version = "0.8.3"
 description = "Scraper package for KSH Statinfo (statinfo.ksh.hu): cube/member inventories and MDX query downloads as pandas DataFrames"
 readme = "README.md"
 requires-python = ">=3.10"

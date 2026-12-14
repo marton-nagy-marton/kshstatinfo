@@ -8,13 +8,16 @@ malformed query therefore fails fast, locally, with a
 request to the site.
 """
 import math
+import os
 import warnings
+from pathlib import Path
 
 import pandas as pd
 import requests
 
 from .errors import (
     AmbiguousMemberError,
+    KSHStatinfoError,
     PartialDataError,
     UnknownMemberError,
     ValidationError,
@@ -209,9 +212,75 @@ def _validate_get_data_args(timeout, print_type, allow_unknown,
             f"timeout must be a positive number of seconds, got {timeout!r}.")
 
 
+def _validate_raw_export(raw_export):
+    """Validate ``raw_export`` before any HTTP; return Path | None.
+
+    ``raw_export`` is a directory: created (with parents) if missing.
+    A non-path value, an empty string, a path that exists but is not
+    a directory, or a directory that cannot be created/written
+    raises :class:`ValidationError` locally, like every other
+    malformed argument.
+    """
+    if raw_export is None:
+        return None
+    if isinstance(raw_export, bool) or not isinstance(
+            raw_export, (str, os.PathLike)):
+        raise ValidationError(
+            "raw_export must be a directory path (str or Path) or "
+            f"None, got {raw_export!r}.")
+    if isinstance(raw_export, str) and not raw_export.strip():
+        raise ValidationError("raw_export must not be an empty path.")
+    path = Path(raw_export).expanduser()
+    if path.exists() and not path.is_dir():
+        raise ValidationError(
+            f"raw_export {str(path)!r} exists and is not a directory.")
+    try:
+        path.mkdir(parents=True, exist_ok=True)
+    except OSError as exc:
+        raise ValidationError(
+            f"raw_export directory {str(path)!r} cannot be created: "
+            f"{exc}") from exc
+    if not os.access(path, os.W_OK | os.X_OK):
+        raise ValidationError(
+            f"raw_export directory {str(path)!r} is not writable.")
+    return path
+
+
+def _save_raw_export(directory, cube_code, print_type, raw_out):
+    """Write the raw export + .ssq for one cube; return their paths.
+
+    Filenames are deterministic: ``<CUBE>.csv`` (print_type=0) or
+    ``<CUBE>.xlsx`` (print_type=2), plus ``<CUBE>.ssq``; a repeat
+    query of the same cube overwrites them. Writes go through a
+    temp file + ``os.replace`` so a failed save never leaves a
+    truncated file behind. A save failure raises
+    :class:`KSHStatinfoError` — the caller explicitly asked for the
+    raw artefacts, so silently returning the frame without them
+    would lose the provenance they wanted.
+    """
+    ext = ".csv" if print_type == 0 else ".xlsx"
+    raw_path = directory / f"{cube_code}{ext}"
+    ssq_path = directory / f"{cube_code}.ssq"
+    for target, payload in ((raw_path, raw_out["raw"]),
+                            (ssq_path, raw_out["ssq"])):
+        tmp = target.with_name(target.name + ".tmp")
+        try:
+            tmp.write_bytes(payload)
+            os.replace(tmp, target)
+        except OSError as exc:
+            try:
+                tmp.unlink(missing_ok=True)
+            except OSError:
+                pass
+            raise KSHStatinfoError(
+                f"Downloaded {cube_code} but could not save raw "
+                f"export to {str(target)!r}: {exc}") from exc
+    return raw_path, ssq_path
+
+
 def get_data(cube, rows, columns, allow_unknown=False, data_dir=None,
              timeout=120, print_type=0, session=None, base=BASE, retries=2,
-             format="wide", allow_compiled=True):
+             format="wide", allow_compiled=True, raw_export=None):
     """Download a Statinfo table as a pandas DataFrame.
 
     Parameters
@@ -256,6 +325,20 @@ def get_data(cube, rows, columns, allow_unknown=False, data_dir=None,
         Retries per request after the first attempt (up to 3 attempts
         total), with backoff 10 s, 20 s, ...; 429/403 are never retried.
         Set ``retries=0`` for a single attempt per request.
+    raw_export : str | os.PathLike, optional
+        Directory in which to also save the raw artefacts of the
+        query: the Print export exactly as Statinfo provided it
+        (bytes as received, no re-encoding — ``<CUBE>.csv``, cp1250,
+        for ``print_type=0``; ``<CUBE>.xlsx`` for ``print_type=2``)
+        and the saved query that produced it (``<CUBE>.ssq``,
+        exactly as uploaded). The directory is created if missing;
+        a repeat query of the same cube overwrites both files. Only
+        the successful attempt's artefacts are saved. The parsed
+        DataFrame is returned as usual, with the saved paths in
+        ``df.attrs["raw_export"]`` and ``df.attrs["ssq_path"]``.
+        An invalid/unwritable path raises :class:`ValidationError`
+        before any HTTP; a save failure after a successful download
+        raises :class:`KSHStatinfoError`.
 
     The ``rows`` / ``columns`` specs also accept two shorthands
     (case-insensitive, one per axis level): ``"total"`` resolves to
@@ -278,6 +361,7 @@ def get_data(cube, rows, columns, allow_unknown=False, data_dir=None,
     _validate_retries(retries)
     _validate_get_data_args(timeout, print_type, allow_unknown,
                             allow_compiled, session=session, base=base)
+    raw_dir = _validate_raw_export(raw_export)
     if format not in ("wide", "long"):
         raise ValidationError(
             f"format must be 'wide' or 'long', got {format!r}.")
@@ -340,6 +424,10 @@ def get_data(cube, rows, columns, allow_unknown=False, data_dir=None,
     def _bracket(levels):
         return [[f"[{code}]" for code, _ in level] for level in levels]
 
+    raw_out = {} if raw_dir is not None else None
+    scrape_kwargs = {}
+    if raw_out is not None:
+        scrape_kwargs["_raw_out"] = raw_out
     df = scrape(
         cube_code,
         _bracket(col_levels),
@@ -349,7 +437,13 @@ def get_data(cube, rows, columns, allow_unknown=False, data_dir=None,
         session=session,
         print_type=print_type,
         retries=retries,
+        **scrape_kwargs,
     )
+    if raw_dir is not None:
+        raw_path, ssq_path = _save_raw_export(
+            raw_dir, cube_code, print_type, raw_out)
+        df.attrs["raw_export"] = str(raw_path)
+        df.attrs["ssq_path"] = str(ssq_path)
     df.attrs["cube"] = cube_code
     df.attrs["cube_title"] = cube_title
     df.attrs["rows"] = [[c for c, _ in lv] for lv in row_levels]
@@ -369,7 +463,8 @@ def get_data(cube, rows, columns, allow_unknown=False, data_dir=None,
 
 def get_data_many(cubes, rows, columns, allow_unknown=False, data_dir=None,
                   timeout=120, print_type=0, session=None, base=BASE,
-                  retries=2, format="wide", allow_compiled=True):
+                  retries=2, format="wide", allow_compiled=True,
+                  raw_export=None):
     """Download the same table from several cubes, sequentially.
 
     ``cubes`` is a list of cube codes or titles; ``rows``/``columns``
@@ -398,10 +493,18 @@ def get_data_many(cubes, rows, columns, allow_unknown=False, data_dir=None,
     resolved). When every cube succeeds the dict is returned
     normally. A duplicate cube spec or an empty ``cubes`` raises
     :class:`ValidationError` before any HTTP.
+
+    ``raw_export`` works as in :func:`get_data`: each cube's raw
+    export and ``.ssq`` are saved in that directory as
+    ``<CUBE>.csv``/``.xlsx`` + ``<CUBE>.ssq`` (paths in each frame's
+    ``df.attrs``). Cubes that fail leave no files; cubes that
+    succeeded keep theirs even when :class:`PartialDataError` is
+    raised for the others.
     """
     _validate_retries(retries)
     _validate_get_data_args(timeout, print_type, allow_unknown,
                             allow_compiled, session=session, base=base)
+    _validate_raw_export(raw_export)
     if format not in ("wide", "long"):
         raise ValidationError(
             f"format must be 'wide' or 'long', got {format!r}.")
@@ -456,7 +559,7 @@ def get_data_many(cubes, rows, columns, allow_unknown=False, data_dir=None,
                     data_dir=data_dir, timeout=timeout,
                     print_type=print_type, session=session, base=base,
                     retries=retries, format=format,
-                    allow_compiled=allow_compiled)
+                    allow_compiled=allow_compiled, raw_export=raw_export)
             except Exception as exc:  # noqa: BLE001 - per-cube failure
                 errors[resolved_specs.get(spec) or spec] = exc
                 continue

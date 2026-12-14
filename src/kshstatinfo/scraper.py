@@ -401,7 +401,7 @@ def build_ssq(code, column, row):
 
 
 def scrape(code, column, row, base=BASE, timeout=120, session=None,
-           print_type=0, retries=2):
+           print_type=0, retries=2, _raw_out=None):
     """scrape with bounded whole-flow retry (see _scrape_once).
 
     The haViewer step intermittently returns a page without the
@@ -409,12 +409,19 @@ def scrape(code, column, row, base=BASE, timeout=120, session=None,
     live 2026-12-12) — every individual request succeeds, so
     per-request retries cannot recover. Retry the whole flow up
     to ``retries`` times on that specific failure.
+
+    ``_raw_out`` (internal, for ``get_data(raw_export=...)``): a dict
+    filled on success with ``raw`` (the Print export bytes exactly
+    as received) and ``ssq`` (the saved-query bytes uploaded). Only
+    a successful attempt fills it, so a retried flow never leaves
+    a failed attempt's artefacts behind.
     """
     for attempt in range(retries + 1):
         try:
             return _scrape_once(code, column, row, base=base,
                                 timeout=timeout, session=session,
-                                print_type=print_type, retries=retries)
+                                print_type=print_type, retries=retries,
+                                _raw_out=_raw_out)
         except ScrapingError as exc:
             if ("Upload form" not in str(exc)
                     or attempt >= retries):
@@ -423,7 +430,7 @@ def scrape(code, column, row, base=BASE, timeout=120, session=None,
 
 
 def _scrape_once(code, column, row, base=BASE, timeout=120, session=None,
-                 print_type=0, retries=2):
+                 print_type=0, retries=2, _raw_out=None):
     """Run the full Statinfo query flow and return the parsed DataFrame.
 
     ``column`` / ``row`` are already-resolved MDX axis specs (str or
@@ -498,9 +505,16 @@ def _scrape_once(code, column, row, base=BASE, timeout=120, session=None,
             session, "get", f"{base}/Print?cube=01&type={print_type}",
             timeout, retries,
         )
-        return clean_result(
+        df = clean_result(
             _read_print(resp_print.content, resp_print.headers.get("Content-Type"))
         )
+        if _raw_out is not None:
+            # Only now — the export downloaded AND parsed — record
+            # the raw artefacts, byte-identical to what was sent /
+            # received (no re-encoding).
+            _raw_out["raw"] = bytes(resp_print.content)
+            _raw_out["ssq"] = ssq.encode("utf-8")
+        return df
     finally:
         if own_session:
             session.close()

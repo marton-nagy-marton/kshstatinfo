@@ -198,7 +198,7 @@ not malformed queries, so wide format accepts them.
 
 ## API reference
 
-### `get_data(cube, rows, columns, allow_unknown=False, data_dir=None, timeout=120, print_type=0, session=None, base="https://statinfo.ksh.hu/Statinfo", retries=2, format="wide", allow_compiled=True)`
+### `get_data(cube, rows, columns, allow_unknown=False, data_dir=None, timeout=120, print_type=0, session=None, base="https://statinfo.ksh.hu/Statinfo", retries=2, format="wide", allow_compiled=True, raw_export=None)`
 
 Download one Statinfo table as a pandas DataFrame. The cube and every
 member are resolved against the local inventories and the query is fully
@@ -234,6 +234,17 @@ Parameters:
   `False`. Applies only to compiled codes; `allow_unknown=True` implies
   `allow_compiled=True`. Compiled codes are resolved as codes only, never
   name-matched.
+- `raw_export` (`str | Path`, default `None`): directory in which to also
+  save the raw artefacts of the query — the Print export exactly as
+  Statinfo provided it (bytes as received, no re-encoding: `<CUBE>.csv`,
+  cp1250, for `print_type=0`; `<CUBE>.xlsx` for `print_type=2`) and the
+  saved query that produced it (`<CUBE>.ssq`, exactly as uploaded). The
+  directory is created if missing; a repeat query of the same cube
+  overwrites both files; only the successful attempt's artefacts are
+  saved. The parsed DataFrame is returned as usual, with the saved paths
+  in `df.attrs["raw_export"]` and `df.attrs["ssq_path"]`. An
+  invalid/unwritable path raises `ValidationError` before any HTTP; a
+  save failure after a successful download raises `KSHStatinfoError`.
 
 Returns a `pandas.DataFrame`. Wide form: row-dimension name columns first,
 then one value column per column combination, with all-NaN rows/columns
@@ -242,7 +253,8 @@ footnote rows with text survive). Long form: see `to_long`. Metadata is in
 `df.attrs`: `cube` (resolved code), `cube_title`, `rows`/`columns`
 (resolved member codes per level), `row_dimensions`/`column_dimensions`
 (list of dimension names per level), `cells` (estimated rendered cells),
-`source`, and `format="long"` in long form.
+`source`, `format="long"` in long form, and `raw_export`/`ssq_path`
+(saved raw-artefact paths) when `raw_export` was given.
 
 Errors: `ValidationError` family before HTTP (malformed shape, duplicate
 member, mixed/repeated dimension, >40,000 cells, unknown/ambiguous
@@ -264,7 +276,7 @@ except ValidationError as exc:
 # level; combine its members into a single level.
 ```
 
-### `get_data_many(cubes, rows, columns, allow_unknown=False, data_dir=None, timeout=120, print_type=0, session=None, base="https://statinfo.ksh.hu/Statinfo", retries=2, format="wide", allow_compiled=True)`
+### `get_data_many(cubes, rows, columns, allow_unknown=False, data_dir=None, timeout=120, print_type=0, session=None, base="https://statinfo.ksh.hu/Statinfo", retries=2, format="wide", allow_compiled=True, raw_export=None)`
 
 Download the same table from several cubes. Execution is **sequential**
 over one shared session (a supplied session is used as-is and never
@@ -276,7 +288,10 @@ to the same cube, raise `ValidationError` before any HTTP. `rows`,
 `columns`, and all other parameters are exactly as in `get_data` and apply
 to every cube. Axis shapes are validated once up front; per-cube
 resolution, dimension and cell-limit checks run inside `get_data` for each
-cube, before any HTTP for that cube.
+cube, before any HTTP for that cube. `raw_export` saves each cube's raw
+export + `.ssq` in the given directory as in `get_data`; failed cubes
+leave no files, successful cubes keep theirs even under
+`PartialDataError`.
 
 Returns `dict[str, pandas.DataFrame]` keyed by resolved cube code, each
 frame with the same shape/`df.attrs` conventions as `get_data`. Partial
@@ -1704,6 +1719,16 @@ script, never by a guessed code.
   `print_type=0` (CSV, default) does not.
 
 ## Changelog (versions prior to 0.8.1 are not released to pypi)
+
+### 0.8.3 (unreleased)
+
+- **`raw_export`:** `get_data` and `get_data_many` accept
+  `raw_export=<directory>`; the raw Statinfo export file
+  (`<CUBE>.csv`, or `<CUBE>.xlsx` with `print_type=2`, bytes exactly
+  as received) and the `.ssq` saved query that produced it
+  (`<CUBE>.ssq`) are saved there, and the parsed DataFrame is still
+  returned (saved paths in `df.attrs["raw_export"]` /
+  `df.attrs["ssq_path"]`).
 
 ### 0.8.2 (2026-12-12)
 
