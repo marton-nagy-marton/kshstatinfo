@@ -217,9 +217,11 @@ def _validate_get_data_args(timeout, print_type, allow_unknown,
 
 class _RawExportTarget(NamedTuple):
     """Where raw artefacts go: a directory, plus an explicit file
-    stem (``None`` = generate a unique stem per query)."""
+    stem (``None`` = generate a unique stem per query) and the
+    explicit filename's suffix exactly as given (case preserved)."""
     directory: Path
     stem: Optional[str]
+    ext: Optional[str] = None
 
 
 def _validate_raw_export(raw_export, print_type=0):
@@ -255,7 +257,11 @@ def _validate_raw_export(raw_export, print_type=0):
         raise ValidationError("raw_export must not be an empty path.")
     path = Path(raw_export).expanduser()
     suffix = path.suffix.lower()
-    if suffix in (".csv", ".xlsx"):
+    if path.is_dir():
+        # An existing directory is the directory form, even if its
+        # name happens to end in .csv/.xlsx.
+        directory, stem, ext = path, None, None
+    elif suffix in (".csv", ".xlsx"):
         expected = ".csv" if print_type == 0 else ".xlsx"
         if suffix != expected:
             raise ValidationError(
@@ -265,8 +271,8 @@ def _validate_raw_export(raw_export, print_type=0):
         if not path.stem:
             raise ValidationError(
                 f"raw_export {str(path)!r} has no filename stem.")
-        directory, stem = path.parent, path.stem
-        for target in (directory / f"{stem}{expected}",
+        directory, stem, ext = path.parent, path.stem, path.suffix
+        for target in (directory / f"{stem}{ext}",
                        directory / f"{stem}.ssq"):
             if target.is_dir():
                 raise ValidationError(
@@ -278,7 +284,7 @@ def _validate_raw_export(raw_export, print_type=0):
                 f"raw_export {str(path)!r} exists and is not a "
                 "directory (give a directory, or a .csv/.xlsx "
                 "filename).")
-        directory, stem = path, None
+        directory, stem, ext = path, None, None
     try:
         directory.mkdir(parents=True, exist_ok=True)
     except OSError as exc:
@@ -289,7 +295,7 @@ def _validate_raw_export(raw_export, print_type=0):
         raise ValidationError(
             f"raw_export directory {str(directory)!r} is not "
             "writable.")
-    return _RawExportTarget(directory, stem)
+    return _RawExportTarget(directory, stem, ext)
 
 
 def _save_raw_export(target, cube_code, print_type, raw_out):
@@ -310,7 +316,7 @@ def _save_raw_export(target, cube_code, print_type, raw_out):
     raw artefacts, so silently returning the frame without them
     would lose the provenance they wanted.
     """
-    ext = ".csv" if print_type == 0 else ".xlsx"
+    ext = target.ext or (".csv" if print_type == 0 else ".xlsx")
     stem = target.stem
     if stem is None:
         stamp = datetime.now().astimezone().strftime("%Y%m%d-%H%M%S")

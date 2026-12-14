@@ -128,6 +128,30 @@ def test_raw_export_user_filename_xlsx(
     assert target.read_bytes() == RAW
 
 
+def test_raw_export_user_filename_suffix_case_preserved(
+        tmp_data_dir, fake_scrape_raw, no_http_session, tmp_path):
+    # The filename the user specified is the filename saved,
+    # including suffix case (e.g. Windows-style .CSV).
+    target = tmp_path / "MyQuery.CSV"
+    df = _query(tmp_data_dir, no_http_session, raw_export=target)
+    assert df.attrs["raw_export"] == str(target)
+    assert df.attrs["ssq_path"] == str(tmp_path / "MyQuery.ssq")
+    assert target.read_bytes() == RAW
+
+
+def test_raw_export_existing_dir_with_csv_suffix_is_directory(
+        tmp_data_dir, fake_scrape_raw, no_http_session, tmp_path):
+    # An existing directory is the directory form even when its
+    # name ends in .csv/.xlsx: generated unique stem inside it.
+    out = tmp_path / "exports.csv"
+    out.mkdir()
+    df = _query(tmp_data_dir, no_http_session, raw_export=out)
+    raw_path = Path(df.attrs["raw_export"])
+    assert raw_path.parent == out
+    assert GENERATED.match(raw_path.stem)
+    assert raw_path.read_bytes() == RAW
+
+
 @pytest.mark.parametrize("name,print_type", [
     ("myquery.xlsx", 0), ("myquery.csv", 2)])
 def test_raw_export_suffix_mismatch_raises_pre_http(
