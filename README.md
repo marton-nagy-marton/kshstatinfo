@@ -234,15 +234,22 @@ Parameters:
   `False`. Applies only to compiled codes; `allow_unknown=True` implies
   `allow_compiled=True`. Compiled codes are resolved as codes only, never
   name-matched.
-- `raw_export` (`str | Path`, default `None`): directory in which to also
-  save the raw artefacts of the query — the Print export exactly as
-  Statinfo provided it (bytes as received, no re-encoding: `<CUBE>.csv`,
-  cp1250, for `print_type=0`; `<CUBE>.xlsx` for `print_type=2`) and the
-  saved query that produced it (`<CUBE>.ssq`, exactly as uploaded). The
-  directory is created if missing; a repeat query of the same cube
-  overwrites both files; only the successful attempt's artefacts are
-  saved. The parsed DataFrame is returned as usual, with the saved paths
-  in `df.attrs["raw_export"]` and `df.attrs["ssq_path"]`. An
+- `raw_export` (`str | Path`, default `None`): also save the raw
+  artefacts of the query — the Print export exactly as Statinfo
+  provided it (bytes as received, no re-encoding: cp1250 CSV for
+  `print_type=0`, .xlsx for `print_type=2`) and the saved query that
+  produced it (`.ssq`, exactly as uploaded). Two forms: a **directory**
+  (created if missing), in which both files are saved under a generated
+  unique stem `<CUBE>_<YYYYMMDD-HHMMSS>_<uuid>` (local-time timestamp at
+  save time, full UUID4; e.g. `NT5C01_20261214-111441_3f6b....csv` plus
+  the same stem `.ssq`), so repeat queries never overwrite earlier
+  artefacts; or a **filename** ending in `.csv` (`print_type=0`) /
+  `.xlsx` (`print_type=2`), whose exact stem is used for both files
+  (`myquery.csv` + `myquery.ssq`, overwriting, parent directory created
+  if missing; a suffix not matching `print_type` raises before any
+  HTTP). Only the successful attempt's artefacts are saved. The parsed
+  DataFrame is returned as usual, with the saved paths in
+  `df.attrs["raw_export"]` and `df.attrs["ssq_path"]`. An
   invalid/unwritable path raises `ValidationError` before any HTTP; a
   save failure after a successful download raises `KSHStatinfoError`.
 
@@ -288,8 +295,11 @@ to the same cube, raise `ValidationError` before any HTTP. `rows`,
 `columns`, and all other parameters are exactly as in `get_data` and apply
 to every cube. Axis shapes are validated once up front; per-cube
 resolution, dimension and cell-limit checks run inside `get_data` for each
-cube, before any HTTP for that cube. `raw_export` saves each cube's raw
-export + `.ssq` in the given directory as in `get_data`; failed cubes
+cube, before any HTTP for that cube. `raw_export` as in `get_data`:
+give a directory and each cube's raw export + `.ssq` are saved there
+under a generated unique `<CUBE>_<YYYYMMDD-HHMMSS>_<uuid>` stem; an
+explicit `.csv`/`.xlsx` filename is accepted only for a single cube
+(several cubes raise `ValidationError` before any HTTP). Failed cubes
 leave no files, successful cubes keep theirs even under
 `PartialDataError`.
 
@@ -1723,12 +1733,16 @@ script, never by a guessed code.
 ### 0.8.3 (unreleased)
 
 - **`raw_export`:** `get_data` and `get_data_many` accept
-  `raw_export=<directory>`; the raw Statinfo export file
-  (`<CUBE>.csv`, or `<CUBE>.xlsx` with `print_type=2`, bytes exactly
-  as received) and the `.ssq` saved query that produced it
-  (`<CUBE>.ssq`) are saved there, and the parsed DataFrame is still
-  returned (saved paths in `df.attrs["raw_export"]` /
-  `df.attrs["ssq_path"]`).
+  `raw_export=<directory or filename>`; the raw Statinfo export file
+  (`.csv`, or `.xlsx` with `print_type=2`, bytes exactly as received)
+  and the `.ssq` saved query that produced it are saved under one
+  shared stem, and the parsed DataFrame is still returned (saved
+  paths in `df.attrs["raw_export"]` / `df.attrs["ssq_path"]`). With a
+  directory the stem is generated unique per query,
+  `<CUBE>_<YYYYMMDD-HHMMSS>_<uuid>` (local time, full UUID4), so
+  repeat queries never overwrite; with a `.csv`/`.xlsx` filename that
+  exact stem is used for both files (single cube only in
+  `get_data_many`).
 
 ### 0.8.2 (2026-12-12)
 

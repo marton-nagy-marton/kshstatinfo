@@ -9,8 +9,11 @@ request to the site.
 """
 import math
 import os
+import uuid
 import warnings
+from datetime import datetime
 from pathlib import Path
+from typing import NamedTuple, Optional
 
 import pandas as pd
 import requests
@@ -212,61 +215,114 @@ def _validate_get_data_args(timeout, print_type, allow_unknown,
             f"timeout must be a positive number of seconds, got {timeout!r}.")
 
 
-def _validate_raw_export(raw_export):
-    """Validate ``raw_export`` before any HTTP; return Path | None.
+class _RawExportTarget(NamedTuple):
+    """Where raw artefacts go: a directory, plus an explicit file
+    stem (``None`` = generate a unique stem per query)."""
+    directory: Path
+    stem: Optional[str]
 
-    ``raw_export`` is a directory: created (with parents) if missing.
-    A non-path value, an empty string, a path that exists but is not
-    a directory, or a directory that cannot be created/written
-    raises :class:`ValidationError` locally, like every other
-    malformed argument.
+
+def _validate_raw_export(raw_export, print_type=0):
+    """Validate ``raw_export`` before any HTTP.
+
+    Returns a :class:`_RawExportTarget` or ``None``. Two forms:
+
+    * a directory (created, with parents, if missing) — each query
+      saves under a generated unique filename (see
+      :func:`_save_raw_export`);
+    * a file path ending in ``.csv`` (``print_type=0``) or
+      ``.xlsx`` (``print_type=2``) — that exact stem is used for
+      both the raw export and the ``.ssq`` sibling, overwriting any
+      existing files of those names. The parent directory is
+      created if missing. A suffix that does not match
+      ``print_type`` raises, rather than saving e.g. xlsx bytes
+      under a ``.csv`` name.
+
+    A non-path value, an empty string, an existing non-directory
+    without a ``.csv``/``.xlsx`` suffix, a target that is an
+    existing directory, or a directory that cannot be
+    created/written raises :class:`ValidationError` locally, like
+    every other malformed argument.
     """
     if raw_export is None:
         return None
     if isinstance(raw_export, bool) or not isinstance(
             raw_export, (str, os.PathLike)):
         raise ValidationError(
-            "raw_export must be a directory path (str or Path) or "
-            f"None, got {raw_export!r}.")
+            "raw_export must be a directory or .csv/.xlsx file path "
+            f"(str or Path) or None, got {raw_export!r}.")
     if isinstance(raw_export, str) and not raw_export.strip():
         raise ValidationError("raw_export must not be an empty path.")
     path = Path(raw_export).expanduser()
-    if path.exists() and not path.is_dir():
-        raise ValidationError(
-            f"raw_export {str(path)!r} exists and is not a directory.")
+    suffix = path.suffix.lower()
+    if suffix in (".csv", ".xlsx"):
+        expected = ".csv" if print_type == 0 else ".xlsx"
+        if suffix != expected:
+            raise ValidationError(
+                f"raw_export {str(path)!r} ends in {suffix} but "
+                f"print_type={print_type} produces {expected}; "
+                "use a matching filename or a directory.")
+        if not path.stem:
+            raise ValidationError(
+                f"raw_export {str(path)!r} has no filename stem.")
+        directory, stem = path.parent, path.stem
+        for target in (directory / f"{stem}{expected}",
+                       directory / f"{stem}.ssq"):
+            if target.is_dir():
+                raise ValidationError(
+                    f"raw_export target {str(target)!r} is an "
+                    "existing directory.")
+    else:
+        if path.exists() and not path.is_dir():
+            raise ValidationError(
+                f"raw_export {str(path)!r} exists and is not a "
+                "directory (give a directory, or a .csv/.xlsx "
+                "filename).")
+        directory, stem = path, None
     try:
-        path.mkdir(parents=True, exist_ok=True)
+        directory.mkdir(parents=True, exist_ok=True)
     except OSError as exc:
         raise ValidationError(
-            f"raw_export directory {str(path)!r} cannot be created: "
-            f"{exc}") from exc
-    if not os.access(path, os.W_OK | os.X_OK):
+            f"raw_export directory {str(directory)!r} cannot be "
+            f"created: {exc}") from exc
+    if not os.access(directory, os.W_OK | os.X_OK):
         raise ValidationError(
-            f"raw_export directory {str(path)!r} is not writable.")
-    return path
+            f"raw_export directory {str(directory)!r} is not "
+            "writable.")
+    return _RawExportTarget(directory, stem)
 
 
-def _save_raw_export(directory, cube_code, print_type, raw_out):
+def _save_raw_export(target, cube_code, print_type, raw_out):
     """Write the raw export + .ssq for one cube; return their paths.
 
-    Filenames are deterministic: ``<CUBE>.csv`` (print_type=0) or
-    ``<CUBE>.xlsx`` (print_type=2), plus ``<CUBE>.ssq``; a repeat
-    query of the same cube overwrites them. Writes go through a
-    temp file + ``os.replace`` so a failed save never leaves a
-    truncated file behind. A save failure raises
+    Both files share one stem. With an explicit filename
+    (``target.stem``) that stem is used as given, overwriting. With
+    a directory, the stem is generated unique per query —
+    ``<CUBE>_<YYYYMMDD-HHMMSS>_<uuid>`` with a local-time timestamp
+    (at save time) and a full UUID4 — so repeat queries of the same
+    cube (different members, or the same query after the site's
+    data changed) never overwrite earlier artefacts. The raw file
+    is ``<stem>.csv`` (print_type=0) or ``<stem>.xlsx``
+    (print_type=2); the saved query is ``<stem>.ssq``. Writes go
+    through a temp file + ``os.replace`` so a failed save never
+    leaves a truncated file behind. A save failure raises
     :class:`KSHStatinfoError` — the caller explicitly asked for the
     raw artefacts, so silently returning the frame without them
     would lose the provenance they wanted.
     """
     ext = ".csv" if print_type == 0 else ".xlsx"
-    raw_path = directory / f"{cube_code}{ext}"
-    ssq_path = directory / f"{cube_code}.ssq"
-    for target, payload in ((raw_path, raw_out["raw"]),
-                            (ssq_path, raw_out["ssq"])):
-        tmp = target.with_name(target.name + ".tmp")
+    stem = target.stem
+    if stem is None:
+        stamp = datetime.now().astimezone().strftime("%Y%m%d-%H%M%S")
+        stem = f"{cube_code}_{stamp}_{uuid.uuid4()}"
+    raw_path = target.directory / f"{stem}{ext}"
+    ssq_path = target.directory / f"{stem}.ssq"
+    for dest, payload in ((raw_path, raw_out["raw"]),
+                          (ssq_path, raw_out["ssq"])):
+        tmp = dest.with_name(f".{dest.name}.{uuid.uuid4().hex}.tmp")
         try:
             tmp.write_bytes(payload)
-            os.replace(tmp, target)
+            os.replace(tmp, dest)
         except OSError as exc:
             try:
                 tmp.unlink(missing_ok=True)
@@ -274,7 +330,7 @@ def _save_raw_export(directory, cube_code, print_type, raw_out):
                 pass
             raise KSHStatinfoError(
                 f"Downloaded {cube_code} but could not save raw "
-                f"export to {str(target)!r}: {exc}") from exc
+                f"export to {str(dest)!r}: {exc}") from exc
     return raw_path, ssq_path
 
 
@@ -326,16 +382,29 @@ def get_data(cube, rows, columns, allow_unknown=False, data_dir=None,
         total), with backoff 10 s, 20 s, ...; 429/403 are never retried.
         Set ``retries=0`` for a single attempt per request.
     raw_export : str | os.PathLike, optional
-        Directory in which to also save the raw artefacts of the
-        query: the Print export exactly as Statinfo provided it
-        (bytes as received, no re-encoding — ``<CUBE>.csv``, cp1250,
-        for ``print_type=0``; ``<CUBE>.xlsx`` for ``print_type=2``)
-        and the saved query that produced it (``<CUBE>.ssq``,
-        exactly as uploaded). The directory is created if missing;
-        a repeat query of the same cube overwrites both files. Only
-        the successful attempt's artefacts are saved. The parsed
-        DataFrame is returned as usual, with the saved paths in
-        ``df.attrs["raw_export"]`` and ``df.attrs["ssq_path"]``.
+        Also save the raw artefacts of the query: the Print export
+        exactly as Statinfo provided it (bytes as received, no
+        re-encoding — cp1250 CSV for ``print_type=0``, .xlsx for
+        ``print_type=2``) and the saved query that produced it
+        (``.ssq``, exactly as uploaded). Two forms:
+
+        * a directory (created if missing): both files are saved
+          there under a generated unique stem
+          ``<CUBE>_<YYYYMMDD-HHMMSS>_<uuid>`` (local-time timestamp
+          at save time, full UUID4), e.g.
+          ``NT5C01_20261214-111441_3f6b....csv`` + same stem
+          ``.ssq`` — repeat queries never overwrite earlier
+          artefacts;
+        * a filename ending in ``.csv`` (``print_type=0``) or
+          ``.xlsx`` (``print_type=2``): that exact stem is used for
+          both files (``myquery.csv`` + ``myquery.ssq``),
+          overwriting existing files of those names; the parent
+          directory is created if missing. A suffix not matching
+          ``print_type`` raises before any HTTP.
+
+        Only the successful attempt's artefacts are saved. The
+        parsed DataFrame is returned as usual, with the saved paths
+        in ``df.attrs["raw_export"]`` and ``df.attrs["ssq_path"]``.
         An invalid/unwritable path raises :class:`ValidationError`
         before any HTTP; a save failure after a successful download
         raises :class:`KSHStatinfoError`.
@@ -361,7 +430,7 @@ def get_data(cube, rows, columns, allow_unknown=False, data_dir=None,
     _validate_retries(retries)
     _validate_get_data_args(timeout, print_type, allow_unknown,
                             allow_compiled, session=session, base=base)
-    raw_dir = _validate_raw_export(raw_export)
+    raw_target = _validate_raw_export(raw_export, print_type)
     if format not in ("wide", "long"):
         raise ValidationError(
             f"format must be 'wide' or 'long', got {format!r}.")
@@ -424,7 +493,7 @@ def get_data(cube, rows, columns, allow_unknown=False, data_dir=None,
     def _bracket(levels):
         return [[f"[{code}]" for code, _ in level] for level in levels]
 
-    raw_out = {} if raw_dir is not None else None
+    raw_out = {} if raw_target is not None else None
     scrape_kwargs = {}
     if raw_out is not None:
         scrape_kwargs["_raw_out"] = raw_out
@@ -439,9 +508,9 @@ def get_data(cube, rows, columns, allow_unknown=False, data_dir=None,
         retries=retries,
         **scrape_kwargs,
     )
-    if raw_dir is not None:
+    if raw_target is not None:
         raw_path, ssq_path = _save_raw_export(
-            raw_dir, cube_code, print_type, raw_out)
+            raw_target, cube_code, print_type, raw_out)
         df.attrs["raw_export"] = str(raw_path)
         df.attrs["ssq_path"] = str(ssq_path)
     df.attrs["cube"] = cube_code
@@ -494,17 +563,20 @@ def get_data_many(cubes, rows, columns, allow_unknown=False, data_dir=None,
     normally. A duplicate cube spec or an empty ``cubes`` raises
     :class:`ValidationError` before any HTTP.
 
-    ``raw_export`` works as in :func:`get_data`: each cube's raw
-    export and ``.ssq`` are saved in that directory as
-    ``<CUBE>.csv``/``.xlsx`` + ``<CUBE>.ssq`` (paths in each frame's
-    ``df.attrs``). Cubes that fail leave no files; cubes that
-    succeeded keep theirs even when :class:`PartialDataError` is
-    raised for the others.
+    ``raw_export`` works as in :func:`get_data`. Give a directory:
+    each cube's raw export and ``.ssq`` are saved there under a
+    generated unique ``<CUBE>_<YYYYMMDD-HHMMSS>_<uuid>`` stem
+    (paths in each frame's ``df.attrs``). An explicit ``.csv`` /
+    ``.xlsx`` filename is accepted only for a single cube — with
+    several cubes it raises :class:`ValidationError` before any
+    HTTP, since each cube needs its own file. Cubes that fail
+    leave no files; cubes that succeeded keep theirs even when
+    :class:`PartialDataError` is raised for the others.
     """
     _validate_retries(retries)
     _validate_get_data_args(timeout, print_type, allow_unknown,
                             allow_compiled, session=session, base=base)
-    _validate_raw_export(raw_export)
+    raw_target = _validate_raw_export(raw_export, print_type)
     if format not in ("wide", "long"):
         raise ValidationError(
             f"format must be 'wide' or 'long', got {format!r}.")
@@ -524,6 +596,13 @@ def get_data_many(cubes, rows, columns, allow_unknown=False, data_dir=None,
         dupes = sorted({s for s in specs if specs.count(s) > 1})
         raise ValidationError(
             f"Duplicate cube(s) in get_data_many: {dupes}.")
+    if raw_target is not None and raw_target.stem is not None \
+            and len(specs) > 1:
+        raise ValidationError(
+            "raw_export filename cannot be used with get_data_many "
+            f"for {len(specs)} cubes: each cube needs its own "
+            "file. Give a directory instead (unique generated "
+            "filename per cube), or query cubes one at a time.")
     # Malformed axis shapes fail fast, before any cube is fetched.
     normalize_axis(rows, "rows")
     normalize_axis(columns, "columns")

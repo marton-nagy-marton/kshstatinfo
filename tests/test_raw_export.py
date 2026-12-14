@@ -4,6 +4,9 @@ Offline: the scraper flow runs against captured pages (FakeSession),
 and get_data/get_data_many against a monkeypatched scrape that fills
 the raw-artefact dict the way the real scraper does.
 """
+import re
+from pathlib import Path
+
 import pandas as pd
 import pytest
 
@@ -16,6 +19,10 @@ from kshstatinfo.scraper import scrape
 BASE = "https://statinfo.ksh.hu/Statinfo"
 RAW = "cím;érték\r\nárvíztűrő;108,5\r\n".encode("cp1250")
 SSQ = b"## Statinfo Saved Query ##\nCube: NT5C01\nMDX: SELECT {[NTAC001]} ON COLUMNS, {[2015]} ON ROWS \n"
+# Generated stem: <CUBE>_<YYYYMMDD-HHMMSS>_<full uuid4>
+GENERATED = re.compile(
+    r"^(?P<cube>[A-Z0-9_]+)_\d{8}-\d{6}_"
+    r"[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$")
 
 
 @pytest.fixture()
@@ -51,29 +58,95 @@ def test_raw_export_writes_byte_identical_files(
     df = _query(tmp_data_dir, no_http_session, raw_export=out)
     # Directory created; frame still returned.
     assert df.iloc[0]["v"] == 42
-    assert (out / "NT5C01.csv").read_bytes() == RAW
-    assert (out / "NT5C01.ssq").read_bytes() == SSQ
-    assert df.attrs["raw_export"] == str(out / "NT5C01.csv")
-    assert df.attrs["ssq_path"] == str(out / "NT5C01.ssq")
+    raw_path, ssq_path = Path(df.attrs["raw_export"]), Path(df.attrs["ssq_path"])
+    assert raw_path.parent == out and ssq_path.parent == out
+    assert raw_path.suffix == ".csv" and ssq_path.suffix == ".ssq"
+    assert raw_path.stem == ssq_path.stem
+    m = GENERATED.match(raw_path.stem)
+    assert m and m.group("cube") == "NT5C01"
+    assert raw_path.read_bytes() == RAW
+    assert ssq_path.read_bytes() == SSQ
     assert not list(out.glob("*.tmp"))
 
 
-def test_raw_export_creates_nested_dir_and_overwrites(
+def test_raw_export_generated_names_unique_across_calls(
+        tmp_data_dir, fake_scrape_raw, no_http_session, tmp_path):
+    # Same cube queried repeatedly never overwrites earlier artefacts.
+    out = tmp_path / "raw"
+    df1 = _query(tmp_data_dir, no_http_session, raw_export=out)
+    df2 = _query(tmp_data_dir, no_http_session, raw_export=out)
+    assert df1.attrs["raw_export"] != df2.attrs["raw_export"]
+    assert df1.attrs["ssq_path"] != df2.attrs["ssq_path"]
+    files = sorted(p.name for p in out.iterdir())
+    assert len(files) == 4
+    for df in (df1, df2):
+        assert Path(df.attrs["raw_export"]).read_bytes() == RAW
+        assert Path(df.attrs["ssq_path"]).read_bytes() == SSQ
+
+
+def test_raw_export_creates_nested_dir(
         tmp_data_dir, fake_scrape_raw, no_http_session, tmp_path):
     out = tmp_path / "a" / "b" / "raw"
-    _query(tmp_data_dir, no_http_session, raw_export=str(out))
-    (out / "NT5C01.csv").write_bytes(b"stale")
-    _query(tmp_data_dir, no_http_session, raw_export=out)
-    assert (out / "NT5C01.csv").read_bytes() == RAW
+    df = _query(tmp_data_dir, no_http_session, raw_export=str(out))
+    assert Path(df.attrs["raw_export"]).parent == out
+    assert Path(df.attrs["raw_export"]).read_bytes() == RAW
 
 
 def test_raw_export_xlsx_extension_for_print_type_2(
         tmp_data_dir, fake_scrape_raw, no_http_session, tmp_path):
     df = _query(tmp_data_dir, no_http_session, raw_export=tmp_path,
                 print_type=2)
-    assert (tmp_path / "NT5C01.xlsx").read_bytes() == RAW
-    assert (tmp_path / "NT5C01.ssq").read_bytes() == SSQ
-    assert df.attrs["raw_export"].endswith("NT5C01.xlsx")
+    raw_path = Path(df.attrs["raw_export"])
+    assert raw_path.suffix == ".xlsx"
+    assert GENERATED.match(raw_path.stem)
+    assert raw_path.read_bytes() == RAW
+    assert Path(df.attrs["ssq_path"]).read_bytes() == SSQ
+
+
+def test_raw_export_user_filename_both_files(
+        tmp_data_dir, fake_scrape_raw, no_http_session, tmp_path):
+    target = tmp_path / "sub" / "myquery.csv"
+    df = _query(tmp_data_dir, no_http_session, raw_export=target)
+    # Exact stem for both; parent dir created.
+    assert df.attrs["raw_export"] == str(target)
+    assert df.attrs["ssq_path"] == str(tmp_path / "sub" / "myquery.ssq")
+    assert target.read_bytes() == RAW
+    assert (tmp_path / "sub" / "myquery.ssq").read_bytes() == SSQ
+    # Explicit filename overwrites on repeat.
+    target.write_bytes(b"stale")
+    _query(tmp_data_dir, no_http_session, raw_export=str(target))
+    assert target.read_bytes() == RAW
+
+
+def test_raw_export_user_filename_xlsx(
+        tmp_data_dir, fake_scrape_raw, no_http_session, tmp_path):
+    target = tmp_path / "my.query.xlsx"
+    df = _query(tmp_data_dir, no_http_session, raw_export=target,
+                print_type=2)
+    assert df.attrs["raw_export"] == str(target)
+    assert df.attrs["ssq_path"] == str(tmp_path / "my.query.ssq")
+    assert target.read_bytes() == RAW
+
+
+@pytest.mark.parametrize("name,print_type", [
+    ("myquery.xlsx", 0), ("myquery.csv", 2)])
+def test_raw_export_suffix_mismatch_raises_pre_http(
+        tmp_data_dir, fake_scrape_raw, no_http_session, tmp_path,
+        name, print_type):
+    with pytest.raises(ValidationError, match="print_type"):
+        _query(tmp_data_dir, no_http_session,
+               raw_export=tmp_path / name, print_type=print_type)
+    assert fake_scrape_raw == []
+    assert no_http_session.calls == []
+
+
+def test_raw_export_user_filename_target_is_dir_raises_pre_http(
+        tmp_data_dir, fake_scrape_raw, no_http_session, tmp_path):
+    (tmp_path / "myquery.ssq").mkdir()
+    with pytest.raises(ValidationError, match="existing directory"):
+        _query(tmp_data_dir, no_http_session,
+               raw_export=tmp_path / "myquery.csv")
+    assert fake_scrape_raw == []
 
 
 def test_raw_export_default_none_writes_nothing(
@@ -126,11 +199,43 @@ def test_get_data_many_raw_export_per_cube(
     out = get_data_many(
         ["NT5C01", "KA0010"], rows="2015", columns="NTAC001",
         data_dir=tmp_data_dir, session=no_http_session,
-        allow_unknown=True, raw_export=tmp_path)
+        allow_unknown=True, raw_export=tmp_path / "raw")
+    seen = set()
     for cube in ("NT5C01", "KA0010"):
-        assert (tmp_path / f"{cube}.csv").read_bytes() == RAW
-        assert (tmp_path / f"{cube}.ssq").read_bytes() == SSQ
-        assert out[cube].attrs["raw_export"] == str(tmp_path / f"{cube}.csv")
+        raw_path = Path(out[cube].attrs["raw_export"])
+        ssq_path = Path(out[cube].attrs["ssq_path"])
+        m = GENERATED.match(raw_path.stem)
+        assert m and m.group("cube") == cube
+        assert raw_path.stem == ssq_path.stem
+        assert raw_path.read_bytes() == RAW
+        assert ssq_path.read_bytes() == SSQ
+        seen.add(raw_path)
+    assert len(seen) == 2
+    assert len(list((tmp_path / "raw").iterdir())) == 4
+
+
+def test_get_data_many_user_filename_multiple_cubes_raises_pre_http(
+        tmp_data_dir, fake_scrape_raw, no_http_session, tmp_path):
+    with pytest.raises(ValidationError, match="get_data_many"):
+        get_data_many(["NT5C01", "KA0010"], rows="2015",
+                      columns="NTAC001", data_dir=tmp_data_dir,
+                      session=no_http_session, allow_unknown=True,
+                      raw_export=tmp_path / "myquery.csv")
+    assert fake_scrape_raw == []
+    assert no_http_session.calls == []
+
+
+def test_get_data_many_user_filename_single_cube_ok(
+        tmp_data_dir, fake_scrape_raw, no_http_session, tmp_path):
+    out = get_data_many(
+        ["NT5C01"], rows="2015", columns="NTAC001",
+        data_dir=tmp_data_dir, session=no_http_session,
+        raw_export=tmp_path / "myquery.csv")
+    assert out["NT5C01"].attrs["raw_export"] == str(
+        tmp_path / "myquery.csv")
+    assert out["NT5C01"].attrs["ssq_path"] == str(
+        tmp_path / "myquery.ssq")
+    assert (tmp_path / "myquery.csv").read_bytes() == RAW
 
 
 def test_get_data_many_invalid_raw_export_raises_pre_http(
